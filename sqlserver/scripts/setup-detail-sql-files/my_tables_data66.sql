@@ -1,0 +1,539 @@
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'0     ', N'0', N' ', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'0   C ', N'0', N' ', N' ', N' ', N'C', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'0   D ', N'0', N' ', N' ', N' ', N'D', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'0 U   ', N'0', N' ', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'0 U D ', N'0', N' ', N'U', N' ', N'D', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1A    ', N'1', N'A', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1A D  ', N'1', N'A', N' ', N'D', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1A E  ', N'1', N'A', N' ', N'E', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1A F  ', N'1', N'A', N' ', N'F', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1A G  ', N'1', N'A', N' ', N'G', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1A H  ', N'1', N'A', N' ', N'H', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1AU   ', N'1', N'A', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1AUF  ', N'1', N'A', N'U', N'F', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1B    ', N'1', N'B', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1B   D', N'1', N'B', N' ', N' ', N' ', N'D');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1B E  ', N'1', N'B', N' ', N'E', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1B F  ', N'1', N'B', N' ', N'F', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1B G  ', N'1', N'B', N' ', N'G', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1B H  ', N'1', N'B', N' ', N'H', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1BU   ', N'1', N'B', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1BUF  ', N'1', N'B', N'U', N'F', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1C    ', N'1', N'C', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1C   D', N'1', N'C', N' ', N' ', N' ', N'D');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1C F  ', N'1', N'C', N' ', N'F', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1C G  ', N'1', N'C', N' ', N'G', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1C H  ', N'1', N'C', N' ', N'H', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1C I  ', N'1', N'C', N' ', N'I', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1C J  ', N'1', N'C', N' ', N'J', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1CU   ', N'1', N'C', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1CUG  ', N'1', N'C', N'U', N'G', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1D    ', N'1', N'D', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1D   D', N'1', N'D', N' ', N' ', N' ', N'D');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1D G  ', N'1', N'D', N' ', N'G', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1D H  ', N'1', N'D', N' ', N'H', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1D I  ', N'1', N'D', N' ', N'I', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1D J  ', N'1', N'D', N' ', N'J', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1D L  ', N'1', N'D', N' ', N'L', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1DU   ', N'1', N'D', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1DUI  ', N'1', N'D', N'U', N'I', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1DUJ  ', N'1', N'D', N'U', N'J', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1E    ', N'1', N'E', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1E H  ', N'1', N'E', N' ', N'H', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1E I  ', N'1', N'E', N' ', N'I', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1E J  ', N'1', N'E', N' ', N'J', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1E K  ', N'1', N'E', N' ', N'K', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1E L  ', N'1', N'E', N' ', N'L', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1EU   ', N'1', N'E', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1EUI  ', N'1', N'E', N'U', N'I', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1F    ', N'1', N'F', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1F I  ', N'1', N'F', N' ', N'I', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1F J  ', N'1', N'F', N' ', N'J', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1F K  ', N'1', N'F', N' ', N'K', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1F L  ', N'1', N'F', N' ', N'L', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1F M  ', N'1', N'F', N' ', N'M', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1FU   ', N'1', N'F', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1G    ', N'1', N'G', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1G   D', N'1', N'G', N' ', N' ', N' ', N'D');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1G J  ', N'1', N'G', N' ', N'J', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1G K  ', N'1', N'G', N' ', N'K', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1G L  ', N'1', N'G', N' ', N'L', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1G M  ', N'1', N'G', N' ', N'M', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1GU   ', N'1', N'G', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1H    ', N'1', N'H', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1H K  ', N'1', N'H', N' ', N'K', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1H L  ', N'1', N'H', N' ', N'L', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1H M  ', N'1', N'H', N' ', N'M', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1H N  ', N'1', N'H', N' ', N'N', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1HU   ', N'1', N'H', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1I    ', N'1', N'I', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1I M  ', N'1', N'I', N' ', N'M', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1I N  ', N'1', N'I', N' ', N'N', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1IU   ', N'1', N'I', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1J    ', N'1', N'J', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1J N  ', N'1', N'J', N' ', N'N', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1J O  ', N'1', N'J', N' ', N'O', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1JU   ', N'1', N'J', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1K    ', N'1', N'K', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1KU   ', N'1', N'K', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1L    ', N'1', N'L', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1LU   ', N'1', N'L', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1M    ', N'1', N'M', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1N    ', N'1', N'N', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1O    ', N'1', N'O', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'1P    ', N'1', N'P', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2A    ', N'2', N'A', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2AU   ', N'2', N'A', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2B    ', N'2', N'B', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2BU   ', N'2', N'B', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2C    ', N'2', N'C', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2C   D', N'2', N'C', N' ', N' ', N' ', N'D');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2CU   ', N'2', N'C', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2D    ', N'2', N'D', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2D   D', N'2', N'D', N' ', N' ', N' ', N'D');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2DU   ', N'2', N'D', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2E    ', N'2', N'E', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2EU   ', N'2', N'E', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2F    ', N'2', N'F', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2FU   ', N'2', N'F', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2G    ', N'2', N'G', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2GU   ', N'2', N'G', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2H    ', N'2', N'H', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2HU   ', N'2', N'H', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2I    ', N'2', N'I', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2IU   ', N'2', N'I', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2J    ', N'2', N'J', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2JU   ', N'2', N'J', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2K    ', N'2', N'K', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2L    ', N'2', N'L', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2M    ', N'2', N'M', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'2O    ', N'2', N'O', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3A    ', N'3', N'A', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3A C  ', N'3', N'A', N' ', N'C', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3A D  ', N'3', N'A', N' ', N'D', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3AU   ', N'3', N'A', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3B    ', N'3', N'B', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3B D  ', N'3', N'B', N' ', N'D', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3B E  ', N'3', N'B', N' ', N'E', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3BU   ', N'3', N'B', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3C    ', N'3', N'C', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3C  E ', N'3', N'C', N' ', N' ', N'E', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3C D  ', N'3', N'C', N' ', N'D', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3C E  ', N'3', N'C', N' ', N'E', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3C F  ', N'3', N'C', N' ', N'F', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3CU   ', N'3', N'C', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3CUE  ', N'3', N'C', N'U', N'E', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3D    ', N'3', N'D', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3D   D', N'3', N'D', N' ', N' ', N' ', N'D');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3D E  ', N'3', N'D', N' ', N'E', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3D F  ', N'3', N'D', N' ', N'F', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3D F D', N'3', N'D', N' ', N'F', N' ', N'D');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3D G  ', N'3', N'D', N' ', N'G', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3DU   ', N'3', N'D', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3E    ', N'3', N'E', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3E F  ', N'3', N'E', N' ', N'F', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3E G  ', N'3', N'E', N' ', N'G', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3E H  ', N'3', N'E', N' ', N'H', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3EU   ', N'3', N'E', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3F    ', N'3', N'F', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3F H  ', N'3', N'F', N' ', N'H', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3F I  ', N'3', N'F', N' ', N'I', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3FU   ', N'3', N'F', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3FUG  ', N'3', N'F', N'U', N'G', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3FUH  ', N'3', N'F', N'U', N'H', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3G    ', N'3', N'G', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3G H  ', N'3', N'G', N' ', N'H', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3G I  ', N'3', N'G', N' ', N'I', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3G J  ', N'3', N'G', N' ', N'J', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3GU   ', N'3', N'G', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3GUH  ', N'3', N'G', N'U', N'H', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3GUJ  ', N'3', N'G', N'U', N'J', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3H    ', N'3', N'H', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3H J  ', N'3', N'H', N' ', N'J', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3H K  ', N'3', N'H', N' ', N'K', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3HU   ', N'3', N'H', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3I    ', N'3', N'I', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3I K  ', N'3', N'I', N' ', N'K', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3I L  ', N'3', N'I', N' ', N'L', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3IU   ', N'3', N'I', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3J    ', N'3', N'J', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3J L  ', N'3', N'J', N' ', N'L', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3J M  ', N'3', N'J', N' ', N'M', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3JU   ', N'3', N'J', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3K    ', N'3', N'K', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3KU   ', N'3', N'K', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3L    ', N'3', N'L', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3M    ', N'3', N'M', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3N    ', N'3', N'N', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'3O    ', N'3', N'O', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'5     ', N'5', N' ', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'5   C ', N'5', N' ', N' ', N' ', N'C', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'5 U   ', N'5', N' ', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6A    ', N'6', N'A', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6A D  ', N'6', N'A', N' ', N'D', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6A E  ', N'6', N'A', N' ', N'E', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6A F  ', N'6', N'A', N' ', N'F', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6A G  ', N'6', N'A', N' ', N'G', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6AU   ', N'6', N'A', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6AUF  ', N'6', N'A', N'U', N'F', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6B    ', N'6', N'B', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6B F  ', N'6', N'B', N' ', N'F', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6B G  ', N'6', N'B', N' ', N'G', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6BU   ', N'6', N'B', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6C    ', N'6', N'C', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6C F  ', N'6', N'C', N' ', N'F', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6C G  ', N'6', N'C', N' ', N'G', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6C H  ', N'6', N'C', N' ', N'H', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6C I  ', N'6', N'C', N' ', N'I', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6CU   ', N'6', N'C', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6D    ', N'6', N'D', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6D H  ', N'6', N'D', N' ', N'H', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6DU   ', N'6', N'D', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6E    ', N'6', N'E', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6E H  ', N'6', N'E', N' ', N'H', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6EU   ', N'6', N'E', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6F    ', N'6', N'F', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6F J  ', N'6', N'F', N' ', N'J', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6FU   ', N'6', N'F', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6G    ', N'6', N'G', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6GU   ', N'6', N'G', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6H    ', N'6', N'H', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6HU   ', N'6', N'H', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6I    ', N'6', N'I', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6IU   ', N'6', N'I', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6J    ', N'6', N'J', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6JU   ', N'6', N'J', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6K    ', N'6', N'K', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6L    ', N'6', N'L', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6M    ', N'6', N'M', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'6N    ', N'6', N'N', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7A    ', N'7', N'A', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7AU   ', N'7', N'A', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7B    ', N'7', N'B', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7BU   ', N'7', N'B', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7C    ', N'7', N'C', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7CU   ', N'7', N'C', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7D    ', N'7', N'D', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7DU   ', N'7', N'D', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7E    ', N'7', N'E', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7EU   ', N'7', N'E', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7F    ', N'7', N'F', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7FU   ', N'7', N'F', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7G    ', N'7', N'G', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7GU   ', N'7', N'G', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7H    ', N'7', N'H', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7HU   ', N'7', N'H', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7I    ', N'7', N'I', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'7IU   ', N'7', N'I', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8A    ', N'8', N'A', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8A D  ', N'8', N'A', N' ', N'D', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8AU   ', N'8', N'A', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8AUC  ', N'8', N'A', N'U', N'C', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8B    ', N'8', N'B', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8B C  ', N'8', N'B', N' ', N'C', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8B D  ', N'8', N'B', N' ', N'D', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8B E  ', N'8', N'B', N' ', N'E', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8BU   ', N'8', N'B', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8BUD  ', N'8', N'B', N'U', N'D', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8BUE  ', N'8', N'B', N'U', N'E', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8C    ', N'8', N'C', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8CU   ', N'8', N'C', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8D    ', N'8', N'D', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8D E  ', N'8', N'D', N' ', N'E', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8D F  ', N'8', N'D', N' ', N'F', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8DU   ', N'8', N'D', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8E    ', N'8', N'E', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8EU   ', N'8', N'E', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8EUF  ', N'8', N'E', N'U', N'F', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8EUG  ', N'8', N'E', N'U', N'G', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8F    ', N'8', N'F', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8FU   ', N'8', N'F', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8G    ', N'8', N'G', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8H    ', N'8', N'H', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8HU   ', N'8', N'H', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8I    ', N'8', N'I', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8IU   ', N'8', N'I', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8J    ', N'8', N'J', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8JU   ', N'8', N'J', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8K    ', N'8', N'K', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8LU   ', N'8', N'L', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8N    ', N'8', N'N', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'8O    ', N'8', N'O', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'9     ', N'9', N' ', N' ', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'9    C', N'9', N' ', N' ', N' ', N' ', N'C');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'9   B ', N'9', N' ', N' ', N' ', N'B', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'9   C ', N'9', N' ', N' ', N' ', N'C', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'9   D ', N'9', N' ', N' ', N' ', N'D', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'9 U   ', N'9', N' ', N'U', N' ', N' ', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'9 U  C', N'9', N' ', N'U', N' ', N' ', N'C');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'9 U C ', N'9', N' ', N'U', N' ', N'C', N' ');
+
+INSERT INTO [diacrit6] ([DIACRIT6], [FGACC], [GCACCPOS], [UPPER], [GCACCPOS2], [GCELISION], [GCCRASIS]) VALUES (N'9 U D ', N'9', N' ', N'U', N' ', N'D', N' ');

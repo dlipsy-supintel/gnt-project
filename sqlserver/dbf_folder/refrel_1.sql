@@ -1,0 +1,30 @@
+-- INSERT script for refrel (batch 1)
+-- Records: 27
+
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [refrel] ([refrel], [descrip], [stage], [stagenam], [sep], [anaclass], [srcclass], [comment], [pctingcver], [cnt], [pct], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);

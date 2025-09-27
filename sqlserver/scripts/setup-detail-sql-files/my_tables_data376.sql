@@ -1,0 +1,14801 @@
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'Mat.4:4      ', 46, 1);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'John11:51-52 ', 3171, 2);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'Acts19:24-26 ', 4101, 3);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'Acts21:13b   ', 4154, 4);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'Rom.1:28-32  ', 4369, 5);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'Rom.4:10-12  ', 4429, 6);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'Rom.4:16-17  ', 4432, 7);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'Rom.13:5     ', 4636, 8);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'2Cor.7:6-7   ', 5200, 9);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'2Cor.8:10-11 ', 5213, 10);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'2Cor.8:18-21 ', 5217, 11);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'2Cor.9:11-12 ', 5228, 12);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'Eph.1:20-23  ', 5445, 13);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'Philp.1:27-30', 5517, 14);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'Philp.2:12-13', 5521, 15);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'Philp.2:27   ', 5529, 16);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'1Thes.1:2-5  ', 5615, 17);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'1Thes.1:8    ', 5617, 18);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'1Thes.2:7-8  ', 5622, 19);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'Heb.12:25-26 ', 6020, 20);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'1John2:1-2   ', 6251, 21);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (6, N'1John5:6     ', 6334, 22);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (8, N'Mat.5:13b    ', 74, 23);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (8, N'Mat.12:3-4   ', 302, 24);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (8, N'Mat.12:39    ', 340, 25);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (8, N'Mat.16:4a    ', 479, 26);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (8, N'Luke6:3-4    ', 1813, 27);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (8, N'Rev.9:4      ', 6512, 28);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (9, N'Mark2:7      ', 1026, 29);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (9, N'Luke5:21b    ', 1794, 30);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (9, N'Rom.11:15    ', 4598, 31);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (9, N'1Cor.2:11a   ', 4745, 32);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (9, N'2Cor.2:2     ', 5135, 33);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (9, N'2Cor.12:13a  ', 5290, 34);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (9, N'Eph.4:9      ', 5462, 35);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (9, N'1John2:22a   ', 6272, 36);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (9, N'1John5:5     ', 6333, 37);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Mat.7:1-2    ', 135, 38);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Mat.12:15-18 ', 317, 39);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Mat.17:27    ', 535, 40);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Mark3:9-10   ', 1058, 41);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Mark3:12     ', 1060, 42);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Luke18:4-5   ', 2343, 43);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Luke22:31-32 ', 2510, 44);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'John12:42-43 ', 3217, 45);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Acts24:4     ', 4239, 46);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Rom.11:25-26 ', 4607, 47);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'1Cor.4:6     ', 4778, 48);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'1Cor.16:2    ', 5095, 49);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'2Cor.1:8-11  ', 5122, 50);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'2Cor.2:3     ', 5136, 51);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'2Cor.2:5     ', 5138, 52);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'2Cor.2:10-11 ', 5141, 53);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'2Cor.6:3-10  ', 5188, 54);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'2Cor.9:3-4   ', 5222, 55);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'2Cor.10:9-10 ', 5236, 56);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'2Cor.12:7    ', 5282, 57);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'2Cor.13:10   ', 5314, 58);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Eph.2:8-9    ', 5447, 59);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Eph.4:11-16  ', 5464, 60);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Philp.2:27   ', 5529, 61);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'1Tim.3:7     ', 5715, 62);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Titus2:2-5   ', 5826, 63);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Heb.11:28    ', 5997, 64);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Heb.11:39-40 ', 6004, 65);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'2Pet.3:17-18 ', 6239, 66);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'1John2:1     ', 6250, 67);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Rev.3:11     ', 6444, 68);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Rev.7:1      ', 6489, 69);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Rev.9:5      ', 6513, 70);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (10, N'Rev.20:2-3   ', 6690, 71);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (11, N'Acts27:9-10  ', 4304, 72);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (12, N'Rom.9:10-13  ', 4536, 73);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (13, N'Mat.12:24    ', 323, 74);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (13, N'John10:10    ', 3095, 75);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (13, N'Rom.13:1b    ', 4631, 76);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (13, N'Rom.14:14    ', 4661, 77);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (13, N'1Cor.15:36-38', 5075, 78);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (13, N'2Cor.12:5    ', 5280, 79);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (13, N'2Thes.2:3-4  ', 5671, 80);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (14, N'Mark2:21     ', 1042, 81);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (14, N'Mark2:22     ', 1043, 82);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (14, N'Luke5:36     ', 1808, 83);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (14, N'Luke13:8-9   ', 2189, 84);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (14, N'2Cor.11:16   ', 5257, 85);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (14, N'Rev.2:5      ', 6409, 86);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (14, N'Rev.2:16     ', 6422, 87);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (17, N'Mark2:25-26  ', 1046, 88);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (17, N'Mark5:37     ', 1146, 89);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (17, N'John5:19     ', 2824, 90);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (18, N'Rom.13:8     ', 4639, 91);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (18, N'1Cor.2:11b   ', 4746, 92);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (18, N'Rev.2:17b    ', 6424, 93);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (18, N'Rev.14:3     ', 6593, 94);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (18, N'Rev.19:12-13 ', 6682, 95);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (37, N'Mat.5:25-26  ', 85, 96);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (37, N'Mat.25:9     ', 798, 97);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (37, N'Luke9:27     ', 2004, 98);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (37, N'Rom.4:4-8    ', 4424, 99);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (37, N'1Thes.5:3    ', 5650, 100);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (37, N'Rev.2:11b    ', 6418, 101);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (37, N'Rev.3:3b     ', 6436, 102);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (37, N'Rev.3:5      ', 6438, 103);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (37, N'Rev.3:12     ', 6445, 104);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (37, N'Rev.7:16-17  ', 6498, 105);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (37, N'Rev.18:7     ', 6660, 106);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (38, N'John10:4-5   ', 3090, 107);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (39, N'Mat.5:37     ', 94, 108);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (39, N'Luke13:3     ', 2183, 109);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (39, N'Luke13:5     ', 2185, 110);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (39, N'John7:12     ', 2929, 111);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (39, N'Acts16:37b   ', 4026, 112);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (39, N'Rom.3:9-11   ', 4402, 113);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (39, N'Rom.3:27e    ', 4413, 114);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (39, N'2Cor.1:17b   ', 5127, 115);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (39, N'2Cor.1:18    ', 5128, 116);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (39, N'2Cor.1:19    ', 5129, 117);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mat.12:3-4   ', 302, 118);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mat.12:5     ', 303, 119);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mat.12:11    ', 310, 120);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mat.16:3     ', 478, 121);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mat.16:9-10  ', 485, 122);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mat.18:12b   ', 546, 123);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mat.20:13    ', 614, 124);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mat.20:14-15 ', 616, 125);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mat.21:42    ', 682, 126);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mark2:25-26  ', 1046, 127);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mark4:13     ', 1087, 128);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mark4:40b    ', 1114, 129);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mark8:17b    ', 1252, 130);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mark8:18     ', 1254, 131);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Mark8:18-19  ', 1255, 132);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Luke2:49b    ', 1713, 133);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Luke6:3-4    ', 1813, 134);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Luke13:15    ', 2194, 135);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Luke13:16    ', 2195, 136);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Luke17:7-8   ', 2314, 137);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Luke23:40    ', 2588, 138);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'John6:41-42  ', 2886, 139);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'John7:42     ', 2960, 140);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'John18:37a   ', 3421, 141);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Acts2:7      ', 3571, 142);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Acts5:4a     ', 3641, 143);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Acts13:9-10  ', 3912, 144);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Acts21:38    ', 4178, 145);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Rom.2:17-21  ', 4378, 146);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Rom.2:26     ', 4384, 147);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Rom.3:29b    ', 4416, 148);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Rom.6:16     ', 4464, 149);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Rom.11:2b    ', 4586, 150);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'1Cor.5:12b   ', 4803, 151);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'1Cor.11:14-15', 4955, 152);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'2Cor.12:18b  ', 5299, 153);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'2Cor.12:18c  ', 5300, 154);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'2Cor.13:5a   ', 5308, 155);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Gal.4:21     ', 5387, 156);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'2Thes.2:5    ', 5672, 157);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'Heb.1:14     ', 5864, 158);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'James2:2-4   ', 6069, 159);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'James2:5     ', 6070, 160);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'James2:6b    ', 6072, 161);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'James2:7     ', 6073, 162);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (40, N'James4:1b    ', 6111, 163);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'Mat.7:9      ', 141, 164);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'Mat.7:10     ', 142, 165);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'Mat.7:16b    ', 148, 166);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'Mat.12:23    ', 322, 167);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'Mat.25:9     ', 798, 168);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'Mark2:19a    ', 1039, 169);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'Luke17:9     ', 2315, 170);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'John4:28-29  ', 2781, 171);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'John7:31     ', 2949, 172);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'John7:40-41  ', 2959, 173);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'John18:17a   ', 3396, 174);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'Rom.3:3b     ', 4391, 175);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'Rom.3:5b     ', 4394, 176);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'Rom.3:8a     ', 4398, 177);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'Rom.10:18a   ', 4577, 178);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'Rom.10:19a   ', 4579, 179);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'Rom.11:1a    ', 4583, 180);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'Rom.11:11a   ', 4594, 181);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'2Cor.1:17a   ', 5126, 182);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'2Cor.3:1b    ', 5147, 183);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'2Cor.12:17   ', 5297, 184);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'2Cor.12:18a  ', 5298, 185);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (41, N'James2:14b   ', 6080, 186);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'Mark7:15     ', 1216, 187);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'Luke23:15-16 ', 2566, 188);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'Luke23:22b   ', 2571, 189);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'Luke23:41    ', 2589, 190);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'Acts17:21    ', 4047, 191);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'Acts25:17-19 ', 4264, 192);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'Rom.8:1      ', 4496, 193);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'Rom.10:19b   ', 4580, 194);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'2Cor.6:3-10  ', 5188, 195);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'2Cor.7:5     ', 5199, 196);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'2Cor.12:20-21', 5303, 197);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'2Cor.13:7    ', 5311, 198);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'Philp.2:20-21', 5525, 199);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'Philp.4:15-16', 5558, 200);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'2Thes.2:1-3  ', 5670, 201);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'Titus2:6-8   ', 5827, 202);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'Heb.2:8      ', 5870, 203);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'Heb.6:13-15  ', 5915, 204);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (42, N'1John1:5     ', 6245, 205);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (43, N'Mat.5:25-26  ', 85, 206);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (43, N'Rom.11:20-21 ', 4603, 207);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (43, N'2Cor.2:6-7   ', 5139, 208);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (43, N'2Cor.8:18-21 ', 5217, 209);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (43, N'2Cor.9:3-4   ', 5222, 210);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (43, N'2Cor.11:2-3  ', 5243, 211);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (43, N'2Cor.12:6-7  ', 5281, 212);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (43, N'2Cor.12:20-21', 5303, 213);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (43, N'Gal.2:1-2    ', 5333, 214);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (43, N'Heb.2:1      ', 5865, 215);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (43, N'Heb.12:14-16 ', 6016, 216);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (43, N'Heb.12:25-26 ', 6020, 217);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Mat.5:13b    ', 74, 218);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Mat.8:4      ', 162, 219);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Mat.8:10     ', 167, 220);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Mat.22:16    ', 698, 221);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Mark1:43-44  ', 1018, 222);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Mark2:21     ', 1042, 223);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Mark2:22     ', 1043, 224);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Mark2:25-26  ', 1046, 225);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Mark3:27     ', 1069, 226);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Mark5:37     ', 1146, 227);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Mark16:8a    ', 1615, 228);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Luke5:36     ', 1808, 229);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Luke8:43-44  ', 1962, 230);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Luke15:15-16 ', 2260, 231);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Luke23:13-14 ', 2565, 232);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'John4:27     ', 2780, 233);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'John5:19     ', 2824, 234);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'John7:43-44  ', 2961, 235);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'John13:28-29 ', 3251, 236);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'John18:8-9   ', 3389, 237);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'John18:20    ', 3400, 238);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Acts23:22    ', 4230, 239);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Acts26:22-23 ', 4288, 240);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Rom.12:17-19 ', 4627, 241);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Rom.13:8     ', 4639, 242);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Rom.14:14    ', 4661, 243);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'1Cor.2:11b   ', 4746, 244);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'1Cor.10:24   ', 4936, 245);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'2Cor.5:16    ', 5182, 246);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'2Cor.6:3-10  ', 5188, 247);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'2Cor.7:2     ', 5196, 248);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'2Cor.7:8-9   ', 5201, 249);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'2Cor.11:8-9  ', 5248, 250);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'2Cor.12:11b  ', 5288, 251);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Gal.2:6-10   ', 5335, 252);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Gal.3:15     ', 5358, 253);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Gal.6:17     ', 5437, 254);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Philp.1:18-20', 5512, 255);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Philp.1:27-30', 5517, 256);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Philp.2:1-4  ', 5518, 257);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Col.2:18-19  ', 5581, 258);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'1Thes.4:10-12', 5644, 259);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Phile.0:8-14 ', 5846, 260);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Heb.7:13-14  ', 5925, 261);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Heb.12:14-16 ', 6016, 262);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'James1:4     ', 6049, 263);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'James1:13    ', 6056, 264);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'1John3:7-8   ', 6290, 265);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'1John4:12a   ', 6317, 266);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Rev.2:17b    ', 6424, 267);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Rev.3:7-8    ', 6440, 268);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Rev.3:11     ', 6444, 269);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Rev.5:3      ', 6465, 270);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Rev.5:4      ', 6466, 271);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Rev.7:9-10   ', 6492, 272);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Rev.14:3     ', 6593, 273);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (44, N'Rev.19:12-13 ', 6682, 274);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.3:11-12  ', 37, 275);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.5:17     ', 78, 276);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.5:25-26  ', 85, 277);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.6:5      ', 108, 278);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.6:7      ', 110, 279);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.6:8      ', 111, 280);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.6:34     ', 134, 281);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.7:1-2    ', 135, 282);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.7:19     ', 151, 283);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.8:28     ', 184, 284);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.9:36     ', 234, 285);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.10:19-20 ', 248, 286);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.11:4-6   ', 272, 287);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.12:2     ', 301, 288);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.12:7     ', 305, 289);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.12:15-18 ', 317, 290);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.12:24    ', 323, 291);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.12:29a   ', 329, 292);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.12:30    ', 331, 293);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.13:5-6   ', 356, 294);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.16:8     ', 484, 295);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.16:11a   ', 487, 296);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.17:27    ', 535, 297);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.18:13    ', 547, 298);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.20:13    ', 614, 299);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.21:25b   ', 659, 300);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.22:16-17 ', 699, 301);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.25:3     ', 792, 302);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.25:9     ', 798, 303);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.25:12    ', 801, 304);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mat.25:13    ', 802, 305);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark1:7      ', 985, 306);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark1:45     ', 1019, 307);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark2:2      ', 1021, 308);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark2:4      ', 1023, 309);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark2:12     ', 1030, 310);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark2:19b    ', 1040, 311);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark2:24     ', 1045, 312);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark3:9-10   ', 1058, 313);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark3:12     ', 1060, 314);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark3:20     ', 1063, 315);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark3:27     ', 1069, 316);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark8:17a    ', 1251, 317);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark13:14-16 ', 1473, 318);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark16:6     ', 1613, 319);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Mark16:14    ', 1622, 320);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke1:7      ', 1631, 321);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke1:36-37  ', 1654, 322);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke2:25-26  ', 1698, 323);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke2:44-45  ', 1708, 324);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke2:50     ', 1714, 325);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke6:2      ', 1812, 326);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke7:6-7    ', 1865, 327);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke8:43-44  ', 1962, 328);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke8:47     ', 1966, 329);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke9:27     ', 2004, 330);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke13:3     ', 2183, 331);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke13:5     ', 2185, 332);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke15:7     ', 2251, 333);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke17:1-2   ', 2308, 334);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke18:4     ', 2342, 335);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke18:4-5   ', 2343, 336);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke18:11-12 ', 2348, 337);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke20:34-36 ', 2451, 338);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke22:31-32 ', 2510, 339);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Luke23:28-29 ', 2576, 340);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John3:18     ', 2738, 341);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John4:1-3    ', 2756, 342);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John4:17     ', 2770, 343);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John4:17-18  ', 2771, 344);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John5:45     ', 2845, 345);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John6:43     ', 2888, 346);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John7:15     ', 2932, 347);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John10:4-5   ', 3090, 348);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John10:10    ', 3095, 349);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John12:42-43 ', 3217, 350);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John12:46    ', 3219, 351);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John13:18    ', 3239, 352);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John15:15    ', 3311, 353);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John16:18b   ', 3341, 354);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John18:8-9   ', 3389, 355);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'John18:17b   ', 3397, 356);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Acts2:22-24  ', 3581, 357);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Acts4:19-20  ', 3627, 358);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Acts4:21-22  ', 3628, 359);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Acts7:4-5    ', 3690, 360);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Acts7:19     ', 3701, 361);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Acts13:11a   ', 3913, 362);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Acts14:15-17 ', 3956, 363);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Acts19:2     ', 4080, 364);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Acts19:24-26 ', 4101, 365);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Acts20:18-21 ', 4130, 366);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Acts23:21    ', 4229, 367);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Acts24:4     ', 4239, 368);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Acts27:30-31 ', 4319, 369);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Acts28:19    ', 4348, 370);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.1:13     ', 4360, 371);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.1:16     ', 4362, 372);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.1:28-32  ', 4369, 373);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.2:9-11   ', 4375, 374);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.2:14-16  ', 4377, 375);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.2:21     ', 4379, 376);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.2:22a    ', 4380, 377);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.3:4      ', 4392, 378);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.3:6      ', 4396, 379);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.3:12     ', 4403, 380);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.3:18     ', 4405, 381);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.3:19-20  ', 4406, 382);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.3:22-26  ', 4408, 383);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.4:4-8    ', 4424, 384);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.4:14-15  ', 4431, 385);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.4:16-17  ', 4432, 386);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.6:2a     ', 4451, 387);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.6:5-7    ', 4455, 388);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.6:8-9    ', 4456, 389);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.6:14     ', 4460, 390);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.6:15c    ', 4463, 391);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.7:18-19  ', 4490, 392);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.7:20     ', 4491, 393);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.8:3-4    ', 4498, 394);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.8:6-8    ', 4500, 395);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.8:32     ', 4521, 396);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.9:1-2    ', 4530, 397);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.9:6      ', 4532, 398);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.10:2-3   ', 4558, 399);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.10:6-7   ', 4561, 400);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.10:11    ', 4567, 401);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.10:12-13 ', 4568, 402);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.10:14a   ', 4569, 403);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.10:14b   ', 4570, 404);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.10:15a   ', 4572, 405);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.10:16a   ', 4574, 406);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.10:18a   ', 4577, 407);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.10:19a   ', 4579, 408);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.10:20    ', 4581, 409);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.11:1b    ', 4584, 410);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.11:2a    ', 4585, 411);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.11:4b    ', 4589, 412);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.11:5-6   ', 4590, 413);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.11:7-8   ', 4592, 414);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.11:9-10  ', 4593, 415);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.11:20-21 ', 4603, 416);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.11:23    ', 4605, 417);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.11:25-26 ', 4607, 418);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.12:16b   ', 4626, 419);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.13:3     ', 4633, 420);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.13:3-4   ', 4634, 421);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.13:4     ', 4635, 422);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.13:10    ', 4641, 423);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.14:3     ', 4648, 424);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.14:14    ', 4661, 425);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.4:6     ', 4778, 426);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.4:7b    ', 4780, 427);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.4:7c    ', 4781, 428);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.4:18-20 ', 4790, 429);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.7:29-31 ', 4860, 430);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.9:19-22 ', 4907, 431);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.14:27-28', 5040, 432);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.15:1-2  ', 5049, 433);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.15:9-10 ', 5051, 434);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.15:12   ', 5053, 435);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.15:13-15', 5054, 436);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.15:16-18', 5055, 437);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.15:29b  ', 5066, 438);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.15:32b  ', 5070, 439);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.15:33   ', 5071, 440);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.15:36-38', 5075, 441);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.15:58   ', 5093, 442);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Cor.16:2    ', 5095, 443);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.1:8-11  ', 5122, 444);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.1:18    ', 5128, 445);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.1:23    ', 5132, 446);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.1:24    ', 5133, 447);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.2:1     ', 5134, 448);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.2:3     ', 5136, 449);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.2:5     ', 5138, 450);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.2:10-11 ', 5141, 451);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.2:12-13 ', 5142, 452);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.3:7-8   ', 5151, 453);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.3:10    ', 5153, 454);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.3:12-13 ', 5155, 455);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.3:14-16 ', 5157, 456);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.4:3-4   ', 5161, 457);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.4:17-18 ', 5170, 458);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.5:2-3   ', 5172, 459);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.5:16    ', 5182, 460);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.5:17-19 ', 5183, 461);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.5:21    ', 5185, 462);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.6:1-2   ', 5186, 463);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.6:3-10  ', 5188, 464);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.6:14    ', 5190, 465);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.7:3     ', 5197, 466);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.7:8-9   ', 5201, 467);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.8:1-6   ', 5210, 468);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.9:3-4   ', 5222, 469);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.10:1-2  ', 5231, 470);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.10:3-6  ', 5232, 471);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.10:8    ', 5235, 472);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.10:9-10 ', 5236, 473);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.10:14-16', 5240, 474);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.11:4    ', 5244, 475);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.11:5    ', 5245, 476);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.11:10   ', 5249, 477);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.11:11b  ', 5251, 478);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.11:14   ', 5255, 479);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.11:15   ', 5256, 480);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.11:31   ', 5275, 481);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.12:3-4  ', 5279, 482);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.12:6-7  ', 5281, 483);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.12:7    ', 5282, 484);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.12:11b  ', 5288, 485);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.12:20-21', 5303, 486);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.13:2-3  ', 5305, 487);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.13:6    ', 5310, 488);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.13:7    ', 5311, 489);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Cor.13:10   ', 5314, 490);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Gal.2:3-5    ', 5334, 491);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Gal.2:6-10   ', 5335, 492);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Gal.3:17     ', 5361, 493);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Eph.1:15-19  ', 5444, 494);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Eph.2:8-9    ', 5447, 495);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Philp.2:27   ', 5529, 496);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Philp.4:11   ', 5555, 497);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Philp.4:15-16', 5558, 498);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Col.1:9-11   ', 5569, 499);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Thes.1:8    ', 5617, 500);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Thes.2:1-2  ', 5619, 501);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Thes.4:3-6  ', 5640, 502);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Thes.4:9-10 ', 5643, 503);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Thes.2:1-3  ', 5670, 504);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Thes.2:3-4  ', 5671, 505);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Tim.1:18-20 ', 5702, 506);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Tim.3:7     ', 5715, 507);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Tim.4:14    ', 5731, 508);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Tim.5:8     ', 5739, 509);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Tim.1:8-12  ', 5768, 510);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Titus1:13-14 ', 5822, 511);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Titus2:2-5   ', 5826, 512);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Heb.2:5      ', 5867, 513);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Heb.2:11-13  ', 5873, 514);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Heb.7:5-6    ', 5919, 515);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Heb.9:2-5    ', 5941, 516);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Heb.9:6-10   ', 5942, 517);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Heb.10:18    ', 5962, 518);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Heb.11:27    ', 5996, 519);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Heb.11:28    ', 5997, 520);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Heb.11:39-40 ', 6004, 521);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Heb.12:25-26 ', 6020, 522);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Heb.12:27    ', 6021, 523);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'James1:6     ', 6051, 524);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'James1:7-8   ', 6052, 525);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'James1:16    ', 6058, 526);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'James1:17    ', 6059, 527);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'James1:19-20 ', 6061, 528);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'James2:1     ', 6068, 529);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'James2:17    ', 6082, 530);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'James3:2b    ', 6093, 531);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'James3:10    ', 6099, 532);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'James4:2-3   ', 6112, 533);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'James4:13-14 ', 6125, 534);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Pet.1:6-9   ', 6149, 535);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1Pet.4:4-5   ', 6186, 536);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'2Pet.3:17-18 ', 6239, 537);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John1:8     ', 6247, 538);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John1:10    ', 6249, 539);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John2:1     ', 6250, 540);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John2:15    ', 6265, 541);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John2:15-16 ', 6266, 542);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John2:19    ', 6269, 543);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John2:22a   ', 6272, 544);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John2:23    ', 6274, 545);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John3:1b    ', 6283, 546);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John3:6     ', 6289, 547);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John3:9     ', 6292, 548);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John3:10    ', 6293, 549);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John3:13    ', 6296, 550);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John3:14    ', 6297, 551);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John3:15    ', 6298, 552);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John3:21-22 ', 6303, 553);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John4:2-3   ', 6307, 554);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John4:6a    ', 6310, 555);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John4:8     ', 6313, 556);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John4:20    ', 6327, 557);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John5:10    ', 6337, 558);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John5:12    ', 6339, 559);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'1John5:16b   ', 6344, 560);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Jude0:5-7    ', 6380, 561);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Jude0:10     ', 6383, 562);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.2:1-3    ', 6407, 563);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.2:5      ', 6409, 564);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.2:10a    ', 6414, 565);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.2:11b    ', 6418, 566);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.2:22-23  ', 6428, 567);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.2:24-25  ', 6430, 568);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.3:2      ', 6434, 569);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.3:3b     ', 6436, 570);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.5:5      ', 6467, 571);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.7:1      ', 6489, 572);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.7:2-3    ', 6490, 573);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.9:4      ', 6512, 574);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.13:8     ', 6580, 575);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.13:15    ', 6587, 576);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.16:18    ', 6632, 577);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.19:10b   ', 6679, 578);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.20:2-3   ', 6690, 579);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.20:5a    ', 6694, 580);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rev.20:15    ', 6706, 581);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (45, N'Rom.7:19T    ', 6759, 582);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (46, N'Acts16:37b   ', 4026, 583);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (46, N'Rom.3:9-11   ', 4402, 584);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (46, N'Rom.3:27e    ', 4413, 585);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'Mat.12:29a   ', 329, 586);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'Mark3:27     ', 1069, 587);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'Luke13:3     ', 2183, 588);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'Luke13:5     ', 2185, 589);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'Acts27:30-31 ', 4319, 590);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'Rom.10:15a   ', 4572, 591);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'Rom.11:23    ', 4605, 592);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'1Cor.14:27-28', 5040, 593);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'1Cor.15:1-2  ', 5049, 594);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'Philp.4:15-16', 5558, 595);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'James2:17    ', 6082, 596);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'1John3:21-22 ', 6303, 597);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'Rev.2:5      ', 6409, 598);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'Rev.2:22-23  ', 6428, 599);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (47, N'Rev.3:3b     ', 6436, 600);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Mat.12:24    ', 323, 601);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Mark2:2      ', 1021, 602);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Mark2:21     ', 1042, 603);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Mark2:22     ', 1043, 604);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Mark3:20     ', 1063, 605);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Luke5:36     ', 1808, 606);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Luke7:6-7    ', 1865, 607);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Luke13:8-9   ', 2189, 608);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Luke18:13    ', 2349, 609);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Luke23:15-16 ', 2566, 610);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Acts1:3-5    ', 3551, 611);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Acts19:24-26 ', 4101, 612);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Acts21:39    ', 4179, 613);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Rom.3:9-11   ', 4402, 614);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Rom.12:9-13  ', 4622, 615);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Rom.13:1b    ', 4631, 616);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Rom.14:1     ', 4646, 617);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'2Cor.11:16   ', 5257, 618);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'2Cor.12:5    ', 5280, 619);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'2Cor.13:5b   ', 5309, 620);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Philp.1:15-17', 5509, 621);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'1Tim.5:9-10  ', 5740, 622);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Heb.7:11     ', 5923, 623);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Heb.9:6-10   ', 5942, 624);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'1John5:16a   ', 6343, 625);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'1John5:17    ', 6345, 626);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Rev.2:5      ', 6409, 627);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (48, N'Rev.2:16     ', 6422, 628);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (51, N'Rom.11:20-21 ', 4603, 629);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (51, N'2Cor.11:2-3  ', 5243, 630);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (51, N'2Cor.12:20-21', 5303, 631);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'Mat.7:1-2    ', 135, 632);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'John10:10    ', 3095, 633);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'John12:42-43 ', 3217, 634);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'Acts4:19-20  ', 3627, 635);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'Acts20:18-21 ', 4130, 636);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'Rom.13:8     ', 4639, 637);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'Rom.14:3     ', 4648, 638);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'Rom.14:14    ', 4661, 639);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'1Cor.15:36-38', 5075, 640);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'2Cor.2:12-13 ', 5142, 641);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'2Cor.9:3-4   ', 5222, 642);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'2Cor.10:14-16', 5240, 643);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'2Cor.12:11b  ', 5288, 644);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'2Cor.12:20-21', 5303, 645);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'Col.2:18-19  ', 5581, 646);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'1John3:9     ', 6292, 647);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'1John3:10    ', 6293, 648);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'1John4:8     ', 6313, 649);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'1John4:20    ', 6327, 650);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'1John5:12    ', 6339, 651);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (52, N'Rev.5:3      ', 6465, 652);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (72, N'Heb.6:13-15  ', 5915, 653);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (73, N'2Cor.13:5b   ', 5309, 654);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Mat.5:13b    ', 74, 655);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Mat.12:3-4   ', 302, 656);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Mat.12:24    ', 323, 657);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Mat.12:29a   ', 329, 658);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Mat.12:39    ', 340, 659);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Mat.16:4a    ', 479, 660);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Mark2:7      ', 1026, 661);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Mark2:21     ', 1042, 662);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Mark2:22     ', 1043, 663);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Mark2:25-26  ', 1046, 664);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Mark3:27     ', 1069, 665);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Mark5:37     ', 1146, 666);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Luke5:21b    ', 1794, 667);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Luke5:36     ', 1808, 668);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Luke6:3-4    ', 1813, 669);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Luke13:3     ', 2183, 670);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Luke13:5     ', 2185, 671);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Luke13:8-9   ', 2189, 672);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'John5:19     ', 2824, 673);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'John10:10    ', 3095, 674);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Acts27:30-31 ', 4319, 675);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rom.10:15a   ', 4572, 676);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rom.11:15    ', 4598, 677);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rom.11:23    ', 4605, 678);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rom.13:1b    ', 4631, 679);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rom.13:8     ', 4639, 680);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rom.14:14    ', 4661, 681);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'1Cor.2:11a   ', 4745, 682);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'1Cor.2:11b   ', 4746, 683);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'1Cor.14:27-28', 5040, 684);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'1Cor.15:1-2  ', 5049, 685);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'1Cor.15:36-38', 5075, 686);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'2Cor.2:2     ', 5135, 687);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'2Cor.11:16   ', 5257, 688);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'2Cor.12:5    ', 5280, 689);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'2Cor.12:13a  ', 5290, 690);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'2Cor.13:5b   ', 5309, 691);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Eph.4:9      ', 5462, 692);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Philp.4:15-16', 5558, 693);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'2Thes.2:3-4  ', 5671, 694);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Heb.6:13-15  ', 5915, 695);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'James2:17    ', 6082, 696);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'1John2:22a   ', 6272, 697);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'1John3:21-22 ', 6303, 698);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'1John5:5     ', 6333, 699);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rev.2:5      ', 6409, 700);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rev.2:16     ', 6422, 701);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rev.2:17b    ', 6424, 702);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rev.2:22-23  ', 6428, 703);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rev.3:3b     ', 6436, 704);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rev.9:4      ', 6512, 705);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rev.13:16-17 ', 6588, 706);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rev.14:3     ', 6593, 707);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (85, N'Rev.19:12-13 ', 6682, 708);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Mat.5:13b    ', 74, 709);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Mat.12:3-4   ', 302, 710);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Mat.12:39    ', 340, 711);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Mat.16:4a    ', 479, 712);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Mark2:7      ', 1026, 713);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Mark2:25-26  ', 1046, 714);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Mark5:37     ', 1146, 715);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Luke5:21b    ', 1794, 716);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Luke6:3-4    ', 1813, 717);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'John5:19     ', 2824, 718);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Rom.11:15    ', 4598, 719);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Rom.13:8     ', 4639, 720);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'1Cor.2:11a   ', 4745, 721);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'1Cor.2:11b   ', 4746, 722);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'2Cor.2:2     ', 5135, 723);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'2Cor.12:13a  ', 5290, 724);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Eph.4:9      ', 5462, 725);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'1John2:22a   ', 6272, 726);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'1John5:5     ', 6333, 727);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Rev.2:17b    ', 6424, 728);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Rev.9:4      ', 6512, 729);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Rev.13:16-17 ', 6588, 730);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Rev.14:3     ', 6593, 731);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (86, N'Rev.19:12-13 ', 6682, 732);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (87, N'Mark2:21     ', 1042, 733);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (87, N'Mark2:22     ', 1043, 734);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (87, N'Luke5:36     ', 1808, 735);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (87, N'Luke13:8-9   ', 2189, 736);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (87, N'2Cor.11:16   ', 5257, 737);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (87, N'2Cor.13:5b   ', 5309, 738);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (87, N'Rev.2:5      ', 6409, 739);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (87, N'Rev.2:16     ', 6422, 740);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'Mat.12:24    ', 323, 741);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'Mark2:21     ', 1042, 742);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'Mark2:22     ', 1043, 743);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'Luke5:36     ', 1808, 744);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'Luke13:8-9   ', 2189, 745);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'John10:10    ', 3095, 746);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'Rom.13:1b    ', 4631, 747);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'Rom.14:14    ', 4661, 748);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'1Cor.15:36-38', 5075, 749);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'2Cor.11:16   ', 5257, 750);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'2Cor.12:5    ', 5280, 751);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'2Cor.13:5b   ', 5309, 752);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'2Thes.2:3-4  ', 5671, 753);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'Heb.6:13-15  ', 5915, 754);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'Rev.2:5      ', 6409, 755);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (91, N'Rev.2:16     ', 6422, 756);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.1:24-25  ', 12, 757);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.2:5-6    ', 16, 758);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.3:11-12  ', 37, 759);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.4:4      ', 46, 760);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.5:13b    ', 74, 761);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.5:14-15  ', 76, 762);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.5:17     ', 78, 763);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.5:25-26  ', 85, 764);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.5:37     ', 94, 765);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.6:5      ', 108, 766);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.6:7      ', 110, 767);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.6:8      ', 111, 768);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.6:9-13   ', 112, 769);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.6:34     ', 134, 770);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.7:1-2    ', 135, 771);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.7:3      ', 136, 772);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.7:9      ', 141, 773);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.7:10     ', 142, 774);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.7:16b    ', 148, 775);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.7:18     ', 150, 776);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.7:19     ', 151, 777);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.8:4      ', 162, 778);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.8:8      ', 165, 779);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.8:10     ', 167, 780);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.8:20     ', 175, 781);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.8:28     ', 184, 782);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.9:36     ', 234, 783);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.10:5-6   ', 238, 784);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.10:19-20 ', 248, 785);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.10:24    ', 252, 786);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.10:28    ', 257, 787);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.11:4-6   ', 272, 788);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.11:11    ', 282, 789);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:2     ', 301, 790);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:3-4   ', 302, 791);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:5     ', 303, 792);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:7     ', 305, 793);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:11    ', 310, 794);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:15-18 ', 317, 795);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:19    ', 318, 796);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:20    ', 319, 797);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:23    ', 322, 798);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:24    ', 323, 799);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:25    ', 324, 800);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:29a   ', 329, 801);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:30    ', 331, 802);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:31    ', 332, 803);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:32    ', 333, 804);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:39    ', 340, 805);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.12:43    ', 344, 806);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.13:5-6   ', 356, 807);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.15:20    ', 454, 808);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.16:3     ', 478, 809);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.16:4a    ', 479, 810);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.16:8     ', 484, 811);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.16:9-10  ', 485, 812);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.16:11a   ', 487, 813);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.16:23    ', 500, 814);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.17:20    ', 526, 815);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.17:27    ', 535, 816);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.18:12b   ', 546, 817);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.18:13    ', 547, 818);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.19:18-19 ', 590, 819);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.20:13    ', 614, 820);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.20:14-15 ', 616, 821);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.21:25b   ', 659, 822);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.21:42    ', 682, 823);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.22:16    ', 698, 824);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.22:16-17 ', 699, 825);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.23:37    ', 753, 826);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.24:38-39 ', 782, 827);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.25:3     ', 792, 828);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.25:9     ', 798, 829);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.25:12    ', 801, 830);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.25:13    ', 802, 831);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mat.26:39    ', 862, 832);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark1:7      ', 985, 833);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark1:22     ', 998, 834);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark1:34     ', 1011, 835);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark1:43-44  ', 1018, 836);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark1:45     ', 1019, 837);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark2:2      ', 1021, 838);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark2:4      ', 1023, 839);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark2:7      ', 1026, 840);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark2:12     ', 1030, 841);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark2:17     ', 1036, 842);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark2:18b    ', 1038, 843);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark2:19a    ', 1039, 844);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark2:19b    ', 1040, 845);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark2:21     ', 1042, 846);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark2:22     ', 1043, 847);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark2:24     ', 1045, 848);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark2:25-26  ', 1046, 849);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark2:27-28  ', 1047, 850);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark3:9-10   ', 1058, 851);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark3:12     ', 1060, 852);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark3:20     ', 1063, 853);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark3:24-25  ', 1067, 854);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark3:26     ', 1068, 855);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark3:27     ', 1069, 856);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark3:28-29  ', 1070, 857);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark4:5-6    ', 1081, 858);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark4:13     ', 1087, 859);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark4:16-17  ', 1090, 860);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark4:40b    ', 1114, 861);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark5:37     ', 1146, 862);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark6:11     ', 1166, 863);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark6:31b    ', 1183, 864);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark7:15     ', 1216, 865);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark8:17a    ', 1251, 866);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark8:17b    ', 1252, 867);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark8:18     ', 1254, 868);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark8:18-19  ', 1255, 869);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark8:33     ', 1273, 870);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark12:32-33 ', 1450, 871);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark13:14-16 ', 1473, 872);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark15:23    ', 1587, 873);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark16:6     ', 1613, 874);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark16:8a    ', 1615, 875);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark16:12-13 ', 1621, 876);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Mark16:14    ', 1622, 877);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke1:7      ', 1631, 878);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke1:36-37  ', 1654, 879);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke2:25-26  ', 1698, 880);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke2:44-45  ', 1708, 881);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke2:49b    ', 1713, 882);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke2:50     ', 1714, 883);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke3:13     ', 1727, 884);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke4:42     ', 1772, 885);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke5:21b    ', 1794, 886);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke5:31-32  ', 1804, 887);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke5:36     ', 1808, 888);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke6:2      ', 1812, 889);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke6:3-4    ', 1813, 890);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke6:35     ', 1844, 891);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke6:46     ', 1857, 892);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke6:47-48  ', 1858, 893);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke7:6-7    ', 1865, 894);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke7:44b    ', 1908, 895);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke7:45     ', 1909, 896);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke8:6      ', 1918, 897);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke8:13     ', 1926, 898);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke8:43-44  ', 1962, 899);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke8:47     ', 1966, 900);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke9:27     ', 2004, 901);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke9:52-53  ', 2028, 902);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke13:3     ', 2183, 903);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke13:5     ', 2185, 904);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke13:7a    ', 2187, 905);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke13:8-9   ', 2189, 906);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke13:15    ', 2194, 907);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke13:16    ', 2195, 908);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke15:3-4   ', 2249, 909);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke15:7     ', 2251, 910);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke15:15-16 ', 2260, 911);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke17:1-2   ', 2308, 912);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke17:7-8   ', 2314, 913);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke17:9     ', 2315, 914);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke18:1-2   ', 2340, 915);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke18:4     ', 2342, 916);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke18:4-5   ', 2343, 917);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke18:6-7   ', 2344, 918);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke18:11-12 ', 2348, 919);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke18:13    ', 2349, 920);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke20:34-36 ', 2451, 921);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke21:21-22 ', 2474, 922);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke22:31-32 ', 2510, 923);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke23:13-14 ', 2565, 924);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke23:15-16 ', 2566, 925);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke23:22b   ', 2571, 926);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke23:28-29 ', 2576, 927);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke23:40    ', 2588, 928);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke23:41    ', 2589, 929);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Luke24:15-16 ', 2613, 930);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John1:12-13  ', 2654, 931);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John2:9-10   ', 2710, 932);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John3:16     ', 2736, 933);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John3:17     ', 2737, 934);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John3:18     ', 2738, 935);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John4:1-3    ', 2756, 936);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John4:11     ', 2765, 937);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John4:17     ', 2770, 938);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John4:17-18  ', 2771, 939);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John4:21     ', 2774, 940);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John4:27     ', 2780, 941);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John4:28-29  ', 2781, 942);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John5:7      ', 2812, 943);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John5:19     ', 2824, 944);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John5:44     ', 2844, 945);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John5:45     ', 2845, 946);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John6:41-42  ', 2886, 947);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John6:43     ', 2888, 948);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John7:10     ', 2927, 949);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John7:12     ', 2929, 950);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John7:15     ', 2932, 951);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John7:16-17  ', 2933, 952);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John7:31     ', 2949, 953);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John7:40-41  ', 2959, 954);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John7:42     ', 2960, 955);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John7:43-44  ', 2961, 956);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John10:1-2   ', 3088, 957);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John10:4-5   ', 3090, 958);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John10:6     ', 3091, 959);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John10:10    ', 3095, 960);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John11:51-52 ', 3171, 961);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John12:4-5   ', 3181, 962);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John12:6     ', 3182, 963);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John12:42-43 ', 3217, 964);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John12:46    ', 3219, 965);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John12:48    ', 3221, 966);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John12:49    ', 3222, 967);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John13:18    ', 3239, 968);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John13:28-29 ', 3251, 969);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John14:24    ', 3287, 970);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John15:15    ', 3311, 971);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John16:16    ', 3337, 972);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John16:17    ', 3338, 973);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John16:18b   ', 3341, 974);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John18:8-9   ', 3389, 975);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John18:17a   ', 3396, 976);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John18:17b   ', 3397, 977);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John18:20    ', 3400, 978);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John18:37a   ', 3421, 979);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John19:32-34 ', 3467, 980);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'John20:6-7   ', 3480, 981);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts1:3-5    ', 3551, 982);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts1:7-8    ', 3553, 983);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts2:7      ', 3571, 984);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts2:22-24  ', 3581, 985);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts4:19-20  ', 3627, 986);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts4:21-22  ', 3628, 987);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts5:4a     ', 3641, 988);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts5:4c     ', 3643, 989);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts6:9-10   ', 3682, 990);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts7:4-5    ', 3690, 991);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts7:19     ', 3701, 992);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts8:32     ', 3763, 993);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts10:39-42 ', 3842, 994);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts10:46-47 ', 3846, 995);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts13:9-10  ', 3912, 996);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts13:11a   ', 3913, 997);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts14:15-17 ', 3956, 998);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts14:18    ', 3957, 999);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts15:10    ', 3974, 1000);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts15:28-29 ', 3985, 1001);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts16:37b   ', 4026, 1002);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts17:12    ', 4037, 1003);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts17:21    ', 4047, 1004);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts18:9-10  ', 4065, 1005);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts19:2     ', 4080, 1006);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts19:24-26 ', 4101, 1007);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts20:18-21 ', 4130, 1008);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts20:22-23 ', 4131, 1009);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts20:26-27 ', 4134, 1010);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts21:12    ', 4152, 1011);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts21:13b   ', 4154, 1012);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts21:20-21 ', 4160, 1013);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts21:38    ', 4178, 1014);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts21:39    ', 4179, 1015);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts23:21    ', 4229, 1016);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts23:22    ', 4230, 1017);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts24:4     ', 4239, 1018);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts25:17-19 ', 4264, 1019);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts26:19-20 ', 4286, 1020);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts26:22-23 ', 4288, 1021);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts26:26    ', 4291, 1022);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts27:9-10  ', 4304, 1023);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts27:23-24 ', 4314, 1024);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts27:30-31 ', 4319, 1025);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts28:17-18 ', 4347, 1026);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Acts28:19    ', 4348, 1027);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.1:13     ', 4360, 1028);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.1:16     ', 4362, 1029);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.1:20-21  ', 4365, 1030);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.1:28-32  ', 4369, 1031);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.2:9-11   ', 4375, 1032);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.2:12-13  ', 4376, 1033);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.2:14-16  ', 4377, 1034);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.2:17-21  ', 4378, 1035);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.2:21     ', 4379, 1036);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.2:22a    ', 4380, 1037);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.2:26     ', 4384, 1038);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.2:28-29  ', 4386, 1039);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.3:3b     ', 4391, 1040);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.3:4      ', 4392, 1041);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.3:5b     ', 4394, 1042);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.3:6      ', 4396, 1043);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.3:8a     ', 4398, 1044);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.3:9-11   ', 4402, 1045);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.3:12     ', 4403, 1046);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.3:13-17  ', 4404, 1047);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.3:18     ', 4405, 1048);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.3:19-20  ', 4406, 1049);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.3:22-26  ', 4408, 1050);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.3:27e    ', 4413, 1051);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.3:29b    ', 4416, 1052);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.3:31b    ', 4419, 1053);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.4:2      ', 4421, 1054);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.4:4-8    ', 4424, 1055);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.4:10-12  ', 4429, 1056);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.4:13     ', 4430, 1057);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.4:14-15  ', 4431, 1058);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.4:16-17  ', 4432, 1059);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.6:2a     ', 4451, 1060);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.6:5-7    ', 4455, 1061);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.6:8-9    ', 4456, 1062);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.6:12-13  ', 4459, 1063);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.6:14     ', 4460, 1064);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.6:15b    ', 4462, 1065);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.6:15c    ', 4463, 1066);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.6:16     ', 4464, 1067);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.7:3      ', 4475, 1068);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.7:18-19  ', 4490, 1069);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.7:20     ', 4491, 1070);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.8:1      ', 4496, 1071);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.8:3-4    ', 4498, 1072);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.8:6-8    ', 4500, 1073);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.8:26-27  ', 4516, 1074);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.8:32     ', 4521, 1075);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.8:38-39  ', 4529, 1076);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.9:1-2    ', 4530, 1077);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.9:6      ', 4532, 1078);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.9:6-7    ', 4533, 1079);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.9:8      ', 4534, 1080);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.9:10-13  ', 4536, 1081);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.10:2-3   ', 4558, 1082);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.10:6-7   ', 4561, 1083);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.10:11    ', 4567, 1084);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.10:12-13 ', 4568, 1085);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.10:14a   ', 4569, 1086);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.10:14b   ', 4570, 1087);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.10:15a   ', 4572, 1088);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.10:16a   ', 4574, 1089);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.10:18a   ', 4577, 1090);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.10:19a   ', 4579, 1091);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.10:19b   ', 4580, 1092);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.10:20    ', 4581, 1093);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:1a    ', 4583, 1094);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:1b    ', 4584, 1095);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:2a    ', 4585, 1096);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:2b    ', 4586, 1097);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:4b    ', 4589, 1098);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:5-6   ', 4590, 1099);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:7-8   ', 4592, 1100);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:9-10  ', 4593, 1101);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:11a   ', 4594, 1102);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:11b   ', 4595, 1103);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:15    ', 4598, 1104);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:17-18 ', 4600, 1105);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:20-21 ', 4603, 1106);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:23    ', 4605, 1107);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.11:25-26 ', 4607, 1108);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.12:1-2   ', 4617, 1109);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.12:3     ', 4618, 1110);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.12:4-5   ', 4619, 1111);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.12:9-13  ', 4622, 1112);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.12:14    ', 4623, 1113);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.12:16a   ', 4625, 1114);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.12:16b   ', 4626, 1115);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.12:17-19 ', 4627, 1116);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.12:21    ', 4629, 1117);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.13:1b    ', 4631, 1118);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.13:3     ', 4633, 1119);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.13:3-4   ', 4634, 1120);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.13:4     ', 4635, 1121);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.13:5     ', 4636, 1122);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.13:8     ', 4639, 1123);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.13:9     ', 4640, 1124);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.13:10    ', 4641, 1125);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.13:13-14 ', 4645, 1126);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.14:1     ', 4646, 1127);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.14:3     ', 4648, 1128);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.14:13    ', 4660, 1129);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.14:14    ', 4661, 1130);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.14:21    ', 4668, 1131);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.16:17-18 ', 4710, 1132);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.1:4-8   ', 4720, 1133);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.2:11a   ', 4745, 1134);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.2:11b   ', 4746, 1135);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.3:1     ', 4752, 1136);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.4:6     ', 4778, 1137);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.4:7b    ', 4780, 1138);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.4:7c    ', 4781, 1139);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.4:18-20 ', 4790, 1140);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.5:12b   ', 4803, 1141);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.7:29-31 ', 4860, 1142);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.9:18    ', 4906, 1143);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.9:19-22 ', 4907, 1144);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.10:6    ', 4915, 1145);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.10:24   ', 4936, 1146);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.10:25-26', 4937, 1147);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.10:28-29', 4939, 1148);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.11:14-15', 4955, 1149);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.13:4-7  ', 5009, 1150);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.14:27-28', 5040, 1151);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:1-2  ', 5049, 1152);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:9-10 ', 5051, 1153);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:12   ', 5053, 1154);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:13-15', 5054, 1155);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:16-18', 5055, 1156);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:29b  ', 5066, 1157);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:32b  ', 5070, 1158);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:33   ', 5071, 1159);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:34   ', 5072, 1160);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:36-38', 5075, 1161);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:39   ', 5076, 1162);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:46   ', 5083, 1163);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:50   ', 5086, 1164);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:51-52', 5087, 1165);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.15:58   ', 5093, 1166);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Cor.16:2    ', 5095, 1167);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.1:8-11  ', 5122, 1168);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.1:12    ', 5123, 1169);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.1:13-14 ', 5124, 1170);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.1:17a   ', 5126, 1171);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.1:17b   ', 5127, 1172);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.1:18    ', 5128, 1173);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.1:19    ', 5129, 1174);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.1:23    ', 5132, 1175);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.1:24    ', 5133, 1176);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.2:1     ', 5134, 1177);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.2:2     ', 5135, 1178);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.2:3     ', 5136, 1179);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.2:4     ', 5137, 1180);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.2:5     ', 5138, 1181);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.2:6-7   ', 5139, 1182);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.2:10-11 ', 5141, 1183);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.2:12-13 ', 5142, 1184);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.2:17    ', 5145, 1185);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.3:1b    ', 5147, 1186);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.3:2-3   ', 5148, 1187);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.3:5-6   ', 5150, 1188);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.3:7-8   ', 5151, 1189);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.3:10    ', 5153, 1190);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.3:12-13 ', 5155, 1191);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.3:14-16 ', 5157, 1192);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.4:1-2   ', 5160, 1193);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.4:3-4   ', 5161, 1194);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.4:5     ', 5162, 1195);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.4:7-10  ', 5164, 1196);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.4:16    ', 5169, 1197);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.4:17-18 ', 5170, 1198);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.5:2-3   ', 5172, 1199);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.5:4     ', 5173, 1200);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.5:6-8   ', 5175, 1201);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.5:12    ', 5179, 1202);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.5:14-15 ', 5181, 1203);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.5:16    ', 5182, 1204);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.5:17-19 ', 5183, 1205);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.5:21    ', 5185, 1206);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.6:1-2   ', 5186, 1207);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.6:3-10  ', 5188, 1208);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.6:11-13 ', 5189, 1209);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.6:14    ', 5190, 1210);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.6:17-18 ', 5194, 1211);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.7:2     ', 5196, 1212);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.7:3     ', 5197, 1213);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.7:5     ', 5199, 1214);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.7:6-7   ', 5200, 1215);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.7:8-9   ', 5201, 1216);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.7:12    ', 5205, 1217);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.7:13-14 ', 5207, 1218);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.8:1-6   ', 5210, 1219);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.8:8-9   ', 5212, 1220);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.8:10-11 ', 5213, 1221);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.8:12    ', 5214, 1222);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.8:13-15 ', 5215, 1223);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.8:18-21 ', 5217, 1224);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.9:3-4   ', 5222, 1225);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.9:5     ', 5223, 1226);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.9:7     ', 5225, 1227);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.9:11-12 ', 5228, 1228);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.10:1-2  ', 5231, 1229);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.10:3-6  ', 5232, 1230);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.10:8    ', 5235, 1231);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.10:9-10 ', 5236, 1232);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.10:12   ', 5238, 1233);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.10:13   ', 5239, 1234);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.10:14-16', 5240, 1235);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.10:17-18', 5241, 1236);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.11:2-3  ', 5243, 1237);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.11:4    ', 5244, 1238);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.11:5    ', 5245, 1239);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.11:6    ', 5246, 1240);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.11:8-9  ', 5248, 1241);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.11:10   ', 5249, 1242);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.11:11b  ', 5251, 1243);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.11:14   ', 5255, 1244);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.11:15   ', 5256, 1245);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.11:16   ', 5257, 1246);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.11:17   ', 5258, 1247);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.11:29a  ', 5272, 1248);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.11:29b  ', 5273, 1249);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.11:31   ', 5275, 1250);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:1    ', 5277, 1251);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:2    ', 5278, 1252);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:3-4  ', 5279, 1253);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:5    ', 5280, 1254);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:6-7  ', 5281, 1255);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:7    ', 5282, 1256);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:11b  ', 5288, 1257);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:13a  ', 5290, 1258);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:14a  ', 5292, 1259);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:14b  ', 5293, 1260);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:16   ', 5296, 1261);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:17   ', 5297, 1262);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:18a  ', 5298, 1263);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:18b  ', 5299, 1264);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:18c  ', 5300, 1265);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.12:20-21', 5303, 1266);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.13:2-3  ', 5305, 1267);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.13:5a   ', 5308, 1268);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.13:5b   ', 5309, 1269);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.13:6    ', 5310, 1270);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.13:7    ', 5311, 1271);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.13:8    ', 5312, 1272);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Cor.13:10   ', 5314, 1273);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Gal.1:1-5    ', 5319, 1274);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Gal.2:1-2    ', 5333, 1275);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Gal.2:3-5    ', 5334, 1276);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Gal.2:6-10   ', 5335, 1277);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Gal.2:19-20  ', 5345, 1278);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Gal.3:15     ', 5358, 1279);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Gal.3:16b    ', 5360, 1280);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Gal.3:17     ', 5361, 1281);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Gal.4:1-2    ', 5374, 1282);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Gal.4:12-14  ', 5381, 1283);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Gal.4:21     ', 5387, 1284);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Gal.4:26-27  ', 5392, 1285);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Gal.6:1      ', 5422, 1286);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Gal.6:17     ', 5437, 1287);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Eph.1:15-19  ', 5444, 1288);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Eph.1:20-23  ', 5445, 1289);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Eph.2:8-9    ', 5447, 1290);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Eph.2:11-12  ', 5449, 1291);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Eph.2:19-22  ', 5453, 1292);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Eph.4:9      ', 5462, 1293);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Eph.4:11-16  ', 5464, 1294);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Eph.4:29     ', 5470, 1295);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.1:15-17', 5509, 1296);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.1:18-20', 5512, 1297);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.1:22   ', 5514, 1298);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.1:27-30', 5517, 1299);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.2:1-4  ', 5518, 1300);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.2:5-8  ', 5519, 1301);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.2:12-13', 5521, 1302);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.2:14-16', 5522, 1303);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.2:20-21', 5525, 1304);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.2:27   ', 5529, 1305);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.3:1b   ', 5533, 1306);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.3:3-4  ', 5535, 1307);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.3:8-11 ', 5538, 1308);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.3:12   ', 5539, 1309);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.3:13-14', 5540, 1310);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.4:6    ', 5551, 1311);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.4:11   ', 5555, 1312);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.4:15-16', 5558, 1313);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Philp.4:17   ', 5559, 1314);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Col.1:9-11   ', 5569, 1315);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Col.1:21-23  ', 5571, 1316);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Col.2:18-19  ', 5581, 1317);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Col.2:20-23  ', 5582, 1318);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Col.3:1-2    ', 5584, 1319);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.1:2-5  ', 5615, 1320);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.1:8    ', 5617, 1321);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.2:1-2  ', 5619, 1322);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.2:3-4  ', 5620, 1323);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.2:5-7  ', 5621, 1324);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.2:7-8  ', 5622, 1325);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.2:9    ', 5623, 1326);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.2:13   ', 5625, 1327);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.2:14-16', 5626, 1328);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.4:3-6  ', 5640, 1329);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.4:7    ', 5641, 1330);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.4:8    ', 5642, 1331);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.4:9-10 ', 5643, 1332);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.4:10-12', 5644, 1333);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.4:13   ', 5645, 1334);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Thes.5:3    ', 5650, 1335);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Thes.2:1-3  ', 5670, 1336);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Thes.2:3-4  ', 5671, 1337);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Thes.2:5    ', 5672, 1338);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Thes.3:7-9  ', 5685, 1339);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Tim.1:3-4   ', 5695, 1340);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Tim.1:18-20 ', 5702, 1341);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Tim.3:7     ', 5715, 1342);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Tim.4:12    ', 5729, 1343);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Tim.4:14    ', 5731, 1344);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Tim.5:8     ', 5739, 1345);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Tim.5:9-10  ', 5740, 1346);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Tim.6:2a    ', 5753, 1347);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Tim.1:8-12  ', 5768, 1348);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Titus1:5-6   ', 5817, 1349);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Titus1:7-9   ', 5818, 1350);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Titus1:13-14 ', 5822, 1351);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Titus2:2-5   ', 5826, 1352);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Titus2:6-8   ', 5827, 1353);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Phile.0:8-14 ', 5846, 1354);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Phile.0:15-16', 5847, 1355);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.1:14     ', 5864, 1356);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.2:1      ', 5865, 1357);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.2:5      ', 5867, 1358);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.2:8      ', 5870, 1359);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.2:8-9    ', 5871, 1360);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.2:11-13  ', 5873, 1361);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.6:13-15  ', 5915, 1362);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.7:5-6    ', 5919, 1363);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.7:11     ', 5923, 1364);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.7:13-14  ', 5925, 1365);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.7:26-27  ', 5932, 1366);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.9:2-5    ', 5941, 1367);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.9:6-10   ', 5942, 1368);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.10:8-9   ', 5957, 1369);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.10:18    ', 5962, 1370);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.10:19-25 ', 5963, 1371);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.10:26-27 ', 5964, 1372);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.11:5     ', 5979, 1373);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.11:27    ', 5996, 1374);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.11:28    ', 5997, 1375);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.11:39-40 ', 6004, 1376);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.12:14-16 ', 6016, 1377);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.12:25-26 ', 6020, 1378);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.12:27    ', 6021, 1379);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Heb.13:17    ', 6038, 1380);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James1:4     ', 6049, 1381);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James1:5     ', 6050, 1382);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James1:6     ', 6051, 1383);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James1:7-8   ', 6052, 1384);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James1:13    ', 6056, 1385);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James1:16    ', 6058, 1386);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James1:17    ', 6059, 1387);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James1:19-20 ', 6061, 1388);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James1:22    ', 6063, 1389);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James1:23-24 ', 6064, 1390);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James1:25    ', 6065, 1391);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James1:26    ', 6066, 1392);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James2:1     ', 6068, 1393);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James2:2-4   ', 6069, 1394);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James2:5     ', 6070, 1395);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James2:6b    ', 6072, 1396);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James2:7     ', 6073, 1397);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James2:14a   ', 6079, 1398);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James2:14b   ', 6080, 1399);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James2:15-16 ', 6081, 1400);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James2:17    ', 6082, 1401);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James3:2b    ', 6093, 1402);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James3:10    ', 6099, 1403);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James4:1b    ', 6111, 1404);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James4:2-3   ', 6112, 1405);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James4:13-14 ', 6125, 1406);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'James5:17-18 ', 6145, 1407);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Pet.1:6-9   ', 6149, 1408);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Pet.1:12    ', 6151, 1409);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Pet.3:7     ', 6175, 1410);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Pet.3:10-12 ', 6177, 1411);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Pet.4:4-5   ', 6186, 1412);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Pet.4:12-13 ', 6192, 1413);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1Pet.5:1-4   ', 6198, 1414);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Pet.2:21    ', 6228, 1415);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'2Pet.3:17-18 ', 6239, 1416);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John1:5     ', 6245, 1417);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John1:6-7   ', 6246, 1418);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John1:8     ', 6247, 1419);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John1:10    ', 6249, 1420);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John2:1     ', 6250, 1421);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John2:1-2   ', 6251, 1422);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John2:4-5   ', 6253, 1423);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John2:7     ', 6255, 1424);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John2:10-11 ', 6258, 1425);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John2:15    ', 6265, 1426);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John2:15-16 ', 6266, 1427);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John2:19    ', 6269, 1428);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John2:21    ', 6271, 1429);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John2:22a   ', 6272, 1430);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John2:23    ', 6274, 1431);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John2:27    ', 6279, 1432);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John2:28    ', 6280, 1433);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John3:1b    ', 6283, 1434);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John3:2a    ', 6284, 1435);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John3:5     ', 6288, 1436);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John3:6     ', 6289, 1437);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John3:7-8   ', 6290, 1438);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John3:9     ', 6292, 1439);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John3:10    ', 6293, 1440);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John3:11-12 ', 6294, 1441);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John3:13    ', 6296, 1442);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John3:14    ', 6297, 1443);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John3:15    ', 6298, 1444);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John3:18    ', 6301, 1445);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John3:21-22 ', 6303, 1446);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John4:1     ', 6306, 1447);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John4:2-3   ', 6307, 1448);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John4:6a    ', 6310, 1449);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John4:8     ', 6313, 1450);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John4:10    ', 6315, 1451);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John4:12a   ', 6317, 1452);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John4:18    ', 6325, 1453);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John4:20    ', 6327, 1454);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John5:3     ', 6331, 1455);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John5:5     ', 6333, 1456);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John5:6     ', 6334, 1457);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John5:10    ', 6337, 1458);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John5:12    ', 6339, 1459);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John5:16a   ', 6343, 1460);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John5:16b   ', 6344, 1461);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John5:17    ', 6345, 1462);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'1John5:18    ', 6346, 1463);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Jude0:5-7    ', 6380, 1464);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Jude0:9      ', 6382, 1465);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Jude0:10     ', 6383, 1466);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Jude0:19     ', 6389, 1467);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.1:17-18  ', 6404, 1468);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.2:1-3    ', 6407, 1469);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.2:5      ', 6409, 1470);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.2:8-9    ', 6413, 1471);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.2:10a    ', 6414, 1472);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.2:11b    ', 6418, 1473);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.2:12-13  ', 6419, 1474);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.2:16     ', 6422, 1475);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.2:17b    ', 6424, 1476);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.2:21     ', 6427, 1477);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.2:22-23  ', 6428, 1478);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.2:24-25  ', 6430, 1479);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.3:2      ', 6434, 1480);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.3:3b     ', 6436, 1481);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.3:4      ', 6437, 1482);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.3:5      ', 6438, 1483);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.3:7-8    ', 6440, 1484);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.3:9a     ', 6441, 1485);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.3:11     ', 6444, 1486);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.3:12     ', 6445, 1487);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.3:14-15  ', 6447, 1488);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.3:16     ', 6449, 1489);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.3:17-18  ', 6450, 1490);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.4:8      ', 6461, 1491);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.5:3      ', 6465, 1492);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.5:4      ', 6466, 1493);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.5:5      ', 6467, 1494);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.6:6      ', 6481, 1495);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.6:10     ', 6485, 1496);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.7:1      ', 6489, 1497);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.7:2-3    ', 6490, 1498);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.7:9-10   ', 6492, 1499);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.7:16-17  ', 6498, 1500);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.9:4      ', 6512, 1501);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.9:5      ', 6513, 1502);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.10:4     ', 6527, 1503);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.10:5-7   ', 6528, 1504);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.11:9     ', 6542, 1505);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.13:8     ', 6580, 1506);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.13:15    ', 6587, 1507);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.13:16-17 ', 6588, 1508);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.14:3     ', 6593, 1509);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.16:18    ', 6632, 1510);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.16:20    ', 6635, 1511);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.17:12    ', 6649, 1512);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.18:7     ', 6660, 1513);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.19:10b   ', 6679, 1514);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.19:12-13 ', 6682, 1515);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.20:2-3   ', 6690, 1516);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.20:4a    ', 6692, 1517);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.20:5a    ', 6694, 1518);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.20:6     ', 6696, 1519);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.20:11    ', 6700, 1520);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.20:15    ', 6706, 1521);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rev.21:1b    ', 6708, 1522);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (92, N'Rom.7:19T    ', 6759, 1523);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.1:24-25  ', 12, 1524);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.2:5-6    ', 16, 1525);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.4:4      ', 46, 1526);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.5:13b    ', 74, 1527);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.5:14-15  ', 76, 1528);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.5:17     ', 78, 1529);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.5:25-26  ', 85, 1530);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.6:9-13   ', 112, 1531);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.7:3      ', 136, 1532);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.7:16b    ', 148, 1533);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.7:18     ', 150, 1534);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.8:8      ', 165, 1535);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.8:20     ', 175, 1536);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.10:5-6   ', 238, 1537);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.10:19-20 ', 248, 1538);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.10:24    ', 252, 1539);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.10:28    ', 257, 1540);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.11:11    ', 282, 1541);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.12:3-4   ', 302, 1542);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.12:7     ', 305, 1543);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.12:11    ', 310, 1544);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.12:19    ', 318, 1545);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.12:20    ', 319, 1546);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.12:25    ', 324, 1547);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.12:31    ', 332, 1548);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.12:32    ', 333, 1549);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.12:39    ', 340, 1550);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.12:43    ', 344, 1551);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.15:20    ', 454, 1552);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.16:3     ', 478, 1553);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.16:4a    ', 479, 1554);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.16:9-10  ', 485, 1555);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.16:23    ', 500, 1556);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.18:12b   ', 546, 1557);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.19:18-19 ', 590, 1558);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.20:14-15 ', 616, 1559);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.22:16    ', 698, 1560);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.22:16-17 ', 699, 1561);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.23:37    ', 753, 1562);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.24:38-39 ', 782, 1563);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.25:13    ', 802, 1564);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mat.26:39    ', 862, 1565);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark1:22     ', 998, 1566);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark1:34     ', 1011, 1567);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark2:7      ', 1026, 1568);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark2:17     ', 1036, 1569);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark2:18b    ', 1038, 1570);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark2:25-26  ', 1046, 1571);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark2:27-28  ', 1047, 1572);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark3:24-25  ', 1067, 1573);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark3:26     ', 1068, 1574);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark3:27     ', 1069, 1575);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark3:28-29  ', 1070, 1576);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark4:13     ', 1087, 1577);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark4:16-17  ', 1090, 1578);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark5:37     ', 1146, 1579);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark6:11     ', 1166, 1580);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark6:31b    ', 1183, 1581);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark8:17b    ', 1252, 1582);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark8:18     ', 1254, 1583);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark8:33     ', 1273, 1584);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark12:32-33 ', 1450, 1585);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark13:14-16 ', 1473, 1586);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark15:23    ', 1587, 1587);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Mark16:12-13 ', 1621, 1588);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke5:21b    ', 1794, 1589);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke5:31-32  ', 1804, 1590);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke5:36     ', 1808, 1591);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke6:3-4    ', 1813, 1592);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke6:46     ', 1857, 1593);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke6:47-48  ', 1858, 1594);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke7:6-7    ', 1865, 1595);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke7:44b    ', 1908, 1596);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke7:45     ', 1909, 1597);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke8:13     ', 1926, 1598);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke9:52-53  ', 2028, 1599);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke13:7a    ', 2187, 1600);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke13:8-9   ', 2189, 1601);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke13:15    ', 2194, 1602);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke15:3-4   ', 2249, 1603);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke17:7-8   ', 2314, 1604);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke18:1-2   ', 2340, 1605);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke18:4-5   ', 2343, 1606);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke18:6-7   ', 2344, 1607);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke18:13    ', 2349, 1608);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke20:34-36 ', 2451, 1609);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke21:21-22 ', 2474, 1610);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Luke23:28-29 ', 2576, 1611);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John1:12-13  ', 2654, 1612);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John2:9-10   ', 2710, 1613);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John3:16     ', 2736, 1614);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John3:17     ', 2737, 1615);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John3:18     ', 2738, 1616);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John4:17-18  ', 2771, 1617);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John4:21     ', 2774, 1618);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John5:7      ', 2812, 1619);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John5:19     ', 2824, 1620);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John5:44     ', 2844, 1621);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John7:10     ', 2927, 1622);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John7:16-17  ', 2933, 1623);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John10:1-2   ', 3088, 1624);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John10:4-5   ', 3090, 1625);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John10:6     ', 3091, 1626);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John10:10    ', 3095, 1627);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John11:51-52 ', 3171, 1628);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John12:4-5   ', 3181, 1629);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John12:6     ', 3182, 1630);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John12:42-43 ', 3217, 1631);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John12:49    ', 3222, 1632);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John15:15    ', 3311, 1633);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John16:16    ', 3337, 1634);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John16:17    ', 3338, 1635);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John19:32-34 ', 3467, 1636);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'John20:6-7   ', 3480, 1637);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts1:3-5    ', 3551, 1638);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts1:7-8    ', 3553, 1639);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts5:4a     ', 3641, 1640);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts5:4c     ', 3643, 1641);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts6:9-10   ', 3682, 1642);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts7:4-5    ', 3690, 1643);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts8:32     ', 3763, 1644);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts10:39-42 ', 3842, 1645);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts15:10    ', 3974, 1646);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts17:12    ', 4037, 1647);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts19:24-26 ', 4101, 1648);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts20:18-21 ', 4130, 1649);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts20:22-23 ', 4131, 1650);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts21:13b   ', 4154, 1651);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts21:20-21 ', 4160, 1652);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts23:21    ', 4229, 1653);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts26:19-20 ', 4286, 1654);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Acts27:23-24 ', 4314, 1655);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.1:20-21  ', 4365, 1656);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.1:28-32  ', 4369, 1657);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.2:12-13  ', 4376, 1658);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.2:28-29  ', 4386, 1659);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.3:9-11   ', 4402, 1660);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.3:13-17  ', 4404, 1661);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.3:31b    ', 4419, 1662);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.4:2      ', 4421, 1663);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.4:4-8    ', 4424, 1664);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.4:10-12  ', 4429, 1665);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.4:13     ', 4430, 1666);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.4:14-15  ', 4431, 1667);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.4:16-17  ', 4432, 1668);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.6:12-13  ', 4459, 1669);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.6:14     ', 4460, 1670);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.6:15b    ', 4462, 1671);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.7:18-19  ', 4490, 1672);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.7:20     ', 4491, 1673);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.8:6-8    ', 4500, 1674);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.8:26-27  ', 4516, 1675);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.8:32     ', 4521, 1676);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.8:38-39  ', 4529, 1677);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.9:6-7    ', 4533, 1678);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.9:8      ', 4534, 1679);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.9:10-13  ', 4536, 1680);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.10:2-3   ', 4558, 1681);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.11:5-6   ', 4590, 1682);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.11:7-8   ', 4592, 1683);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.11:11b   ', 4595, 1684);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.11:15    ', 4598, 1685);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.11:17-18 ', 4600, 1686);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.11:20-21 ', 4603, 1687);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.12:1-2   ', 4617, 1688);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.12:3     ', 4618, 1689);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.12:4-5   ', 4619, 1690);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.12:14    ', 4623, 1691);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.12:16a   ', 4625, 1692);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.12:17-19 ', 4627, 1693);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.12:21    ', 4629, 1694);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.13:1b    ', 4631, 1695);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.13:5     ', 4636, 1696);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.13:8     ', 4639, 1697);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.13:9     ', 4640, 1698);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.13:13-14 ', 4645, 1699);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.14:3     ', 4648, 1700);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.16:17-18 ', 4710, 1701);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.2:11a   ', 4745, 1702);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.2:11b   ', 4746, 1703);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.3:1     ', 4752, 1704);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.4:18-20 ', 4790, 1705);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.9:19-22 ', 4907, 1706);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.10:28-29', 4939, 1707);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.15:9-10 ', 5051, 1708);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.15:13-15', 5054, 1709);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.15:16-18', 5055, 1710);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.15:34   ', 5072, 1711);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.15:36-38', 5075, 1712);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.15:39   ', 5076, 1713);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.15:46   ', 5083, 1714);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.15:50   ', 5086, 1715);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Cor.15:51-52', 5087, 1716);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.1:12    ', 5123, 1717);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.1:13-14 ', 5124, 1718);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.1:19    ', 5129, 1719);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.2:2     ', 5135, 1720);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.2:4     ', 5137, 1721);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.2:5     ', 5138, 1722);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.2:12-13 ', 5142, 1723);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.2:17    ', 5145, 1724);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.3:2-3   ', 5148, 1725);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.3:5-6   ', 5150, 1726);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.3:12-13 ', 5155, 1727);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.4:1-2   ', 5160, 1728);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.4:5     ', 5162, 1729);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.4:7-10  ', 5164, 1730);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.4:16    ', 5169, 1731);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.4:17-18 ', 5170, 1732);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.5:4     ', 5173, 1733);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.5:6-8   ', 5175, 1734);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.5:12    ', 5179, 1735);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.5:14-15 ', 5181, 1736);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.6:3-10  ', 5188, 1737);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.6:11-13 ', 5189, 1738);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.6:17-18 ', 5194, 1739);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.7:6-7   ', 5200, 1740);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.7:8-9   ', 5201, 1741);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.7:12    ', 5205, 1742);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.7:13-14 ', 5207, 1743);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.8:8-9   ', 5212, 1744);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.8:10-11 ', 5213, 1745);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.8:12    ', 5214, 1746);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.8:13-15 ', 5215, 1747);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.8:18-21 ', 5217, 1748);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.9:5     ', 5223, 1749);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.9:7     ', 5225, 1750);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.9:11-12 ', 5228, 1751);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.10:3-6  ', 5232, 1752);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.10:8    ', 5235, 1753);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.10:12   ', 5238, 1754);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.10:13   ', 5239, 1755);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.10:14-16', 5240, 1756);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.10:17-18', 5241, 1757);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.11:6    ', 5246, 1758);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.11:8-9  ', 5248, 1759);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.11:16   ', 5257, 1760);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.11:17   ', 5258, 1761);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.11:29a  ', 5272, 1762);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.11:29b  ', 5273, 1763);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.12:1    ', 5277, 1764);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.12:2    ', 5278, 1765);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.12:5    ', 5280, 1766);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.12:13a  ', 5290, 1767);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.12:14a  ', 5292, 1768);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.12:14b  ', 5293, 1769);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.12:16   ', 5296, 1770);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.12:20-21', 5303, 1771);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.13:2-3  ', 5305, 1772);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.13:7    ', 5311, 1773);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.13:8    ', 5312, 1774);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Cor.13:10   ', 5314, 1775);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Gal.1:1-5    ', 5319, 1776);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Gal.2:1-2    ', 5333, 1777);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Gal.2:3-5    ', 5334, 1778);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Gal.2:19-20  ', 5345, 1779);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Gal.3:16b    ', 5360, 1780);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Gal.4:1-2    ', 5374, 1781);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Gal.4:12-14  ', 5381, 1782);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Eph.1:20-23  ', 5445, 1783);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Eph.2:8-9    ', 5447, 1784);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Eph.2:11-12  ', 5449, 1785);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Eph.2:19-22  ', 5453, 1786);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Eph.4:9      ', 5462, 1787);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Eph.4:11-16  ', 5464, 1788);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Eph.4:29     ', 5470, 1789);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.1:22   ', 5514, 1790);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.1:27-30', 5517, 1791);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.2:1-4  ', 5518, 1792);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.2:5-8  ', 5519, 1793);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.2:12-13', 5521, 1794);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.2:14-16', 5522, 1795);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.2:20-21', 5525, 1796);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.2:27   ', 5529, 1797);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.3:1b   ', 5533, 1798);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.3:3-4  ', 5535, 1799);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.3:8-11 ', 5538, 1800);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.3:12   ', 5539, 1801);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.3:13-14', 5540, 1802);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.4:6    ', 5551, 1803);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Philp.4:17   ', 5559, 1804);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Col.1:21-23  ', 5571, 1805);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Col.2:18-19  ', 5581, 1806);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Col.2:20-23  ', 5582, 1807);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Col.3:1-2    ', 5584, 1808);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Thes.1:2-5  ', 5615, 1809);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Thes.1:8    ', 5617, 1810);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Thes.2:3-4  ', 5620, 1811);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Thes.2:5-7  ', 5621, 1812);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Thes.2:7-8  ', 5622, 1813);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Thes.2:13   ', 5625, 1814);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Thes.2:14-16', 5626, 1815);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Thes.4:3-6  ', 5640, 1816);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Thes.4:7    ', 5641, 1817);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Thes.4:8    ', 5642, 1818);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Thes.5:3    ', 5650, 1819);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Thes.2:1-3  ', 5670, 1820);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Thes.2:3-4  ', 5671, 1821);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Tim.1:3-4   ', 5695, 1822);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Tim.6:2a    ', 5753, 1823);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Tim.1:8-12  ', 5768, 1824);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Titus1:5-6   ', 5817, 1825);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Titus1:7-9   ', 5818, 1826);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Titus2:2-5   ', 5826, 1827);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Phile.0:8-14 ', 5846, 1828);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Phile.0:15-16', 5847, 1829);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Heb.2:8-9    ', 5871, 1830);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Heb.6:13-15  ', 5915, 1831);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Heb.7:26-27  ', 5932, 1832);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Heb.10:8-9   ', 5957, 1833);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Heb.10:19-25 ', 5963, 1834);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Heb.10:26-27 ', 5964, 1835);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Heb.12:14-16 ', 6016, 1836);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Heb.12:25-26 ', 6020, 1837);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Heb.13:17    ', 6038, 1838);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'James1:5     ', 6050, 1839);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'James1:22    ', 6063, 1840);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'James1:23-24 ', 6064, 1841);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'James1:25    ', 6065, 1842);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'James1:26    ', 6066, 1843);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'James2:2-4   ', 6069, 1844);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'James2:6b    ', 6072, 1845);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'James2:14a   ', 6079, 1846);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'James2:15-16 ', 6081, 1847);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'James4:2-3   ', 6112, 1848);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Pet.1:6-9   ', 6149, 1849);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Pet.1:12    ', 6151, 1850);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Pet.4:12-13 ', 6192, 1851);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1Pet.5:1-4   ', 6198, 1852);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'2Pet.2:21    ', 6228, 1853);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John1:5     ', 6245, 1854);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John1:6-7   ', 6246, 1855);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John1:8     ', 6247, 1856);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John1:10    ', 6249, 1857);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John2:1-2   ', 6251, 1858);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John2:4-5   ', 6253, 1859);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John2:7     ', 6255, 1860);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John2:10-11 ', 6258, 1861);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John2:15    ', 6265, 1862);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John2:15-16 ', 6266, 1863);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John2:19    ', 6269, 1864);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John2:21    ', 6271, 1865);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John2:22a   ', 6272, 1866);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John2:27    ', 6279, 1867);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John2:28    ', 6280, 1868);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John3:2a    ', 6284, 1869);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John3:5     ', 6288, 1870);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John3:6     ', 6289, 1871);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John3:9     ', 6292, 1872);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John3:10    ', 6293, 1873);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John3:11-12 ', 6294, 1874);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John3:18    ', 6301, 1875);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John4:1     ', 6306, 1876);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John4:2-3   ', 6307, 1877);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John4:10    ', 6315, 1878);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John4:18    ', 6325, 1879);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John5:3     ', 6331, 1880);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John5:5     ', 6333, 1881);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John5:6     ', 6334, 1882);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'1John5:18    ', 6346, 1883);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Jude0:5-7    ', 6380, 1884);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Jude0:9      ', 6382, 1885);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Jude0:19     ', 6389, 1886);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.1:17-18  ', 6404, 1887);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.2:1-3    ', 6407, 1888);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.2:8-9    ', 6413, 1889);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.2:12-13  ', 6419, 1890);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.2:17b    ', 6424, 1891);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.2:21     ', 6427, 1892);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.2:24-25  ', 6430, 1893);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.3:3b     ', 6436, 1894);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.3:4      ', 6437, 1895);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.3:5      ', 6438, 1896);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.3:7-8    ', 6440, 1897);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.3:9a     ', 6441, 1898);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.3:12     ', 6445, 1899);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.3:14-15  ', 6447, 1900);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.3:16     ', 6449, 1901);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.3:17-18  ', 6450, 1902);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.4:8      ', 6461, 1903);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.5:3      ', 6465, 1904);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.5:4      ', 6466, 1905);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.6:6      ', 6481, 1906);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.6:10     ', 6485, 1907);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.7:1      ', 6489, 1908);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.7:2-3    ', 6490, 1909);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.7:16-17  ', 6498, 1910);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.9:4      ', 6512, 1911);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.9:5      ', 6513, 1912);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.10:4     ', 6527, 1913);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.10:5-7   ', 6528, 1914);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.11:9     ', 6542, 1915);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.13:16-17 ', 6588, 1916);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.14:3     ', 6593, 1917);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.16:20    ', 6635, 1918);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.17:12    ', 6649, 1919);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.18:7     ', 6660, 1920);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.19:12-13 ', 6682, 1921);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.20:4a    ', 6692, 1922);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.20:6     ', 6696, 1923);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.20:11    ', 6700, 1924);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rev.21:1b    ', 6708, 1925);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (93, N'Rom.7:19T    ', 6759, 1926);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.3:11-12  ', 37, 1927);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.5:17     ', 78, 1928);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.5:25-26  ', 85, 1929);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.5:37     ', 94, 1930);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.6:5      ', 108, 1931);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.6:7      ', 110, 1932);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.6:8      ', 111, 1933);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.6:34     ', 134, 1934);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.7:1-2    ', 135, 1935);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.7:9      ', 141, 1936);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.7:10     ', 142, 1937);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.7:16b    ', 148, 1938);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.7:19     ', 151, 1939);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.8:28     ', 184, 1940);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.9:36     ', 234, 1941);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.10:19-20 ', 248, 1942);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.11:4-6   ', 272, 1943);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.12:2     ', 301, 1944);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.12:3-4   ', 302, 1945);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.12:5     ', 303, 1946);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.12:7     ', 305, 1947);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.12:11    ', 310, 1948);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.12:15-18 ', 317, 1949);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.12:23    ', 322, 1950);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.12:24    ', 323, 1951);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.12:29a   ', 329, 1952);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.12:30    ', 331, 1953);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.13:5-6   ', 356, 1954);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.16:3     ', 478, 1955);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.16:8     ', 484, 1956);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.16:9-10  ', 485, 1957);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.16:11a   ', 487, 1958);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.17:27    ', 535, 1959);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.18:12b   ', 546, 1960);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.18:13    ', 547, 1961);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.20:13    ', 614, 1962);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.20:14-15 ', 616, 1963);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.21:25b   ', 659, 1964);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.21:42    ', 682, 1965);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.22:16-17 ', 699, 1966);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.25:3     ', 792, 1967);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.25:9     ', 798, 1968);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.25:12    ', 801, 1969);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.25:13    ', 802, 1970);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mat.26:39    ', 862, 1971);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark1:7      ', 985, 1972);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark1:43-44  ', 1018, 1973);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark1:45     ', 1019, 1974);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark2:2      ', 1021, 1975);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark2:4      ', 1023, 1976);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark2:12     ', 1030, 1977);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark2:19a    ', 1039, 1978);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark2:19b    ', 1040, 1979);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark2:21     ', 1042, 1980);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark2:22     ', 1043, 1981);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark2:24     ', 1045, 1982);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark2:25-26  ', 1046, 1983);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark3:9-10   ', 1058, 1984);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark3:12     ', 1060, 1985);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark3:20     ', 1063, 1986);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark3:27     ', 1069, 1987);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark4:13     ', 1087, 1988);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark4:40b    ', 1114, 1989);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark8:17a    ', 1251, 1990);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark8:17b    ', 1252, 1991);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark8:18     ', 1254, 1992);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark8:18-19  ', 1255, 1993);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark13:14-16 ', 1473, 1994);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark16:6     ', 1613, 1995);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark16:8a    ', 1615, 1996);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Mark16:14    ', 1622, 1997);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke1:7      ', 1631, 1998);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke1:36-37  ', 1654, 1999);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke2:25-26  ', 1698, 2000);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke2:44-45  ', 1708, 2001);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke2:49b    ', 1713, 2002);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke2:50     ', 1714, 2003);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke5:36     ', 1808, 2004);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke6:2      ', 1812, 2005);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke6:3-4    ', 1813, 2006);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke7:6-7    ', 1865, 2007);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke8:43-44  ', 1962, 2008);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke8:47     ', 1966, 2009);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke9:27     ', 2004, 2010);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke13:3     ', 2183, 2011);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke13:5     ', 2185, 2012);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke13:8-9   ', 2189, 2013);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke13:15    ', 2194, 2014);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke13:16    ', 2195, 2015);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke15:7     ', 2251, 2016);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke17:1-2   ', 2308, 2017);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke17:7-8   ', 2314, 2018);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke17:9     ', 2315, 2019);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke18:4     ', 2342, 2020);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke18:4-5   ', 2343, 2021);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke18:6-7   ', 2344, 2022);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke18:11-12 ', 2348, 2023);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke20:34-36 ', 2451, 2024);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke22:31-32 ', 2510, 2025);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke23:28-29 ', 2576, 2026);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Luke23:40    ', 2588, 2027);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John3:17     ', 2737, 2028);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John3:18     ', 2738, 2029);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John4:1-3    ', 2756, 2030);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John4:17     ', 2770, 2031);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John4:17-18  ', 2771, 2032);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John4:28-29  ', 2781, 2033);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John5:45     ', 2845, 2034);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John6:41-42  ', 2886, 2035);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John6:43     ', 2888, 2036);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John7:15     ', 2932, 2037);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John7:31     ', 2949, 2038);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John7:40-41  ', 2959, 2039);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John7:42     ', 2960, 2040);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John10:4-5   ', 3090, 2041);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John10:10    ', 3095, 2042);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John12:6     ', 3182, 2043);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John12:42-43 ', 3217, 2044);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John12:46    ', 3219, 2045);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John13:18    ', 3239, 2046);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John15:15    ', 3311, 2047);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John16:18b   ', 3341, 2048);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John18:8-9   ', 3389, 2049);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John18:17a   ', 3396, 2050);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John18:17b   ', 3397, 2051);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'John18:37a   ', 3421, 2052);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts2:7      ', 3571, 2053);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts2:22-24  ', 3581, 2054);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts4:19-20  ', 3627, 2055);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts4:21-22  ', 3628, 2056);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts5:4a     ', 3641, 2057);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts7:4-5    ', 3690, 2058);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts7:19     ', 3701, 2059);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts13:9-10  ', 3912, 2060);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts13:11a   ', 3913, 2061);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts14:15-17 ', 3956, 2062);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts19:2     ', 4080, 2063);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts19:24-26 ', 4101, 2064);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts20:18-21 ', 4130, 2065);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts21:38    ', 4178, 2066);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts23:21    ', 4229, 2067);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts24:4     ', 4239, 2068);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts27:30-31 ', 4319, 2069);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Acts28:19    ', 4348, 2070);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.1:13     ', 4360, 2071);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.1:16     ', 4362, 2072);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.1:28-32  ', 4369, 2073);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.2:9-11   ', 4375, 2074);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.2:14-16  ', 4377, 2075);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.2:17-21  ', 4378, 2076);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.2:21     ', 4379, 2077);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.2:22a    ', 4380, 2078);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.2:26     ', 4384, 2079);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.3:3b     ', 4391, 2080);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.3:4      ', 4392, 2081);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.3:5b     ', 4394, 2082);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.3:6      ', 4396, 2083);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.3:8a     ', 4398, 2084);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.3:12     ', 4403, 2085);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.3:18     ', 4405, 2086);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.3:19-20  ', 4406, 2087);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.3:22-26  ', 4408, 2088);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.3:29b    ', 4416, 2089);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.4:4-8    ', 4424, 2090);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.4:14-15  ', 4431, 2091);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.4:16-17  ', 4432, 2092);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.6:2a     ', 4451, 2093);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.6:5-7    ', 4455, 2094);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.6:8-9    ', 4456, 2095);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.6:14     ', 4460, 2096);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.6:15c    ', 4463, 2097);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.6:16     ', 4464, 2098);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.7:18-19  ', 4490, 2099);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.7:20     ', 4491, 2100);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.8:3-4    ', 4498, 2101);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.8:6-8    ', 4500, 2102);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.8:32     ', 4521, 2103);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.9:1-2    ', 4530, 2104);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.9:6      ', 4532, 2105);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.10:2-3   ', 4558, 2106);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.10:6-7   ', 4561, 2107);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.10:11    ', 4567, 2108);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.10:12-13 ', 4568, 2109);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.10:14a   ', 4569, 2110);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.10:14b   ', 4570, 2111);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.10:15a   ', 4572, 2112);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.10:16a   ', 4574, 2113);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.10:18a   ', 4577, 2114);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.10:19a   ', 4579, 2115);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.10:20    ', 4581, 2116);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.11:1a    ', 4583, 2117);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.11:1b    ', 4584, 2118);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.11:2a    ', 4585, 2119);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.11:2b    ', 4586, 2120);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.11:4b    ', 4589, 2121);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.11:5-6   ', 4590, 2122);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.11:7-8   ', 4592, 2123);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.11:9-10  ', 4593, 2124);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.11:11a   ', 4594, 2125);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.11:20-21 ', 4603, 2126);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.11:23    ', 4605, 2127);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.11:25-26 ', 4607, 2128);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.12:16b   ', 4626, 2129);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.13:1b    ', 4631, 2130);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.13:3     ', 4633, 2131);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.13:3-4   ', 4634, 2132);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.13:4     ', 4635, 2133);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.13:8     ', 4639, 2134);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.13:10    ', 4641, 2135);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.14:3     ', 4648, 2136);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.14:14    ', 4661, 2137);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.4:6     ', 4778, 2138);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.4:7b    ', 4780, 2139);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.4:7c    ', 4781, 2140);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.4:18-20 ', 4790, 2141);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.5:12b   ', 4803, 2142);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.7:29-31 ', 4860, 2143);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.9:19-22 ', 4907, 2144);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.11:14-15', 4955, 2145);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.14:27-28', 5040, 2146);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.15:1-2  ', 5049, 2147);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.15:9-10 ', 5051, 2148);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.15:12   ', 5053, 2149);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.15:13-15', 5054, 2150);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.15:16-18', 5055, 2151);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.15:29b  ', 5066, 2152);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.15:32b  ', 5070, 2153);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.15:33   ', 5071, 2154);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.15:36-38', 5075, 2155);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.15:58   ', 5093, 2156);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Cor.16:2    ', 5095, 2157);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.1:8-11  ', 5122, 2158);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.1:17a   ', 5126, 2159);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.1:17b   ', 5127, 2160);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.1:18    ', 5128, 2161);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.1:19    ', 5129, 2162);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.1:23    ', 5132, 2163);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.1:24    ', 5133, 2164);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.2:1     ', 5134, 2165);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.2:3     ', 5136, 2166);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.2:4     ', 5137, 2167);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.2:5     ', 5138, 2168);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.2:10-11 ', 5141, 2169);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.2:12-13 ', 5142, 2170);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.3:1b    ', 5147, 2171);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.3:7-8   ', 5151, 2172);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.3:10    ', 5153, 2173);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.3:12-13 ', 5155, 2174);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.3:14-16 ', 5157, 2175);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.4:3-4   ', 5161, 2176);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.4:17-18 ', 5170, 2177);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.5:2-3   ', 5172, 2178);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.5:16    ', 5182, 2179);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.5:17-19 ', 5183, 2180);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.5:21    ', 5185, 2181);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.6:1-2   ', 5186, 2182);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.6:3-10  ', 5188, 2183);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.6:14    ', 5190, 2184);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.7:3     ', 5197, 2185);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.7:8-9   ', 5201, 2186);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.8:1-6   ', 5210, 2187);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.8:12    ', 5214, 2188);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.9:3-4   ', 5222, 2189);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.10:1-2  ', 5231, 2190);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.10:3-6  ', 5232, 2191);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.10:8    ', 5235, 2192);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.10:9-10 ', 5236, 2193);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.10:14-16', 5240, 2194);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.11:4    ', 5244, 2195);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.11:5    ', 5245, 2196);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.11:8-9  ', 5248, 2197);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.11:10   ', 5249, 2198);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.11:11b  ', 5251, 2199);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.11:14   ', 5255, 2200);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.11:15   ', 5256, 2201);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.11:16   ', 5257, 2202);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.11:31   ', 5275, 2203);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.12:3-4  ', 5279, 2204);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.12:5    ', 5280, 2205);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.12:6-7  ', 5281, 2206);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.12:7    ', 5282, 2207);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.12:11b  ', 5288, 2208);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.12:13a  ', 5290, 2209);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.12:17   ', 5297, 2210);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.12:18a  ', 5298, 2211);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.12:18b  ', 5299, 2212);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.12:18c  ', 5300, 2213);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.12:20-21', 5303, 2214);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.13:2-3  ', 5305, 2215);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.13:5a   ', 5308, 2216);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.13:5b   ', 5309, 2217);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.13:6    ', 5310, 2218);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.13:7    ', 5311, 2219);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Cor.13:10   ', 5314, 2220);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Gal.2:3-5    ', 5334, 2221);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Gal.2:6-10   ', 5335, 2222);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Gal.3:17     ', 5361, 2223);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Gal.4:21     ', 5387, 2224);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Eph.1:15-19  ', 5444, 2225);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Eph.2:8-9    ', 5447, 2226);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Philp.2:27   ', 5529, 2227);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Philp.4:11   ', 5555, 2228);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Philp.4:15-16', 5558, 2229);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Col.1:9-11   ', 5569, 2230);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Col.2:18-19  ', 5581, 2231);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Thes.1:8    ', 5617, 2232);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Thes.2:1-2  ', 5619, 2233);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Thes.4:3-6  ', 5640, 2234);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Thes.4:9-10 ', 5643, 2235);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Thes.5:3    ', 5650, 2236);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Thes.2:1-3  ', 5670, 2237);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Thes.2:3-4  ', 5671, 2238);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Thes.2:5    ', 5672, 2239);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Tim.1:18-20 ', 5702, 2240);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Tim.3:7     ', 5715, 2241);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Tim.4:14    ', 5731, 2242);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Tim.5:8     ', 5739, 2243);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Tim.1:8-12  ', 5768, 2244);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Titus1:13-14 ', 5822, 2245);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Titus2:2-5   ', 5826, 2246);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Heb.1:14     ', 5864, 2247);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Heb.2:5      ', 5867, 2248);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Heb.2:11-13  ', 5873, 2249);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Heb.6:13-15  ', 5915, 2250);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Heb.7:5-6    ', 5919, 2251);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Heb.9:2-5    ', 5941, 2252);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Heb.9:6-10   ', 5942, 2253);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Heb.10:18    ', 5962, 2254);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Heb.11:27    ', 5996, 2255);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Heb.11:28    ', 5997, 2256);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Heb.11:39-40 ', 6004, 2257);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Heb.12:25-26 ', 6020, 2258);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Heb.12:27    ', 6021, 2259);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James1:6     ', 6051, 2260);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James1:7-8   ', 6052, 2261);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James1:16    ', 6058, 2262);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James1:17    ', 6059, 2263);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James1:19-20 ', 6061, 2264);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James2:1     ', 6068, 2265);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James2:2-4   ', 6069, 2266);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James2:5     ', 6070, 2267);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James2:6b    ', 6072, 2268);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James2:7     ', 6073, 2269);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James2:14b   ', 6080, 2270);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James2:17    ', 6082, 2271);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James3:2b    ', 6093, 2272);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James3:10    ', 6099, 2273);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James4:1b    ', 6111, 2274);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James4:2-3   ', 6112, 2275);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'James4:13-14 ', 6125, 2276);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Pet.1:6-9   ', 6149, 2277);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1Pet.4:4-5   ', 6186, 2278);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'2Pet.3:17-18 ', 6239, 2279);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John1:8     ', 6247, 2280);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John1:10    ', 6249, 2281);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John2:1     ', 6250, 2282);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John2:15    ', 6265, 2283);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John2:15-16 ', 6266, 2284);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John2:19    ', 6269, 2285);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John2:21    ', 6271, 2286);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John2:22a   ', 6272, 2287);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John2:23    ', 6274, 2288);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John3:1b    ', 6283, 2289);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John3:6     ', 6289, 2290);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John3:9     ', 6292, 2291);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John3:10    ', 6293, 2292);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John3:11-12 ', 6294, 2293);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John3:13    ', 6296, 2294);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John3:14    ', 6297, 2295);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John3:15    ', 6298, 2296);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John3:21-22 ', 6303, 2297);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John4:2-3   ', 6307, 2298);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John4:6a    ', 6310, 2299);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John4:8     ', 6313, 2300);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John4:10    ', 6315, 2301);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John4:20    ', 6327, 2302);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John5:10    ', 6337, 2303);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John5:12    ', 6339, 2304);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'1John5:16b   ', 6344, 2305);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Jude0:5-7    ', 6380, 2306);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Jude0:10     ', 6383, 2307);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.2:1-3    ', 6407, 2308);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.2:5      ', 6409, 2309);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.2:10a    ', 6414, 2310);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.2:11b    ', 6418, 2311);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.2:16     ', 6422, 2312);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.2:22-23  ', 6428, 2313);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.2:24-25  ', 6430, 2314);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.3:2      ', 6434, 2315);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.3:3b     ', 6436, 2316);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.3:5      ', 6438, 2317);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.3:12     ', 6445, 2318);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.5:3      ', 6465, 2319);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.5:5      ', 6467, 2320);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.7:1      ', 6489, 2321);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.7:2-3    ', 6490, 2322);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.7:16-17  ', 6498, 2323);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.9:4      ', 6512, 2324);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.13:8     ', 6580, 2325);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.13:15    ', 6587, 2326);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.16:18    ', 6632, 2327);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.18:7     ', 6660, 2328);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.19:10b   ', 6679, 2329);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.20:2-3   ', 6690, 2330);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.20:5a    ', 6694, 2331);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rev.20:15    ', 6706, 2332);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (94, N'Rom.7:19T    ', 6759, 2333);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Mat.5:25-26  ', 85, 2334);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Mat.7:1-2    ', 135, 2335);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Mat.12:15-18 ', 317, 2336);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Mat.12:29a   ', 329, 2337);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Mat.17:27    ', 535, 2338);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Mark3:9-10   ', 1058, 2339);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Mark3:12     ', 1060, 2340);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Mark3:27     ', 1069, 2341);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Luke13:3     ', 2183, 2342);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Luke13:5     ', 2185, 2343);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Luke18:4-5   ', 2343, 2344);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Luke22:31-32 ', 2510, 2345);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'John12:42-43 ', 3217, 2346);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Acts24:4     ', 4239, 2347);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Acts27:30-31 ', 4319, 2348);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Rom.10:15a   ', 4572, 2349);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Rom.11:20-21 ', 4603, 2350);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Rom.11:23    ', 4605, 2351);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Rom.11:25-26 ', 4607, 2352);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'1Cor.4:6     ', 4778, 2353);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'1Cor.14:27-28', 5040, 2354);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'1Cor.15:1-2  ', 5049, 2355);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'1Cor.16:2    ', 5095, 2356);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Cor.1:8-11  ', 5122, 2357);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Cor.2:3     ', 5136, 2358);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Cor.2:5     ', 5138, 2359);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Cor.2:6-7   ', 5139, 2360);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Cor.2:10-11 ', 5141, 2361);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Cor.6:3-10  ', 5188, 2362);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Cor.8:18-21 ', 5217, 2363);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Cor.9:3-4   ', 5222, 2364);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Cor.10:9-10 ', 5236, 2365);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Cor.11:2-3  ', 5243, 2366);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Cor.12:6-7  ', 5281, 2367);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Cor.12:7    ', 5282, 2368);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Cor.12:20-21', 5303, 2369);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Cor.13:10   ', 5314, 2370);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Gal.2:1-2    ', 5333, 2371);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Eph.2:8-9    ', 5447, 2372);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Eph.4:11-16  ', 5464, 2373);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Philp.2:27   ', 5529, 2374);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Philp.4:15-16', 5558, 2375);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'1Tim.3:7     ', 5715, 2376);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Titus2:2-5   ', 5826, 2377);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Heb.2:1      ', 5865, 2378);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Heb.11:28    ', 5997, 2379);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Heb.11:39-40 ', 6004, 2380);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Heb.12:14-16 ', 6016, 2381);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Heb.12:25-26 ', 6020, 2382);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'James2:17    ', 6082, 2383);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'2Pet.3:17-18 ', 6239, 2384);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'1John2:1     ', 6250, 2385);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'1John3:21-22 ', 6303, 2386);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Rev.2:5      ', 6409, 2387);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Rev.2:22-23  ', 6428, 2388);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Rev.3:3b     ', 6436, 2389);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Rev.3:11     ', 6444, 2390);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Rev.7:1      ', 6489, 2391);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Rev.9:5      ', 6513, 2392);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (95, N'Rev.20:2-3   ', 6690, 2393);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'Mat.4:4      ', 46, 2394);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'John11:51-52 ', 3171, 2395);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'Acts19:24-26 ', 4101, 2396);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'Acts21:13b   ', 4154, 2397);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'Rom.1:28-32  ', 4369, 2398);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'Rom.4:10-12  ', 4429, 2399);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'Rom.4:16-17  ', 4432, 2400);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'Rom.9:10-13  ', 4536, 2401);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'Rom.13:5     ', 4636, 2402);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'2Cor.7:6-7   ', 5200, 2403);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'2Cor.8:10-11 ', 5213, 2404);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'2Cor.8:18-21 ', 5217, 2405);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'2Cor.9:11-12 ', 5228, 2406);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'Eph.1:20-23  ', 5445, 2407);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'Philp.1:27-30', 5517, 2408);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'Philp.2:12-13', 5521, 2409);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'Philp.2:27   ', 5529, 2410);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'1Thes.1:2-5  ', 5615, 2411);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'1Thes.1:8    ', 5617, 2412);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'1Thes.2:7-8  ', 5622, 2413);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'Heb.12:25-26 ', 6020, 2414);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'1John2:1-2   ', 6251, 2415);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (96, N'1John5:6     ', 6334, 2416);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (97, N'Mat.5:25-26  ', 85, 2417);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (97, N'Mat.25:9     ', 798, 2418);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (97, N'Luke9:27     ', 2004, 2419);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (97, N'John10:4-5   ', 3090, 2420);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (97, N'Rom.4:4-8    ', 4424, 2421);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (97, N'1Thes.5:3    ', 5650, 2422);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (97, N'Rev.2:11b    ', 6418, 2423);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (97, N'Rev.3:3b     ', 6436, 2424);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (97, N'Rev.3:5      ', 6438, 2425);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (97, N'Rev.3:12     ', 6445, 2426);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (97, N'Rev.7:16-17  ', 6498, 2427);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (97, N'Rev.18:7     ', 6660, 2428);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mat.7:9      ', 141, 2429);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mat.7:10     ', 142, 2430);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mat.7:16b    ', 148, 2431);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mat.12:3-4   ', 302, 2432);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mat.12:5     ', 303, 2433);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mat.12:11    ', 310, 2434);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mat.12:23    ', 322, 2435);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mat.16:3     ', 478, 2436);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mat.16:9-10  ', 485, 2437);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mat.18:12b   ', 546, 2438);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mat.20:13    ', 614, 2439);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mat.20:14-15 ', 616, 2440);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mat.21:42    ', 682, 2441);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mat.25:9     ', 798, 2442);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mark2:19a    ', 1039, 2443);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mark2:25-26  ', 1046, 2444);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mark4:13     ', 1087, 2445);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mark4:40b    ', 1114, 2446);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mark8:17b    ', 1252, 2447);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mark8:18     ', 1254, 2448);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Mark8:18-19  ', 1255, 2449);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Luke2:49b    ', 1713, 2450);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Luke6:3-4    ', 1813, 2451);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Luke13:15    ', 2194, 2452);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Luke13:16    ', 2195, 2453);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Luke17:7-8   ', 2314, 2454);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Luke17:9     ', 2315, 2455);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Luke18:6-7   ', 2344, 2456);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Luke23:40    ', 2588, 2457);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'John4:28-29  ', 2781, 2458);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'John6:41-42  ', 2886, 2459);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'John7:31     ', 2949, 2460);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'John7:40-41  ', 2959, 2461);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'John7:42     ', 2960, 2462);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'John18:17a   ', 3396, 2463);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'John18:37a   ', 3421, 2464);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Acts2:7      ', 3571, 2465);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Acts5:4a     ', 3641, 2466);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Acts13:9-10  ', 3912, 2467);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Acts21:38    ', 4178, 2468);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Rom.2:17-21  ', 4378, 2469);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Rom.2:26     ', 4384, 2470);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Rom.3:3b     ', 4391, 2471);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Rom.3:5b     ', 4394, 2472);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Rom.3:8a     ', 4398, 2473);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Rom.3:29b    ', 4416, 2474);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Rom.6:16     ', 4464, 2475);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Rom.10:18a   ', 4577, 2476);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Rom.10:19a   ', 4579, 2477);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Rom.11:1a    ', 4583, 2478);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Rom.11:2b    ', 4586, 2479);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Rom.11:11a   ', 4594, 2480);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'1Cor.5:12b   ', 4803, 2481);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'1Cor.11:14-15', 4955, 2482);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'2Cor.1:17a   ', 5126, 2483);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'2Cor.3:1b    ', 5147, 2484);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'2Cor.12:17   ', 5297, 2485);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'2Cor.12:18a  ', 5298, 2486);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'2Cor.12:18b  ', 5299, 2487);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'2Cor.12:18c  ', 5300, 2488);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'2Cor.13:5a   ', 5308, 2489);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Gal.4:21     ', 5387, 2490);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'2Thes.2:5    ', 5672, 2491);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'Heb.1:14     ', 5864, 2492);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'James2:2-4   ', 6069, 2493);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'James2:5     ', 6070, 2494);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'James2:6b    ', 6072, 2495);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'James2:7     ', 6073, 2496);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'James2:14b   ', 6080, 2497);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (98, N'James4:1b    ', 6111, 2498);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (99, N'Rom.11:20-21 ', 4603, 2499);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (99, N'2Cor.2:6-7   ', 5139, 2500);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (99, N'2Cor.9:3-4   ', 5222, 2501);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (99, N'2Cor.11:2-3  ', 5243, 2502);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (99, N'2Cor.12:20-21', 5303, 2503);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (99, N'Gal.2:1-2    ', 5333, 2504);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (100, N'Mat.25:9     ', 798, 2505);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (100, N'Rom.10:18a   ', 4577, 2506);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (100, N'Rom.10:19a   ', 4579, 2507);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (100, N'Rom.11:20-21 ', 4603, 2508);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (100, N'2Cor.12:13a  ', 5290, 2509);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (101, N'Mat.25:9     ', 798, 2510);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (101, N'Rom.10:18a   ', 4577, 2511);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (101, N'Rom.10:19a   ', 4579, 2512);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (101, N'Rom.11:20-21 ', 4603, 2513);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (101, N'2Cor.12:13a  ', 5290, 2514);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Mat.5:13b    ', 74, 2515);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Mat.5:37     ', 94, 2516);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Mat.8:4      ', 162, 2517);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Mat.8:10     ', 167, 2518);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Mat.22:16    ', 698, 2519);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Mark1:43-44  ', 1018, 2520);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Mark2:21     ', 1042, 2521);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Mark2:22     ', 1043, 2522);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Mark2:25-26  ', 1046, 2523);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Mark3:27     ', 1069, 2524);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Mark5:37     ', 1146, 2525);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Mark16:8a    ', 1615, 2526);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Luke5:36     ', 1808, 2527);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Luke8:43-44  ', 1962, 2528);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Luke13:3     ', 2183, 2529);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Luke13:5     ', 2185, 2530);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Luke15:15-16 ', 2260, 2531);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Luke23:13-14 ', 2565, 2532);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'John4:27     ', 2780, 2533);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'John5:19     ', 2824, 2534);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'John7:12     ', 2929, 2535);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'John7:43-44  ', 2961, 2536);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'John13:28-29 ', 3251, 2537);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'John18:8-9   ', 3389, 2538);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'John18:20    ', 3400, 2539);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Acts16:37b   ', 4026, 2540);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Acts23:22    ', 4230, 2541);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Acts26:22-23 ', 4288, 2542);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Rom.3:9-11   ', 4402, 2543);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Rom.3:27e    ', 4413, 2544);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Rom.12:17-19 ', 4627, 2545);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Rom.13:8     ', 4639, 2546);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Rom.14:14    ', 4661, 2547);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'1Cor.2:11b   ', 4746, 2548);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'1Cor.10:24   ', 4936, 2549);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'2Cor.1:17b   ', 5127, 2550);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'2Cor.1:18    ', 5128, 2551);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'2Cor.1:19    ', 5129, 2552);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'2Cor.5:16    ', 5182, 2553);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'2Cor.6:3-10  ', 5188, 2554);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'2Cor.7:2     ', 5196, 2555);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'2Cor.7:8-9   ', 5201, 2556);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'2Cor.11:8-9  ', 5248, 2557);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'2Cor.12:11b  ', 5288, 2558);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Gal.2:6-10   ', 5335, 2559);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Gal.3:15     ', 5358, 2560);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Gal.6:17     ', 5437, 2561);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Philp.1:18-20', 5512, 2562);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Philp.1:27-30', 5517, 2563);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Philp.2:1-4  ', 5518, 2564);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Col.2:18-19  ', 5581, 2565);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'1Thes.4:10-12', 5644, 2566);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Phile.0:8-14 ', 5846, 2567);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Heb.7:13-14  ', 5925, 2568);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Heb.12:14-16 ', 6016, 2569);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'James1:4     ', 6049, 2570);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'James1:13    ', 6056, 2571);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'1John3:7-8   ', 6290, 2572);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'1John4:12a   ', 6317, 2573);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Rev.2:17b    ', 6424, 2574);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Rev.3:7-8    ', 6440, 2575);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Rev.3:11     ', 6444, 2576);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Rev.5:3      ', 6465, 2577);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Rev.5:4      ', 6466, 2578);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Rev.7:9-10   ', 6492, 2579);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Rev.14:3     ', 6593, 2580);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (102, N'Rev.19:12-13 ', 6682, 2581);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (103, N'Mat.5:37     ', 94, 2582);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (103, N'Mat.25:9     ', 798, 2583);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (103, N'Mark1:43-44  ', 1018, 2584);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (103, N'Mark3:27     ', 1069, 2585);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (103, N'Mark16:8a    ', 1615, 2586);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (103, N'John18:8-9   ', 3389, 2587);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (103, N'Rom.13:8     ', 4639, 2588);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (103, N'2Cor.1:17b   ', 5127, 2589);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (103, N'2Cor.1:18    ', 5128, 2590);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (103, N'2Cor.1:19    ', 5129, 2591);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (103, N'2Cor.8:12    ', 5214, 2592);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (103, N'2Cor.11:8-9  ', 5248, 2593);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (103, N'1John2:21    ', 6271, 2594);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.1:24-25  ', 12, 2595);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.2:5-6    ', 16, 2596);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.5:14-15  ', 76, 2597);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.5:17     ', 78, 2598);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.6:9-13   ', 112, 2599);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.7:3      ', 136, 2600);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.8:8      ', 165, 2601);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.8:20     ', 175, 2602);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.10:5-6   ', 238, 2603);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.10:19-20 ', 248, 2604);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.10:28    ', 257, 2605);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.11:11    ', 282, 2606);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.12:7     ', 305, 2607);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.12:11    ', 310, 2608);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.12:25    ', 324, 2609);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.12:31    ', 332, 2610);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.12:32    ', 333, 2611);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.12:43    ', 344, 2612);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.15:20    ', 454, 2613);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.16:3     ', 478, 2614);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.16:9-10  ', 485, 2615);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.16:23    ', 500, 2616);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.19:18-19 ', 590, 2617);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.20:14-15 ', 616, 2618);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.22:16    ', 698, 2619);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.22:16-17 ', 699, 2620);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.23:37    ', 753, 2621);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.24:38-39 ', 782, 2622);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.25:13    ', 802, 2623);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mat.26:39    ', 862, 2624);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark1:22     ', 998, 2625);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark1:34     ', 1011, 2626);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark2:17     ', 1036, 2627);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark2:18b    ', 1038, 2628);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark2:27-28  ', 1047, 2629);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark3:26     ', 1068, 2630);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark3:27     ', 1069, 2631);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark3:28-29  ', 1070, 2632);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark4:13     ', 1087, 2633);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark4:16-17  ', 1090, 2634);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark6:31b    ', 1183, 2635);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark8:33     ', 1273, 2636);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark12:32-33 ', 1450, 2637);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark13:14-16 ', 1473, 2638);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark15:23    ', 1587, 2639);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Mark16:12-13 ', 1621, 2640);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke5:31-32  ', 1804, 2641);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke5:36     ', 1808, 2642);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke6:46     ', 1857, 2643);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke6:47-48  ', 1858, 2644);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke7:6-7    ', 1865, 2645);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke7:44b    ', 1908, 2646);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke8:13     ', 1926, 2647);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke9:52-53  ', 2028, 2648);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke13:7a    ', 2187, 2649);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke13:8-9   ', 2189, 2650);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke15:3-4   ', 2249, 2651);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke17:7-8   ', 2314, 2652);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke18:1-2   ', 2340, 2653);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke18:13    ', 2349, 2654);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke20:34-36 ', 2451, 2655);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke21:21-22 ', 2474, 2656);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Luke23:28-29 ', 2576, 2657);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John1:12-13  ', 2654, 2658);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John2:9-10   ', 2710, 2659);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John3:16     ', 2736, 2660);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John3:17     ', 2737, 2661);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John3:18     ', 2738, 2662);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John4:17-18  ', 2771, 2663);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John5:7      ', 2812, 2664);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John5:44     ', 2844, 2665);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John7:10     ', 2927, 2666);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John7:16-17  ', 2933, 2667);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John10:1-2   ', 3088, 2668);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John10:4-5   ', 3090, 2669);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John10:6     ', 3091, 2670);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John10:10    ', 3095, 2671);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John11:51-52 ', 3171, 2672);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John12:4-5   ', 3181, 2673);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John12:6     ', 3182, 2674);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John12:42-43 ', 3217, 2675);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John12:49    ', 3222, 2676);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John15:15    ', 3311, 2677);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John16:16    ', 3337, 2678);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John16:17    ', 3338, 2679);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John19:32-34 ', 3467, 2680);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'John20:6-7   ', 3480, 2681);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Acts1:3-5    ', 3551, 2682);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Acts1:7-8    ', 3553, 2683);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Acts5:4c     ', 3643, 2684);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Acts6:9-10   ', 3682, 2685);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Acts7:4-5    ', 3690, 2686);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Acts8:32     ', 3763, 2687);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Acts10:39-42 ', 3842, 2688);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Acts17:12    ', 4037, 2689);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Acts20:22-23 ', 4131, 2690);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Acts26:19-20 ', 4286, 2691);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Acts27:23-24 ', 4314, 2692);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.1:20-21  ', 4365, 2693);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.2:12-13  ', 4376, 2694);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.2:28-29  ', 4386, 2695);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.3:13-17  ', 4404, 2696);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.3:31b    ', 4419, 2697);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.4:2      ', 4421, 2698);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.4:4-8    ', 4424, 2699);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.4:10-12  ', 4429, 2700);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.4:13     ', 4430, 2701);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.4:14-15  ', 4431, 2702);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.6:12-13  ', 4459, 2703);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.6:14     ', 4460, 2704);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.6:15b    ', 4462, 2705);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.7:18-19  ', 4490, 2706);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.7:20     ', 4491, 2707);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.8:26-27  ', 4516, 2708);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.8:32     ', 4521, 2709);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.9:6-7    ', 4533, 2710);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.9:8      ', 4534, 2711);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.9:10-13  ', 4536, 2712);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.10:2-3   ', 4558, 2713);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.11:5-6   ', 4590, 2714);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.11:7-8   ', 4592, 2715);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.11:11b   ', 4595, 2716);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.11:17-18 ', 4600, 2717);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.11:20-21 ', 4603, 2718);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.12:1-2   ', 4617, 2719);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.12:3     ', 4618, 2720);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.12:4-5   ', 4619, 2721);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.12:14    ', 4623, 2722);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.12:16a   ', 4625, 2723);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.12:17-19 ', 4627, 2724);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.12:21    ', 4629, 2725);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.13:1b    ', 4631, 2726);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.13:9     ', 4640, 2727);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.13:13-14 ', 4645, 2728);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.16:17-18 ', 4710, 2729);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Cor.3:1     ', 4752, 2730);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Cor.4:18-20 ', 4790, 2731);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Cor.9:19-22 ', 4907, 2732);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Cor.10:28-29', 4939, 2733);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Cor.15:9-10 ', 5051, 2734);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Cor.15:13-15', 5054, 2735);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Cor.15:16-18', 5055, 2736);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Cor.15:34   ', 5072, 2737);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Cor.15:36-38', 5075, 2738);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Cor.15:39   ', 5076, 2739);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Cor.15:46   ', 5083, 2740);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Cor.15:51-52', 5087, 2741);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.1:12    ', 5123, 2742);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.1:13-14 ', 5124, 2743);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.1:19    ', 5129, 2744);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.2:4     ', 5137, 2745);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.2:5     ', 5138, 2746);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.2:12-13 ', 5142, 2747);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.2:17    ', 5145, 2748);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.3:2-3   ', 5148, 2749);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.3:5-6   ', 5150, 2750);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.3:12-13 ', 5155, 2751);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.4:1-2   ', 5160, 2752);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.4:5     ', 5162, 2753);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.4:7-10  ', 5164, 2754);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.4:16    ', 5169, 2755);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.5:4     ', 5173, 2756);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.5:6-8   ', 5175, 2757);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.5:12    ', 5179, 2758);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.5:14-15 ', 5181, 2759);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.6:3-10  ', 5188, 2760);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.6:11-13 ', 5189, 2761);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.6:17-18 ', 5194, 2762);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.7:8-9   ', 5201, 2763);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.7:12    ', 5205, 2764);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.7:13-14 ', 5207, 2765);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.8:8-9   ', 5212, 2766);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.8:12    ', 5214, 2767);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.8:13-15 ', 5215, 2768);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.9:5     ', 5223, 2769);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.9:7     ', 5225, 2770);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.10:3-6  ', 5232, 2771);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.10:8    ', 5235, 2772);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.10:13   ', 5239, 2773);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.10:14-16', 5240, 2774);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.10:17-18', 5241, 2775);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.11:6    ', 5246, 2776);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.11:8-9  ', 5248, 2777);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.11:16   ', 5257, 2778);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.11:17   ', 5258, 2779);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.11:29a  ', 5272, 2780);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.11:29b  ', 5273, 2781);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.12:1    ', 5277, 2782);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.12:2    ', 5278, 2783);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.12:5    ', 5280, 2784);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.12:13a  ', 5290, 2785);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.12:14a  ', 5292, 2786);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.12:14b  ', 5293, 2787);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.12:16   ', 5296, 2788);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.12:20-21', 5303, 2789);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.13:2-3  ', 5305, 2790);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.13:7    ', 5311, 2791);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.13:8    ', 5312, 2792);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Cor.13:10   ', 5314, 2793);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Gal.1:1-5    ', 5319, 2794);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Gal.2:3-5    ', 5334, 2795);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Gal.2:19-20  ', 5345, 2796);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Gal.3:16b    ', 5360, 2797);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Gal.4:1-2    ', 5374, 2798);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Gal.4:12-14  ', 5381, 2799);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Eph.2:8-9    ', 5447, 2800);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Eph.2:11-12  ', 5449, 2801);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Eph.2:19-22  ', 5453, 2802);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Eph.4:11-16  ', 5464, 2803);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Eph.4:29     ', 5470, 2804);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Philp.1:22   ', 5514, 2805);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Philp.1:27-30', 5517, 2806);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Philp.2:1-4  ', 5518, 2807);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Philp.2:5-8  ', 5519, 2808);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Philp.2:20-21', 5525, 2809);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Philp.3:1b   ', 5533, 2810);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Philp.3:3-4  ', 5535, 2811);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Philp.3:8-11 ', 5538, 2812);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Philp.3:12   ', 5539, 2813);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Philp.3:13-14', 5540, 2814);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Philp.4:6    ', 5551, 2815);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Philp.4:17   ', 5559, 2816);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Col.1:21-23  ', 5571, 2817);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Col.2:18-19  ', 5581, 2818);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Col.2:20-23  ', 5582, 2819);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Col.3:1-2    ', 5584, 2820);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Thes.2:3-4  ', 5620, 2821);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Thes.2:5-7  ', 5621, 2822);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Thes.2:13   ', 5625, 2823);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Thes.2:14-16', 5626, 2824);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Thes.4:3-6  ', 5640, 2825);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Thes.4:7    ', 5641, 2826);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Thes.4:8    ', 5642, 2827);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Thes.5:3    ', 5650, 2828);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Tim.6:2a    ', 5753, 2829);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Tim.1:8-12  ', 5768, 2830);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Titus1:5-6   ', 5817, 2831);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Titus1:7-9   ', 5818, 2832);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Titus2:2-5   ', 5826, 2833);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Phile.0:8-14 ', 5846, 2834);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Phile.0:15-16', 5847, 2835);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Heb.2:8-9    ', 5871, 2836);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Heb.7:26-27  ', 5932, 2837);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Heb.10:19-25 ', 5963, 2838);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Heb.10:26-27 ', 5964, 2839);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Heb.13:17    ', 6038, 2840);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'James1:5     ', 6050, 2841);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'James1:22    ', 6063, 2842);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'James1:23-24 ', 6064, 2843);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'James1:25    ', 6065, 2844);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'James1:26    ', 6066, 2845);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'James2:14a   ', 6079, 2846);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'James2:15-16 ', 6081, 2847);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'James4:2-3   ', 6112, 2848);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Pet.1:6-9   ', 6149, 2849);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Pet.1:12    ', 6151, 2850);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Pet.4:12-13 ', 6192, 2851);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1Pet.5:1-4   ', 6198, 2852);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'2Pet.2:21    ', 6228, 2853);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John1:5     ', 6245, 2854);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John1:6-7   ', 6246, 2855);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John1:8     ', 6247, 2856);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John1:10    ', 6249, 2857);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John2:4-5   ', 6253, 2858);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John2:7     ', 6255, 2859);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John2:10-11 ', 6258, 2860);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John2:15    ', 6265, 2861);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John2:15-16 ', 6266, 2862);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John2:19    ', 6269, 2863);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John2:21    ', 6271, 2864);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John2:27    ', 6279, 2865);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John2:28    ', 6280, 2866);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John3:2a    ', 6284, 2867);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John3:5     ', 6288, 2868);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John3:9     ', 6292, 2869);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John3:11-12 ', 6294, 2870);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John3:18    ', 6301, 2871);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John4:1     ', 6306, 2872);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John4:2-3   ', 6307, 2873);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John4:10    ', 6315, 2874);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John4:18    ', 6325, 2875);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John5:3     ', 6331, 2876);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'1John5:18    ', 6346, 2877);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Jude0:5-7    ', 6380, 2878);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Jude0:9      ', 6382, 2879);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Jude0:19     ', 6389, 2880);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.1:17-18  ', 6404, 2881);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.2:1-3    ', 6407, 2882);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.2:8-9    ', 6413, 2883);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.2:12-13  ', 6419, 2884);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.2:21     ', 6427, 2885);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.2:24-25  ', 6430, 2886);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.3:3b     ', 6436, 2887);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.3:4      ', 6437, 2888);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.3:5      ', 6438, 2889);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.3:7-8    ', 6440, 2890);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.3:9a     ', 6441, 2891);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.3:12     ', 6445, 2892);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.3:16     ', 6449, 2893);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.3:17-18  ', 6450, 2894);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.4:8      ', 6461, 2895);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.5:3      ', 6465, 2896);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.5:4      ', 6466, 2897);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.6:6      ', 6481, 2898);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.7:1      ', 6489, 2899);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.7:2-3    ', 6490, 2900);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.7:16-17  ', 6498, 2901);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.9:5      ', 6513, 2902);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.10:4     ', 6527, 2903);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.10:5-7   ', 6528, 2904);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.11:9     ', 6542, 2905);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.16:20    ', 6635, 2906);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.17:12    ', 6649, 2907);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.18:7     ', 6660, 2908);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.20:4a    ', 6692, 2909);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.20:6     ', 6696, 2910);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.20:11    ', 6700, 2911);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rev.21:1b    ', 6708, 2912);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (104, N'Rom.7:19T    ', 6759, 2913);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (105, N'Mat.16:11a   ', 487, 2914);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (105, N'John15:15    ', 3311, 2915);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (105, N'Rom.4:14-15  ', 4431, 2916);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (105, N'Rom.8:32     ', 4521, 2917);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (105, N'Rom.11:5-6   ', 4590, 2918);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (105, N'Rom.14:3     ', 4648, 2919);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (105, N'1Cor.15:13-15', 5054, 2920);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (105, N'1Cor.15:16-18', 5055, 2921);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (105, N'Eph.2:8-9    ', 5447, 2922);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (105, N'2Thes.2:3-4  ', 5671, 2923);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (105, N'1John2:15-16 ', 6266, 2924);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (105, N'1John2:22a   ', 6272, 2925);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (105, N'1John3:10    ', 6293, 2926);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (105, N'1John4:6a    ', 6310, 2927);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mat.5:13b    ', 74, 2928);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mat.5:25-26  ', 85, 2929);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mat.5:37     ', 94, 2930);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mat.7:1-2    ', 135, 2931);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mat.12:3-4   ', 302, 2932);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mat.12:24    ', 323, 2933);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mat.12:39    ', 340, 2934);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mat.16:4a    ', 479, 2935);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mat.16:9-10  ', 485, 2936);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mat.16:11a   ', 487, 2937);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mat.25:9     ', 798, 2938);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mark1:43-44  ', 1018, 2939);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mark2:25-26  ', 1046, 2940);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mark3:27     ', 1069, 2941);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mark5:37     ', 1146, 2942);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Mark16:8a    ', 1615, 2943);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Luke6:3-4    ', 1813, 2944);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Luke9:27     ', 2004, 2945);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Luke18:6-7   ', 2344, 2946);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'John5:19     ', 2824, 2947);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'John10:4-5   ', 3090, 2948);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'John10:10    ', 3095, 2949);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'John12:42-43 ', 3217, 2950);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'John15:15    ', 3311, 2951);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'John18:8-9   ', 3389, 2952);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Acts4:19-20  ', 3627, 2953);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Acts20:18-21 ', 4130, 2954);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rom.4:4-8    ', 4424, 2955);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rom.4:14-15  ', 4431, 2956);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rom.8:32     ', 4521, 2957);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rom.10:18a   ', 4577, 2958);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rom.10:19a   ', 4579, 2959);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rom.11:5-6   ', 4590, 2960);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rom.11:20-21 ', 4603, 2961);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rom.13:1b    ', 4631, 2962);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rom.13:8     ', 4639, 2963);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rom.14:3     ', 4648, 2964);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rom.14:14    ', 4661, 2965);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1Cor.2:11b   ', 4746, 2966);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1Cor.15:13-15', 5054, 2967);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1Cor.15:16-18', 5055, 2968);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1Cor.15:36-38', 5075, 2969);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'2Cor.1:17b   ', 5127, 2970);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'2Cor.1:18    ', 5128, 2971);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'2Cor.1:19    ', 5129, 2972);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'2Cor.2:12-13 ', 5142, 2973);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'2Cor.8:12    ', 5214, 2974);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'2Cor.9:3-4   ', 5222, 2975);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'2Cor.10:14-16', 5240, 2976);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'2Cor.11:8-9  ', 5248, 2977);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'2Cor.12:5    ', 5280, 2978);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'2Cor.12:11b  ', 5288, 2979);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'2Cor.12:13a  ', 5290, 2980);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'2Cor.12:20-21', 5303, 2981);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Eph.2:8-9    ', 5447, 2982);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Col.2:18-19  ', 5581, 2983);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1Thes.2:5-7  ', 5621, 2984);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1Thes.5:3    ', 5650, 2985);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'2Thes.2:3-4  ', 5671, 2986);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1John2:15-16 ', 6266, 2987);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1John2:21    ', 6271, 2988);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1John2:22a   ', 6272, 2989);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1John3:9     ', 6292, 2990);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1John3:10    ', 6293, 2991);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1John4:6a    ', 6310, 2992);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1John4:8     ', 6313, 2993);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1John4:20    ', 6327, 2994);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'1John5:12    ', 6339, 2995);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rev.2:11b    ', 6418, 2996);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rev.2:17b    ', 6424, 2997);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rev.3:3b     ', 6436, 2998);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rev.3:5      ', 6438, 2999);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rev.3:12     ', 6445, 3000);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rev.5:3      ', 6465, 3001);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rev.7:16-17  ', 6498, 3002);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rev.9:4      ', 6512, 3003);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rev.13:16-17 ', 6588, 3004);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rev.14:3     ', 6593, 3005);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rev.18:7     ', 6660, 3006);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (107, N'Rev.19:12-13 ', 6682, 3007);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (108, N'Mark2:25-26  ', 1046, 3008);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (108, N'Mark5:37     ', 1146, 3009);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (108, N'John5:19     ', 2824, 3010);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (109, N'Mat.5:13b    ', 74, 3011);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (109, N'Mat.12:3-4   ', 302, 3012);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (109, N'Mat.12:39    ', 340, 3013);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (109, N'Mat.16:4a    ', 479, 3014);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (109, N'Luke6:3-4    ', 1813, 3015);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (109, N'Rev.9:4      ', 6512, 3016);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (109, N'Rev.13:16-17 ', 6588, 3017);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Mat.5:25-26  ', 85, 3018);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Mat.5:37     ', 94, 3019);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Mat.25:9     ', 798, 3020);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Mark1:43-44  ', 1018, 3021);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Mark3:27     ', 1069, 3022);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Mark16:8a    ', 1615, 3023);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Luke9:27     ', 2004, 3024);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Luke18:6-7   ', 2344, 3025);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'John10:4-5   ', 3090, 3026);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'John18:8-9   ', 3389, 3027);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Rom.4:4-8    ', 4424, 3028);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Rom.10:18a   ', 4577, 3029);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Rom.10:19a   ', 4579, 3030);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Rom.11:20-21 ', 4603, 3031);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Rom.13:8     ', 4639, 3032);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'2Cor.1:17b   ', 5127, 3033);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'2Cor.1:18    ', 5128, 3034);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'2Cor.1:19    ', 5129, 3035);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'2Cor.8:12    ', 5214, 3036);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'2Cor.11:8-9  ', 5248, 3037);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'2Cor.12:13a  ', 5290, 3038);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'1Thes.5:3    ', 5650, 3039);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'1John2:21    ', 6271, 3040);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Rev.2:11b    ', 6418, 3041);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Rev.3:3b     ', 6436, 3042);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Rev.3:5      ', 6438, 3043);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Rev.3:12     ', 6445, 3044);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Rev.7:16-17  ', 6498, 3045);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (110, N'Rev.18:7     ', 6660, 3046);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Mat.7:1-2    ', 135, 3047);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Mat.12:24    ', 323, 3048);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Mat.16:9-10  ', 485, 3049);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Mat.16:11a   ', 487, 3050);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Mark2:25-26  ', 1046, 3051);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Mark5:37     ', 1146, 3052);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'John5:19     ', 2824, 3053);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'John10:10    ', 3095, 3054);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'John12:42-43 ', 3217, 3055);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'John15:15    ', 3311, 3056);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Acts4:19-20  ', 3627, 3057);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Acts20:18-21 ', 4130, 3058);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Rom.4:14-15  ', 4431, 3059);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Rom.8:32     ', 4521, 3060);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Rom.11:5-6   ', 4590, 3061);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Rom.13:1b    ', 4631, 3062);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Rom.13:8     ', 4639, 3063);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Rom.14:3     ', 4648, 3064);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Rom.14:14    ', 4661, 3065);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'1Cor.2:11b   ', 4746, 3066);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'1Cor.15:13-15', 5054, 3067);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'1Cor.15:16-18', 5055, 3068);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'1Cor.15:36-38', 5075, 3069);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'2Cor.2:12-13 ', 5142, 3070);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'2Cor.9:3-4   ', 5222, 3071);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'2Cor.10:14-16', 5240, 3072);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'2Cor.12:5    ', 5280, 3073);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'2Cor.12:11b  ', 5288, 3074);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'2Cor.12:20-21', 5303, 3075);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Eph.2:8-9    ', 5447, 3076);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Col.2:18-19  ', 5581, 3077);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'1Thes.2:5-7  ', 5621, 3078);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'2Thes.2:3-4  ', 5671, 3079);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'1John2:15-16 ', 6266, 3080);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'1John2:22a   ', 6272, 3081);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'1John3:9     ', 6292, 3082);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'1John3:10    ', 6293, 3083);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'1John4:6a    ', 6310, 3084);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'1John4:8     ', 6313, 3085);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'1John4:20    ', 6327, 3086);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'1John5:12    ', 6339, 3087);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Rev.2:17b    ', 6424, 3088);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Rev.5:3      ', 6465, 3089);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Rev.7:16-17  ', 6498, 3090);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Rev.14:3     ', 6593, 3091);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (111, N'Rev.19:12-13 ', 6682, 3092);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.1:24-25  ', 12, 3093);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.2:5-6    ', 16, 3094);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.3:11-12  ', 37, 3095);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.4:4      ', 46, 3096);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.5:13b    ', 74, 3097);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.5:14-15  ', 76, 3098);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.5:17     ', 78, 3099);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.5:25-26  ', 85, 3100);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.5:37     ', 94, 3101);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.6:5      ', 108, 3102);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.6:7      ', 110, 3103);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.6:8      ', 111, 3104);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.6:9-13   ', 112, 3105);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.6:34     ', 134, 3106);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.7:1-2    ', 135, 3107);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.7:3      ', 136, 3108);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.7:9      ', 141, 3109);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.7:10     ', 142, 3110);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.7:16b    ', 148, 3111);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.7:18     ', 150, 3112);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.7:19     ', 151, 3113);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.8:4      ', 162, 3114);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.8:8      ', 165, 3115);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.8:10     ', 167, 3116);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.8:20     ', 175, 3117);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.8:28     ', 184, 3118);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.9:36     ', 234, 3119);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.10:5-6   ', 238, 3120);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.10:19-20 ', 248, 3121);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.10:24    ', 252, 3122);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.10:28    ', 257, 3123);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.11:4-6   ', 272, 3124);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.11:11    ', 282, 3125);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:2     ', 301, 3126);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:3-4   ', 302, 3127);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:5     ', 303, 3128);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:7     ', 305, 3129);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:11    ', 310, 3130);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:15-18 ', 317, 3131);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:19    ', 318, 3132);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:20    ', 319, 3133);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:23    ', 322, 3134);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:24    ', 323, 3135);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:25    ', 324, 3136);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:29a   ', 329, 3137);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:30    ', 331, 3138);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:31    ', 332, 3139);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:32    ', 333, 3140);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:39    ', 340, 3141);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.12:43    ', 344, 3142);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.13:5-6   ', 356, 3143);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.15:20    ', 454, 3144);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.16:3     ', 478, 3145);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.16:4a    ', 479, 3146);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.16:8     ', 484, 3147);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.16:9-10  ', 485, 3148);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.16:11a   ', 487, 3149);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.16:23    ', 500, 3150);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.17:20    ', 526, 3151);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.17:27    ', 535, 3152);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.18:12b   ', 546, 3153);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.18:13    ', 547, 3154);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.19:18-19 ', 590, 3155);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.20:13    ', 614, 3156);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.20:14-15 ', 616, 3157);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.21:25b   ', 659, 3158);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.21:42    ', 682, 3159);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.22:16    ', 698, 3160);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.22:16-17 ', 699, 3161);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.23:37    ', 753, 3162);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.24:38-39 ', 782, 3163);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.25:3     ', 792, 3164);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.25:9     ', 798, 3165);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.25:12    ', 801, 3166);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.25:13    ', 802, 3167);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mat.26:39    ', 862, 3168);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark1:7      ', 985, 3169);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark1:22     ', 998, 3170);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark1:34     ', 1011, 3171);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark1:43-44  ', 1018, 3172);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark1:45     ', 1019, 3173);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark2:2      ', 1021, 3174);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark2:4      ', 1023, 3175);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark2:7      ', 1026, 3176);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark2:12     ', 1030, 3177);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark2:17     ', 1036, 3178);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark2:18b    ', 1038, 3179);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark2:19a    ', 1039, 3180);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark2:19b    ', 1040, 3181);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark2:21     ', 1042, 3182);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark2:22     ', 1043, 3183);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark2:24     ', 1045, 3184);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark2:25-26  ', 1046, 3185);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark2:27-28  ', 1047, 3186);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark3:9-10   ', 1058, 3187);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark3:12     ', 1060, 3188);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark3:20     ', 1063, 3189);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark3:24-25  ', 1067, 3190);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark3:26     ', 1068, 3191);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark3:27     ', 1069, 3192);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark3:28-29  ', 1070, 3193);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark4:5-6    ', 1081, 3194);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark4:13     ', 1087, 3195);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark4:16-17  ', 1090, 3196);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark4:40b    ', 1114, 3197);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark5:37     ', 1146, 3198);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark6:11     ', 1166, 3199);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark6:31b    ', 1183, 3200);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark7:15     ', 1216, 3201);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark8:17a    ', 1251, 3202);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark8:17b    ', 1252, 3203);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark8:18     ', 1254, 3204);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark8:18-19  ', 1255, 3205);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark8:33     ', 1273, 3206);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark12:32-33 ', 1450, 3207);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark13:14-16 ', 1473, 3208);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark15:23    ', 1587, 3209);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark16:6     ', 1613, 3210);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark16:8a    ', 1615, 3211);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark16:12-13 ', 1621, 3212);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Mark16:14    ', 1622, 3213);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke1:7      ', 1631, 3214);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke1:36-37  ', 1654, 3215);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke2:25-26  ', 1698, 3216);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke2:44-45  ', 1708, 3217);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke2:49b    ', 1713, 3218);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke2:50     ', 1714, 3219);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke3:13     ', 1727, 3220);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke4:42     ', 1772, 3221);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke5:21b    ', 1794, 3222);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke5:31-32  ', 1804, 3223);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke5:36     ', 1808, 3224);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke6:2      ', 1812, 3225);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke6:3-4    ', 1813, 3226);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke6:35     ', 1844, 3227);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke6:46     ', 1857, 3228);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke6:47-48  ', 1858, 3229);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke7:6-7    ', 1865, 3230);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke7:44b    ', 1908, 3231);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke7:45     ', 1909, 3232);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke8:6      ', 1918, 3233);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke8:13     ', 1926, 3234);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke8:43-44  ', 1962, 3235);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke8:47     ', 1966, 3236);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke9:27     ', 2004, 3237);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke9:52-53  ', 2028, 3238);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke13:3     ', 2183, 3239);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke13:5     ', 2185, 3240);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke13:7a    ', 2187, 3241);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke13:8-9   ', 2189, 3242);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke13:15    ', 2194, 3243);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke13:16    ', 2195, 3244);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke15:3-4   ', 2249, 3245);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke15:7     ', 2251, 3246);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke15:15-16 ', 2260, 3247);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke17:1-2   ', 2308, 3248);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke17:7-8   ', 2314, 3249);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke17:9     ', 2315, 3250);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke18:1-2   ', 2340, 3251);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke18:4     ', 2342, 3252);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke18:4-5   ', 2343, 3253);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke18:6-7   ', 2344, 3254);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke18:11-12 ', 2348, 3255);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke18:13    ', 2349, 3256);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke20:34-36 ', 2451, 3257);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke21:21-22 ', 2474, 3258);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke22:31-32 ', 2510, 3259);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke23:13-14 ', 2565, 3260);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke23:15-16 ', 2566, 3261);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke23:22b   ', 2571, 3262);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke23:28-29 ', 2576, 3263);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke23:40    ', 2588, 3264);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke23:41    ', 2589, 3265);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Luke24:15-16 ', 2613, 3266);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John1:12-13  ', 2654, 3267);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John2:9-10   ', 2710, 3268);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John3:16     ', 2736, 3269);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John3:17     ', 2737, 3270);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John3:18     ', 2738, 3271);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John4:1-3    ', 2756, 3272);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John4:11     ', 2765, 3273);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John4:17     ', 2770, 3274);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John4:17-18  ', 2771, 3275);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John4:21     ', 2774, 3276);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John4:27     ', 2780, 3277);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John4:28-29  ', 2781, 3278);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John5:7      ', 2812, 3279);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John5:19     ', 2824, 3280);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John5:44     ', 2844, 3281);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John5:45     ', 2845, 3282);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John6:41-42  ', 2886, 3283);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John6:43     ', 2888, 3284);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John7:10     ', 2927, 3285);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John7:12     ', 2929, 3286);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John7:15     ', 2932, 3287);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John7:16-17  ', 2933, 3288);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John7:31     ', 2949, 3289);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John7:40-41  ', 2959, 3290);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John7:42     ', 2960, 3291);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John7:43-44  ', 2961, 3292);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John10:1-2   ', 3088, 3293);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John10:4-5   ', 3090, 3294);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John10:6     ', 3091, 3295);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John10:10    ', 3095, 3296);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John11:51-52 ', 3171, 3297);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John12:4-5   ', 3181, 3298);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John12:6     ', 3182, 3299);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John12:42-43 ', 3217, 3300);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John12:46    ', 3219, 3301);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John12:48    ', 3221, 3302);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John12:49    ', 3222, 3303);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John13:18    ', 3239, 3304);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John13:28-29 ', 3251, 3305);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John14:24    ', 3287, 3306);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John15:15    ', 3311, 3307);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John16:16    ', 3337, 3308);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John16:17    ', 3338, 3309);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John16:18b   ', 3341, 3310);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John18:8-9   ', 3389, 3311);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John18:17a   ', 3396, 3312);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John18:17b   ', 3397, 3313);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John18:20    ', 3400, 3314);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John18:37a   ', 3421, 3315);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John19:32-34 ', 3467, 3316);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'John20:6-7   ', 3480, 3317);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts1:3-5    ', 3551, 3318);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts1:7-8    ', 3553, 3319);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts2:7      ', 3571, 3320);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts2:22-24  ', 3581, 3321);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts4:19-20  ', 3627, 3322);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts4:21-22  ', 3628, 3323);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts5:4a     ', 3641, 3324);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts5:4c     ', 3643, 3325);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts6:9-10   ', 3682, 3326);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts7:4-5    ', 3690, 3327);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts7:19     ', 3701, 3328);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts8:32     ', 3763, 3329);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts10:39-42 ', 3842, 3330);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts10:46-47 ', 3846, 3331);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts13:9-10  ', 3912, 3332);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts13:11a   ', 3913, 3333);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts14:15-17 ', 3956, 3334);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts14:18    ', 3957, 3335);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts15:10    ', 3974, 3336);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts15:28-29 ', 3985, 3337);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts16:37b   ', 4026, 3338);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts17:12    ', 4037, 3339);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts17:21    ', 4047, 3340);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts18:9-10  ', 4065, 3341);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts19:2     ', 4080, 3342);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts19:24-26 ', 4101, 3343);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts20:18-21 ', 4130, 3344);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts20:22-23 ', 4131, 3345);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts20:26-27 ', 4134, 3346);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts21:12    ', 4152, 3347);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts21:13b   ', 4154, 3348);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts21:20-21 ', 4160, 3349);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts21:38    ', 4178, 3350);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts21:39    ', 4179, 3351);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts23:21    ', 4229, 3352);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts23:22    ', 4230, 3353);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts24:4     ', 4239, 3354);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts25:17-19 ', 4264, 3355);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts26:19-20 ', 4286, 3356);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts26:22-23 ', 4288, 3357);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts26:26    ', 4291, 3358);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts27:23-24 ', 4314, 3359);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts27:30-31 ', 4319, 3360);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts28:17-18 ', 4347, 3361);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Acts28:19    ', 4348, 3362);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.1:13     ', 4360, 3363);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.1:16     ', 4362, 3364);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.1:20-21  ', 4365, 3365);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.1:28-32  ', 4369, 3366);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.2:9-11   ', 4375, 3367);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.2:12-13  ', 4376, 3368);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.2:14-16  ', 4377, 3369);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.2:17-21  ', 4378, 3370);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.2:21     ', 4379, 3371);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.2:22a    ', 4380, 3372);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.2:26     ', 4384, 3373);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.2:28-29  ', 4386, 3374);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.3:3b     ', 4391, 3375);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.3:4      ', 4392, 3376);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.3:5b     ', 4394, 3377);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.3:6      ', 4396, 3378);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.3:8a     ', 4398, 3379);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.3:9-11   ', 4402, 3380);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.3:12     ', 4403, 3381);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.3:13-17  ', 4404, 3382);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.3:18     ', 4405, 3383);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.3:19-20  ', 4406, 3384);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.3:22-26  ', 4408, 3385);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.3:27e    ', 4413, 3386);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.3:29b    ', 4416, 3387);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.3:31b    ', 4419, 3388);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.4:2      ', 4421, 3389);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.4:4-8    ', 4424, 3390);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.4:10-12  ', 4429, 3391);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.4:13     ', 4430, 3392);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.4:14-15  ', 4431, 3393);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.4:16-17  ', 4432, 3394);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.6:2a     ', 4451, 3395);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.6:5-7    ', 4455, 3396);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.6:8-9    ', 4456, 3397);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.6:12-13  ', 4459, 3398);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.6:14     ', 4460, 3399);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.6:15b    ', 4462, 3400);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.6:15c    ', 4463, 3401);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.6:16     ', 4464, 3402);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.7:3      ', 4475, 3403);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.7:18-19  ', 4490, 3404);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.7:20     ', 4491, 3405);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.8:1      ', 4496, 3406);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.8:3-4    ', 4498, 3407);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.8:6-8    ', 4500, 3408);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.8:26-27  ', 4516, 3409);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.8:32     ', 4521, 3410);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.8:38-39  ', 4529, 3411);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.9:1-2    ', 4530, 3412);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.9:6      ', 4532, 3413);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.9:6-7    ', 4533, 3414);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.9:8      ', 4534, 3415);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.9:10-13  ', 4536, 3416);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.10:2-3   ', 4558, 3417);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.10:6-7   ', 4561, 3418);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.10:11    ', 4567, 3419);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.10:12-13 ', 4568, 3420);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.10:14a   ', 4569, 3421);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.10:14b   ', 4570, 3422);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.10:15a   ', 4572, 3423);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.10:16a   ', 4574, 3424);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.10:18a   ', 4577, 3425);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.10:19a   ', 4579, 3426);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.10:19b   ', 4580, 3427);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.10:20    ', 4581, 3428);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:1a    ', 4583, 3429);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:1b    ', 4584, 3430);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:2a    ', 4585, 3431);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:2b    ', 4586, 3432);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:4b    ', 4589, 3433);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:5-6   ', 4590, 3434);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:7-8   ', 4592, 3435);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:9-10  ', 4593, 3436);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:11a   ', 4594, 3437);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:11b   ', 4595, 3438);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:15    ', 4598, 3439);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:17-18 ', 4600, 3440);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:20-21 ', 4603, 3441);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:23    ', 4605, 3442);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.11:25-26 ', 4607, 3443);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.12:1-2   ', 4617, 3444);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.12:3     ', 4618, 3445);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.12:4-5   ', 4619, 3446);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.12:9-13  ', 4622, 3447);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.12:14    ', 4623, 3448);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.12:16a   ', 4625, 3449);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.12:16b   ', 4626, 3450);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.12:17-19 ', 4627, 3451);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.12:21    ', 4629, 3452);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.13:1b    ', 4631, 3453);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.13:3     ', 4633, 3454);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.13:3-4   ', 4634, 3455);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.13:4     ', 4635, 3456);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.13:5     ', 4636, 3457);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.13:8     ', 4639, 3458);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.13:9     ', 4640, 3459);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.13:10    ', 4641, 3460);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.13:13-14 ', 4645, 3461);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.14:1     ', 4646, 3462);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.14:3     ', 4648, 3463);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.14:13    ', 4660, 3464);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.14:14    ', 4661, 3465);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.14:21    ', 4668, 3466);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.16:17-18 ', 4710, 3467);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.1:4-8   ', 4720, 3468);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.2:11a   ', 4745, 3469);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.2:11b   ', 4746, 3470);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.3:1     ', 4752, 3471);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.4:6     ', 4778, 3472);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.4:7b    ', 4780, 3473);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.4:7c    ', 4781, 3474);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.4:18-20 ', 4790, 3475);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.5:12b   ', 4803, 3476);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.7:29-31 ', 4860, 3477);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.9:18    ', 4906, 3478);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.9:19-22 ', 4907, 3479);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.10:6    ', 4915, 3480);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.10:24   ', 4936, 3481);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.10:25-26', 4937, 3482);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.10:28-29', 4939, 3483);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.11:14-15', 4955, 3484);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.13:4-7  ', 5009, 3485);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.14:27-28', 5040, 3486);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:1-2  ', 5049, 3487);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:9-10 ', 5051, 3488);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:12   ', 5053, 3489);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:13-15', 5054, 3490);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:16-18', 5055, 3491);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:29b  ', 5066, 3492);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:32b  ', 5070, 3493);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:33   ', 5071, 3494);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:34   ', 5072, 3495);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:36-38', 5075, 3496);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:39   ', 5076, 3497);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:46   ', 5083, 3498);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:50   ', 5086, 3499);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:51-52', 5087, 3500);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.15:58   ', 5093, 3501);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Cor.16:2    ', 5095, 3502);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.1:8-11  ', 5122, 3503);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.1:12    ', 5123, 3504);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.1:13-14 ', 5124, 3505);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.1:17a   ', 5126, 3506);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.1:17b   ', 5127, 3507);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.1:18    ', 5128, 3508);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.1:19    ', 5129, 3509);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.1:23    ', 5132, 3510);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.1:24    ', 5133, 3511);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.2:1     ', 5134, 3512);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.2:2     ', 5135, 3513);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.2:3     ', 5136, 3514);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.2:4     ', 5137, 3515);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.2:5     ', 5138, 3516);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.2:6-7   ', 5139, 3517);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.2:10-11 ', 5141, 3518);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.2:12-13 ', 5142, 3519);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.2:17    ', 5145, 3520);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.3:1b    ', 5147, 3521);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.3:2-3   ', 5148, 3522);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.3:5-6   ', 5150, 3523);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.3:7-8   ', 5151, 3524);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.3:10    ', 5153, 3525);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.3:12-13 ', 5155, 3526);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.3:14-16 ', 5157, 3527);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.4:1-2   ', 5160, 3528);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.4:3-4   ', 5161, 3529);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.4:5     ', 5162, 3530);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.4:7-10  ', 5164, 3531);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.4:16    ', 5169, 3532);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.4:17-18 ', 5170, 3533);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.5:2-3   ', 5172, 3534);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.5:4     ', 5173, 3535);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.5:6-8   ', 5175, 3536);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.5:12    ', 5179, 3537);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.5:14-15 ', 5181, 3538);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.5:16    ', 5182, 3539);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.5:17-19 ', 5183, 3540);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.5:21    ', 5185, 3541);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.6:1-2   ', 5186, 3542);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.6:3-10  ', 5188, 3543);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.6:11-13 ', 5189, 3544);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.6:14    ', 5190, 3545);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.6:17-18 ', 5194, 3546);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.7:2     ', 5196, 3547);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.7:3     ', 5197, 3548);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.7:5     ', 5199, 3549);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.7:6-7   ', 5200, 3550);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.7:8-9   ', 5201, 3551);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.7:12    ', 5205, 3552);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.7:13-14 ', 5207, 3553);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.8:1-6   ', 5210, 3554);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.8:8-9   ', 5212, 3555);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.8:10-11 ', 5213, 3556);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.8:12    ', 5214, 3557);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.8:13-15 ', 5215, 3558);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.8:18-21 ', 5217, 3559);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.9:3-4   ', 5222, 3560);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.9:5     ', 5223, 3561);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.9:7     ', 5225, 3562);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.9:11-12 ', 5228, 3563);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.10:1-2  ', 5231, 3564);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.10:3-6  ', 5232, 3565);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.10:8    ', 5235, 3566);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.10:9-10 ', 5236, 3567);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.10:12   ', 5238, 3568);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.10:13   ', 5239, 3569);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.10:14-16', 5240, 3570);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.10:17-18', 5241, 3571);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.11:2-3  ', 5243, 3572);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.11:4    ', 5244, 3573);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.11:5    ', 5245, 3574);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.11:6    ', 5246, 3575);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.11:8-9  ', 5248, 3576);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.11:10   ', 5249, 3577);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.11:11b  ', 5251, 3578);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.11:14   ', 5255, 3579);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.11:15   ', 5256, 3580);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.11:16   ', 5257, 3581);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.11:17   ', 5258, 3582);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.11:29a  ', 5272, 3583);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.11:29b  ', 5273, 3584);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.11:31   ', 5275, 3585);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:1    ', 5277, 3586);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:2    ', 5278, 3587);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:3-4  ', 5279, 3588);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:5    ', 5280, 3589);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:6-7  ', 5281, 3590);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:7    ', 5282, 3591);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:11b  ', 5288, 3592);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:13a  ', 5290, 3593);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:14a  ', 5292, 3594);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:14b  ', 5293, 3595);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:16   ', 5296, 3596);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:17   ', 5297, 3597);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:18a  ', 5298, 3598);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:18b  ', 5299, 3599);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:18c  ', 5300, 3600);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.12:20-21', 5303, 3601);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.13:2-3  ', 5305, 3602);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.13:5a   ', 5308, 3603);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.13:5b   ', 5309, 3604);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.13:6    ', 5310, 3605);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.13:7    ', 5311, 3606);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.13:8    ', 5312, 3607);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Cor.13:10   ', 5314, 3608);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Gal.1:1-5    ', 5319, 3609);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Gal.2:1-2    ', 5333, 3610);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Gal.2:3-5    ', 5334, 3611);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Gal.2:6-10   ', 5335, 3612);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Gal.2:19-20  ', 5345, 3613);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Gal.3:15     ', 5358, 3614);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Gal.3:16b    ', 5360, 3615);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Gal.3:17     ', 5361, 3616);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Gal.4:1-2    ', 5374, 3617);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Gal.4:12-14  ', 5381, 3618);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Gal.4:21     ', 5387, 3619);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Gal.4:26-27  ', 5392, 3620);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Gal.6:1      ', 5422, 3621);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Gal.6:17     ', 5437, 3622);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Eph.1:15-19  ', 5444, 3623);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Eph.1:20-23  ', 5445, 3624);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Eph.2:8-9    ', 5447, 3625);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Eph.2:11-12  ', 5449, 3626);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Eph.2:19-22  ', 5453, 3627);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Eph.4:9      ', 5462, 3628);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Eph.4:11-16  ', 5464, 3629);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Eph.4:29     ', 5470, 3630);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.1:15-17', 5509, 3631);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.1:18-20', 5512, 3632);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.1:22   ', 5514, 3633);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.1:27-30', 5517, 3634);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.2:1-4  ', 5518, 3635);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.2:5-8  ', 5519, 3636);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.2:12-13', 5521, 3637);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.2:14-16', 5522, 3638);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.2:20-21', 5525, 3639);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.2:27   ', 5529, 3640);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.3:1b   ', 5533, 3641);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.3:3-4  ', 5535, 3642);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.3:8-11 ', 5538, 3643);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.3:12   ', 5539, 3644);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.3:13-14', 5540, 3645);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.4:6    ', 5551, 3646);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.4:11   ', 5555, 3647);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.4:15-16', 5558, 3648);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Philp.4:17   ', 5559, 3649);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Col.1:9-11   ', 5569, 3650);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Col.1:21-23  ', 5571, 3651);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Col.2:18-19  ', 5581, 3652);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Col.2:20-23  ', 5582, 3653);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Col.3:1-2    ', 5584, 3654);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.1:2-5  ', 5615, 3655);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.1:8    ', 5617, 3656);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.2:1-2  ', 5619, 3657);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.2:3-4  ', 5620, 3658);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.2:5-7  ', 5621, 3659);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.2:7-8  ', 5622, 3660);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.2:9    ', 5623, 3661);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.2:13   ', 5625, 3662);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.2:14-16', 5626, 3663);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.4:3-6  ', 5640, 3664);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.4:7    ', 5641, 3665);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.4:8    ', 5642, 3666);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.4:9-10 ', 5643, 3667);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.4:10-12', 5644, 3668);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.4:13   ', 5645, 3669);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Thes.5:3    ', 5650, 3670);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Thes.2:1-3  ', 5670, 3671);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Thes.2:3-4  ', 5671, 3672);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Thes.2:5    ', 5672, 3673);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Thes.3:7-9  ', 5685, 3674);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Tim.1:3-4   ', 5695, 3675);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Tim.1:18-20 ', 5702, 3676);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Tim.3:7     ', 5715, 3677);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Tim.4:12    ', 5729, 3678);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Tim.4:14    ', 5731, 3679);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Tim.5:8     ', 5739, 3680);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Tim.5:9-10  ', 5740, 3681);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Tim.6:2a    ', 5753, 3682);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Tim.1:8-12  ', 5768, 3683);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Titus1:5-6   ', 5817, 3684);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Titus1:7-9   ', 5818, 3685);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Titus1:13-14 ', 5822, 3686);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Titus2:2-5   ', 5826, 3687);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Titus2:6-8   ', 5827, 3688);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Phile.0:8-14 ', 5846, 3689);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Phile.0:15-16', 5847, 3690);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.1:14     ', 5864, 3691);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.2:1      ', 5865, 3692);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.2:5      ', 5867, 3693);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.2:8      ', 5870, 3694);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.2:8-9    ', 5871, 3695);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.2:11-13  ', 5873, 3696);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.6:13-15  ', 5915, 3697);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.7:5-6    ', 5919, 3698);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.7:11     ', 5923, 3699);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.7:13-14  ', 5925, 3700);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.7:26-27  ', 5932, 3701);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.9:2-5    ', 5941, 3702);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.9:6-10   ', 5942, 3703);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.10:8-9   ', 5957, 3704);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.10:18    ', 5962, 3705);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.10:19-25 ', 5963, 3706);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.10:26-27 ', 5964, 3707);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.11:5     ', 5979, 3708);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.11:27    ', 5996, 3709);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.11:28    ', 5997, 3710);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.11:39-40 ', 6004, 3711);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.12:14-16 ', 6016, 3712);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.12:25-26 ', 6020, 3713);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.12:27    ', 6021, 3714);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Heb.13:17    ', 6038, 3715);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James1:4     ', 6049, 3716);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James1:5     ', 6050, 3717);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James1:6     ', 6051, 3718);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James1:7-8   ', 6052, 3719);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James1:13    ', 6056, 3720);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James1:16    ', 6058, 3721);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James1:17    ', 6059, 3722);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James1:19-20 ', 6061, 3723);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James1:22    ', 6063, 3724);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James1:23-24 ', 6064, 3725);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James1:25    ', 6065, 3726);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James1:26    ', 6066, 3727);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James2:1     ', 6068, 3728);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James2:2-4   ', 6069, 3729);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James2:5     ', 6070, 3730);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James2:6b    ', 6072, 3731);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James2:7     ', 6073, 3732);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James2:14a   ', 6079, 3733);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James2:14b   ', 6080, 3734);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James2:15-16 ', 6081, 3735);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James2:17    ', 6082, 3736);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James3:2b    ', 6093, 3737);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James3:10    ', 6099, 3738);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James4:1b    ', 6111, 3739);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James4:2-3   ', 6112, 3740);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James4:13-14 ', 6125, 3741);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'James5:17-18 ', 6145, 3742);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Pet.1:6-9   ', 6149, 3743);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Pet.1:12    ', 6151, 3744);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Pet.3:7     ', 6175, 3745);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Pet.3:10-12 ', 6177, 3746);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Pet.4:4-5   ', 6186, 3747);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Pet.4:12-13 ', 6192, 3748);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1Pet.5:1-4   ', 6198, 3749);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Pet.2:21    ', 6228, 3750);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'2Pet.3:17-18 ', 6239, 3751);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John1:5     ', 6245, 3752);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John1:6-7   ', 6246, 3753);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John1:8     ', 6247, 3754);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John1:10    ', 6249, 3755);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John2:1     ', 6250, 3756);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John2:1-2   ', 6251, 3757);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John2:4-5   ', 6253, 3758);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John2:7     ', 6255, 3759);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John2:10-11 ', 6258, 3760);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John2:15    ', 6265, 3761);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John2:15-16 ', 6266, 3762);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John2:19    ', 6269, 3763);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John2:21    ', 6271, 3764);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John2:22a   ', 6272, 3765);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John2:23    ', 6274, 3766);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John2:27    ', 6279, 3767);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John2:28    ', 6280, 3768);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John3:1b    ', 6283, 3769);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John3:2a    ', 6284, 3770);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John3:5     ', 6288, 3771);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John3:6     ', 6289, 3772);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John3:7-8   ', 6290, 3773);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John3:9     ', 6292, 3774);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John3:10    ', 6293, 3775);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John3:11-12 ', 6294, 3776);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John3:13    ', 6296, 3777);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John3:14    ', 6297, 3778);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John3:15    ', 6298, 3779);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John3:18    ', 6301, 3780);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John3:21-22 ', 6303, 3781);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John4:1     ', 6306, 3782);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John4:2-3   ', 6307, 3783);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John4:6a    ', 6310, 3784);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John4:8     ', 6313, 3785);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John4:10    ', 6315, 3786);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John4:12a   ', 6317, 3787);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John4:18    ', 6325, 3788);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John4:20    ', 6327, 3789);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John5:3     ', 6331, 3790);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John5:5     ', 6333, 3791);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John5:6     ', 6334, 3792);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John5:10    ', 6337, 3793);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John5:12    ', 6339, 3794);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John5:16a   ', 6343, 3795);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John5:16b   ', 6344, 3796);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John5:17    ', 6345, 3797);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'1John5:18    ', 6346, 3798);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Jude0:5-7    ', 6380, 3799);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Jude0:9      ', 6382, 3800);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Jude0:10     ', 6383, 3801);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Jude0:19     ', 6389, 3802);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.1:17-18  ', 6404, 3803);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.2:1-3    ', 6407, 3804);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.2:5      ', 6409, 3805);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.2:8-9    ', 6413, 3806);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.2:10a    ', 6414, 3807);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.2:11b    ', 6418, 3808);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.2:12-13  ', 6419, 3809);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.2:16     ', 6422, 3810);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.2:17b    ', 6424, 3811);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.2:21     ', 6427, 3812);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.2:22-23  ', 6428, 3813);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.2:24-25  ', 6430, 3814);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.3:2      ', 6434, 3815);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.3:3b     ', 6436, 3816);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.3:4      ', 6437, 3817);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.3:5      ', 6438, 3818);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.3:7-8    ', 6440, 3819);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.3:9a     ', 6441, 3820);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.3:11     ', 6444, 3821);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.3:12     ', 6445, 3822);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.3:14-15  ', 6447, 3823);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.3:16     ', 6449, 3824);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.3:17-18  ', 6450, 3825);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.4:8      ', 6461, 3826);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.5:3      ', 6465, 3827);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.5:4      ', 6466, 3828);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.5:5      ', 6467, 3829);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.6:6      ', 6481, 3830);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.6:10     ', 6485, 3831);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.7:1      ', 6489, 3832);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.7:2-3    ', 6490, 3833);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.7:9-10   ', 6492, 3834);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.7:16-17  ', 6498, 3835);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.9:4      ', 6512, 3836);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.9:5      ', 6513, 3837);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.10:4     ', 6527, 3838);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.10:5-7   ', 6528, 3839);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.11:9     ', 6542, 3840);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.13:8     ', 6580, 3841);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.13:15    ', 6587, 3842);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.13:16-17 ', 6588, 3843);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.14:3     ', 6593, 3844);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.16:18    ', 6632, 3845);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.16:20    ', 6635, 3846);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.17:12    ', 6649, 3847);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.18:7     ', 6660, 3848);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.19:10b   ', 6679, 3849);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.19:12-13 ', 6682, 3850);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.20:2-3   ', 6690, 3851);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.20:4a    ', 6692, 3852);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.20:5a    ', 6694, 3853);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.20:6     ', 6696, 3854);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.20:11    ', 6700, 3855);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.20:15    ', 6706, 3856);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rev.21:1b    ', 6708, 3857);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (112, N'Rom.7:19T    ', 6759, 3858);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mat.5:13b    ', 74, 3859);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mat.5:25-26  ', 85, 3860);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mat.5:37     ', 94, 3861);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mat.7:1-2    ', 135, 3862);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mat.12:3-4   ', 302, 3863);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mat.12:24    ', 323, 3864);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mat.12:29a   ', 329, 3865);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mat.12:39    ', 340, 3866);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mat.16:4a    ', 479, 3867);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mat.16:9-10  ', 485, 3868);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mat.16:11a   ', 487, 3869);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mat.25:9     ', 798, 3870);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mark1:43-44  ', 1018, 3871);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mark2:7      ', 1026, 3872);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mark2:21     ', 1042, 3873);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mark2:22     ', 1043, 3874);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mark2:25-26  ', 1046, 3875);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mark3:27     ', 1069, 3876);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mark5:37     ', 1146, 3877);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Mark16:8a    ', 1615, 3878);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Luke5:21b    ', 1794, 3879);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Luke5:36     ', 1808, 3880);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Luke6:3-4    ', 1813, 3881);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Luke9:27     ', 2004, 3882);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Luke13:3     ', 2183, 3883);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Luke13:5     ', 2185, 3884);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Luke13:8-9   ', 2189, 3885);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Luke18:6-7   ', 2344, 3886);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'John5:19     ', 2824, 3887);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'John10:4-5   ', 3090, 3888);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'John10:10    ', 3095, 3889);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'John12:42-43 ', 3217, 3890);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'John15:15    ', 3311, 3891);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'John18:8-9   ', 3389, 3892);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Acts4:19-20  ', 3627, 3893);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Acts20:18-21 ', 4130, 3894);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Acts27:30-31 ', 4319, 3895);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rom.4:4-8    ', 4424, 3896);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rom.4:14-15  ', 4431, 3897);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rom.8:32     ', 4521, 3898);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rom.10:15a   ', 4572, 3899);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rom.10:18a   ', 4577, 3900);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rom.10:19a   ', 4579, 3901);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rom.11:5-6   ', 4590, 3902);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rom.11:15    ', 4598, 3903);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rom.11:20-21 ', 4603, 3904);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rom.11:23    ', 4605, 3905);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rom.13:1b    ', 4631, 3906);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rom.13:8     ', 4639, 3907);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rom.14:3     ', 4648, 3908);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rom.14:14    ', 4661, 3909);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1Cor.2:11a   ', 4745, 3910);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1Cor.2:11b   ', 4746, 3911);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1Cor.14:27-28', 5040, 3912);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1Cor.15:1-2  ', 5049, 3913);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1Cor.15:13-15', 5054, 3914);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1Cor.15:16-18', 5055, 3915);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1Cor.15:36-38', 5075, 3916);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.1:17b   ', 5127, 3917);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.1:18    ', 5128, 3918);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.1:19    ', 5129, 3919);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.2:2     ', 5135, 3920);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.2:12-13 ', 5142, 3921);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.8:12    ', 5214, 3922);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.9:3-4   ', 5222, 3923);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.10:14-16', 5240, 3924);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.11:8-9  ', 5248, 3925);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.11:16   ', 5257, 3926);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.12:5    ', 5280, 3927);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.12:11b  ', 5288, 3928);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.12:13a  ', 5290, 3929);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.12:20-21', 5303, 3930);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Cor.13:5b   ', 5309, 3931);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Eph.2:8-9    ', 5447, 3932);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Eph.4:9      ', 5462, 3933);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Philp.4:15-16', 5558, 3934);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Col.2:18-19  ', 5581, 3935);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1Thes.2:5-7  ', 5621, 3936);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1Thes.5:3    ', 5650, 3937);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'2Thes.2:3-4  ', 5671, 3938);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Heb.6:13-15  ', 5915, 3939);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'James2:17    ', 6082, 3940);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1John2:15-16 ', 6266, 3941);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1John2:21    ', 6271, 3942);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1John2:22a   ', 6272, 3943);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1John3:9     ', 6292, 3944);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1John3:10    ', 6293, 3945);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1John3:21-22 ', 6303, 3946);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1John4:6a    ', 6310, 3947);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1John4:8     ', 6313, 3948);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1John4:20    ', 6327, 3949);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1John5:5     ', 6333, 3950);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'1John5:12    ', 6339, 3951);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.2:5      ', 6409, 3952);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.2:11b    ', 6418, 3953);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.2:16     ', 6422, 3954);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.2:17b    ', 6424, 3955);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.2:22-23  ', 6428, 3956);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.3:3b     ', 6436, 3957);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.3:5      ', 6438, 3958);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.3:12     ', 6445, 3959);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.5:3      ', 6465, 3960);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.7:16-17  ', 6498, 3961);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.9:4      ', 6512, 3962);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.13:16-17 ', 6588, 3963);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.14:3     ', 6593, 3964);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.18:7     ', 6660, 3965);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (113, N'Rev.19:12-13 ', 6682, 3966);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Mat.4:4      ', 46, 3967);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Mat.5:13b    ', 74, 3968);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Mat.12:3-4   ', 302, 3969);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Mat.12:39    ', 340, 3970);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Mat.16:4a    ', 479, 3971);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Mark2:7      ', 1026, 3972);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Mark2:25-26  ', 1046, 3973);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Mark5:37     ', 1146, 3974);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Luke5:21b    ', 1794, 3975);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Luke6:3-4    ', 1813, 3976);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'John5:19     ', 2824, 3977);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'John11:51-52 ', 3171, 3978);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Acts19:24-26 ', 4101, 3979);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Acts21:13b   ', 4154, 3980);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Rom.1:28-32  ', 4369, 3981);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Rom.4:10-12  ', 4429, 3982);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Rom.4:16-17  ', 4432, 3983);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Rom.9:10-13  ', 4536, 3984);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Rom.11:15    ', 4598, 3985);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Rom.13:5     ', 4636, 3986);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Rom.13:8     ', 4639, 3987);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'1Cor.2:11a   ', 4745, 3988);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'1Cor.2:11b   ', 4746, 3989);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'2Cor.2:2     ', 5135, 3990);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'2Cor.7:6-7   ', 5200, 3991);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'2Cor.8:10-11 ', 5213, 3992);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'2Cor.8:18-21 ', 5217, 3993);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'2Cor.9:11-12 ', 5228, 3994);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'2Cor.12:13a  ', 5290, 3995);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Eph.1:20-23  ', 5445, 3996);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Eph.4:9      ', 5462, 3997);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Philp.1:27-30', 5517, 3998);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Philp.2:12-13', 5521, 3999);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Philp.2:27   ', 5529, 4000);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'1Thes.1:2-5  ', 5615, 4001);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'1Thes.1:8    ', 5617, 4002);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'1Thes.2:7-8  ', 5622, 4003);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Heb.12:25-26 ', 6020, 4004);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'1John2:1-2   ', 6251, 4005);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'1John2:22a   ', 6272, 4006);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'1John5:5     ', 6333, 4007);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'1John5:6     ', 6334, 4008);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Rev.2:17b    ', 6424, 4009);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Rev.9:4      ', 6512, 4010);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Rev.13:16-17 ', 6588, 4011);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Rev.14:3     ', 6593, 4012);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (114, N'Rev.19:12-13 ', 6682, 4013);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Mat.5:25-26  ', 85, 4014);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Mat.7:16b    ', 148, 4015);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Mat.7:18     ', 150, 4016);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Mat.10:24    ', 252, 4017);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Mat.12:19    ', 318, 4018);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Mat.12:20    ', 319, 4019);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Mat.12:32    ', 333, 4020);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Mat.16:9-10  ', 485, 4021);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Mat.18:12b   ', 546, 4022);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Mark3:24-25  ', 1067, 4023);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Mark6:11     ', 1166, 4024);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Mark8:17b    ', 1252, 4025);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Mark8:18     ', 1254, 4026);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Luke7:45     ', 1909, 4027);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Luke13:15    ', 2194, 4028);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Luke18:1-2   ', 2340, 4029);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Luke18:4-5   ', 2343, 4030);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Luke18:6-7   ', 2344, 4031);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'John4:21     ', 2774, 4032);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Acts5:4a     ', 3641, 4033);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Acts15:10    ', 3974, 4034);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Acts20:18-21 ', 4130, 4035);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Acts21:20-21 ', 4160, 4036);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Acts23:21    ', 4229, 4037);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Rom.3:9-11   ', 4402, 4038);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Rom.8:6-8    ', 4500, 4039);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Rom.8:38-39  ', 4529, 4040);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Rom.9:10-13  ', 4536, 4041);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Rom.13:13-14 ', 4645, 4042);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Rom.14:3     ', 4648, 4043);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'1Cor.15:50   ', 5086, 4044);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'2Cor.4:17-18 ', 5170, 4045);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'2Cor.8:13-15 ', 5215, 4046);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'2Cor.10:12   ', 5238, 4047);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Gal.2:1-2    ', 5333, 4048);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Philp.2:14-16', 5522, 4049);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Col.2:20-23  ', 5582, 4050);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'1Thes.2:5-7  ', 5621, 4051);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'2Thes.2:1-3  ', 5670, 4052);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'2Thes.2:3-4  ', 5671, 4053);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'1Tim.1:3-4   ', 5695, 4054);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Heb.6:13-15  ', 5915, 4055);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Heb.10:8-9   ', 5957, 4056);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Heb.12:14-16 ', 6016, 4057);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'James2:2-4   ', 6069, 4058);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'James2:6b    ', 6072, 4059);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'1John3:6     ', 6289, 4060);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'1John3:10    ', 6293, 4061);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Rev.3:14-15  ', 6447, 4062);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (115, N'Rev.6:10     ', 6485, 4063);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (116, N'Luke18:6-7   ', 2344, 4064);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (117, N'Mat.26:39    ', 862, 4065);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (117, N'John3:17     ', 2737, 4066);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (117, N'John12:6     ', 3182, 4067);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (117, N'2Cor.2:4     ', 5137, 4068);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (117, N'2Cor.7:8-9   ', 5201, 4069);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (117, N'2Cor.8:1-6   ', 5210, 4070);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (117, N'2Cor.8:12    ', 5214, 4071);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (117, N'2Cor.13:7    ', 5311, 4072);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (117, N'1John2:21    ', 6271, 4073);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (117, N'1John3:11-12 ', 6294, 4074);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (117, N'1John4:10    ', 6315, 4075);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Mat.5:17     ', 78, 4076);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Mat.12:3-4   ', 302, 4077);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Mark1:22     ', 998, 4078);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Mark1:45     ', 1019, 4079);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Mark2:17     ', 1036, 4080);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Mark2:25-26  ', 1046, 4081);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Mark3:20     ', 1063, 4082);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Mark7:15     ', 1216, 4083);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Luke5:31-32  ', 1804, 4084);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Luke6:3-4    ', 1813, 4085);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Luke8:43-44  ', 1962, 4086);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Luke18:13    ', 2349, 4087);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'John5:19     ', 2824, 4088);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'John11:51-52 ', 3171, 4089);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'John20:6-7   ', 3480, 4090);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Acts21:13b   ', 4154, 4091);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Acts23:22    ', 4230, 4092);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Acts26:22-23 ', 4288, 4093);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Rom.8:38-39  ', 4529, 4094);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Rom.12:17-19 ', 4627, 4095);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Rom.13:8     ', 4639, 4096);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'1Cor.4:6     ', 4778, 4097);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'1Cor.7:29-31 ', 4860, 4098);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'2Cor.4:7-10  ', 5164, 4099);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'2Cor.4:17-18 ', 5170, 4100);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'2Cor.5:4     ', 5173, 4101);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'2Cor.6:3-10  ', 5188, 4102);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'2Cor.8:10-11 ', 5213, 4103);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'2Cor.9:11-12 ', 5228, 4104);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'2Cor.13:8    ', 5312, 4105);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Philp.2:1-4  ', 5518, 4106);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'1Thes.2:3-4  ', 5620, 4107);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'1Thes.2:5-7  ', 5621, 4108);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'1Thes.2:7-8  ', 5622, 4109);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Titus2:2-5   ', 5826, 4110);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Phile.0:8-14 ', 5846, 4111);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Heb.6:13-15  ', 5915, 4112);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Heb.7:11     ', 5923, 4113);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'1Pet.5:1-4   ', 6198, 4114);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'1John5:16a   ', 6343, 4115);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Rev.5:3      ', 6465, 4116);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (118, N'Rev.5:4      ', 6466, 4117);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'Mat.5:17     ', 78, 4118);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'Mark1:45     ', 1019, 4119);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'Mark2:17     ', 1036, 4120);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'Mark3:20     ', 1063, 4121);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'Luke5:31-32  ', 1804, 4122);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'Luke8:43-44  ', 1962, 4123);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'Luke18:13    ', 2349, 4124);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'John5:19     ', 2824, 4125);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'John11:51-52 ', 3171, 4126);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'Acts21:13b   ', 4154, 4127);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'Rom.13:8     ', 4639, 4128);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'1Cor.4:6     ', 4778, 4129);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'2Cor.5:4     ', 5173, 4130);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'2Cor.8:10-11 ', 5213, 4131);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'2Cor.13:8    ', 5312, 4132);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'1Thes.2:7-8  ', 5622, 4133);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'Phile.0:8-14 ', 5846, 4134);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'Heb.6:13-15  ', 5915, 4135);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'Heb.7:11     ', 5923, 4136);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'Rev.5:3      ', 6465, 4137);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (119, N'Rev.5:4      ', 6466, 4138);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (120, N'Mat.5:17     ', 78, 4139);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (120, N'Mark1:45     ', 1019, 4140);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (120, N'Mark2:17     ', 1036, 4141);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (120, N'Mark2:25-26  ', 1046, 4142);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (120, N'Mark7:15     ', 1216, 4143);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (120, N'Luke5:31-32  ', 1804, 4144);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (120, N'Luke6:3-4    ', 1813, 4145);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (120, N'John5:19     ', 2824, 4146);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (120, N'2Cor.4:17-18 ', 5170, 4147);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (120, N'2Cor.5:4     ', 5173, 4148);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (120, N'2Cor.9:11-12 ', 5228, 4149);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (120, N'2Cor.13:8    ', 5312, 4150);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (120, N'Phile.0:8-14 ', 5846, 4151);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (120, N'Heb.6:13-15  ', 5915, 4152);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (122, N'Mark2:25-26  ', 1046, 4153);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (122, N'Mark7:15     ', 1216, 4154);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (122, N'John5:19     ', 2824, 4155);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (122, N'Acts23:22    ', 4230, 4156);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (122, N'Acts26:22-23 ', 4288, 4157);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (122, N'Rom.12:17-19 ', 4627, 4158);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (122, N'2Cor.6:3-10  ', 5188, 4159);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (122, N'Philp.2:1-4  ', 5518, 4160);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (122, N'Phile.0:8-14 ', 5846, 4161);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (123, N'Mat.12:3-4   ', 302, 4162);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (123, N'Mark1:22     ', 998, 4163);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (123, N'John20:6-7   ', 3480, 4164);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (123, N'1Cor.7:29-31 ', 4860, 4165);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (123, N'2Cor.4:7-10  ', 5164, 4166);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (123, N'2Cor.6:3-10  ', 5188, 4167);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (123, N'2Cor.9:11-12 ', 5228, 4168);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (123, N'1Thes.2:3-4  ', 5620, 4169);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (123, N'Titus2:2-5   ', 5826, 4170);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (123, N'1John5:16a   ', 6343, 4171);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (124, N'Rom.8:38-39  ', 4529, 4172);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (124, N'1Thes.2:5-7  ', 5621, 4173);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (124, N'1Pet.5:1-4   ', 6198, 4174);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (125, N'Mat.16:9-10  ', 485, 4175);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (125, N'1Thes.2:5-7  ', 5621, 4176);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (125, N'Rev.7:16-17  ', 6498, 4177);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (126, N'Mat.8:10     ', 167, 4178);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (126, N'John20:6-7   ', 3480, 4179);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (126, N'2Cor.12:20-21', 5303, 4180);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (126, N'Phile.0:15-16', 5847, 4181);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'Luke7:6-7    ', 1865, 4182);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'John3:18     ', 2738, 4183);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'Acts7:4-5    ', 3690, 4184);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'Acts28:19    ', 4348, 4185);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'Rom.4:10-12  ', 4429, 4186);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'Rom.4:16-17  ', 4432, 4187);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'Rom.9:10-13  ', 4536, 4188);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'2Cor.3:2-3   ', 5148, 4189);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'2Cor.10:14-16', 5240, 4190);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'Gal.4:26-27  ', 5392, 4191);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'Eph.1:20-23  ', 5445, 4192);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'Philp.1:27-30', 5517, 4193);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'Philp.3:3-4  ', 5535, 4194);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'Col.2:18-19  ', 5581, 4195);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'2Tim.1:8-12  ', 5768, 4196);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'James1:25    ', 6065, 4197);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'1Pet.1:6-9   ', 6149, 4198);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'1John4:2-3   ', 6307, 4199);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (127, N'1John5:6     ', 6334, 4200);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (128, N'Rom.4:10-12  ', 4429, 4201);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (129, N'Rev.9:4      ', 6512, 4202);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (129, N'Rev.13:16-17 ', 6588, 4203);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Mat.17:20    ', 526, 4204);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Mark4:5-6    ', 1081, 4205);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Luke3:13     ', 1727, 4206);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Luke4:42     ', 1772, 4207);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Luke6:35     ', 1844, 4208);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Luke8:6      ', 1918, 4209);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Luke24:15-16 ', 2613, 4210);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'John4:11     ', 2765, 4211);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'John12:48    ', 3221, 4212);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'John14:24    ', 3287, 4213);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Acts10:46-47 ', 3846, 4214);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Acts14:18    ', 3957, 4215);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Acts15:28-29 ', 3985, 4216);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Acts18:9-10  ', 4065, 4217);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Acts20:26-27 ', 4134, 4218);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Acts21:12    ', 4152, 4219);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Acts26:26    ', 4291, 4220);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Acts28:17-18 ', 4347, 4221);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Rom.7:3      ', 4475, 4222);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Rom.14:13    ', 4660, 4223);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Rom.14:21    ', 4668, 4224);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'1Cor.1:4-8   ', 4720, 4225);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'1Cor.9:18    ', 4906, 4226);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'1Cor.10:6    ', 4915, 4227);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'1Cor.10:25-26', 4937, 4228);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'1Cor.13:4-7  ', 5009, 4229);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Gal.4:26-27  ', 5392, 4230);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Gal.6:1      ', 5422, 4231);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'1Thes.2:9    ', 5623, 4232);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'1Thes.4:13   ', 5645, 4233);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'2Thes.3:7-9  ', 5685, 4234);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'1Tim.4:12    ', 5729, 4235);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'Heb.11:5     ', 5979, 4236);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'James5:17-18 ', 6145, 4237);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'1Pet.3:7     ', 6175, 4238);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (130, N'1Pet.3:10-12 ', 6177, 4239);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.1:24-25  ', 12, 4240);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.2:5-6    ', 16, 4241);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.3:11-12  ', 37, 4242);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.4:4      ', 46, 4243);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.5:13b    ', 74, 4244);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.5:14-15  ', 76, 4245);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.5:17     ', 78, 4246);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.5:25-26  ', 85, 4247);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.5:37     ', 94, 4248);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.6:5      ', 108, 4249);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.6:7      ', 110, 4250);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.6:8      ', 111, 4251);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.6:9-13   ', 112, 4252);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.6:34     ', 134, 4253);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.7:1-2    ', 135, 4254);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.7:3      ', 136, 4255);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.7:9      ', 141, 4256);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.7:10     ', 142, 4257);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.7:16b    ', 148, 4258);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.7:18     ', 150, 4259);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.7:19     ', 151, 4260);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.8:4      ', 162, 4261);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.8:8      ', 165, 4262);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.8:10     ', 167, 4263);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.8:20     ', 175, 4264);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.8:28     ', 184, 4265);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.9:36     ', 234, 4266);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.10:5-6   ', 238, 4267);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.10:19-20 ', 248, 4268);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.10:24    ', 252, 4269);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.10:28    ', 257, 4270);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.11:4-6   ', 272, 4271);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.11:11    ', 282, 4272);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:2     ', 301, 4273);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:3-4   ', 302, 4274);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:5     ', 303, 4275);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:7     ', 305, 4276);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:11    ', 310, 4277);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:15-18 ', 317, 4278);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:19    ', 318, 4279);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:20    ', 319, 4280);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:23    ', 322, 4281);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:24    ', 323, 4282);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:25    ', 324, 4283);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:29a   ', 329, 4284);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:30    ', 331, 4285);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:31    ', 332, 4286);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:32    ', 333, 4287);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:39    ', 340, 4288);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.12:43    ', 344, 4289);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.13:5-6   ', 356, 4290);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.15:20    ', 454, 4291);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.16:3     ', 478, 4292);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.16:4a    ', 479, 4293);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.16:8     ', 484, 4294);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.16:9-10  ', 485, 4295);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.16:11a   ', 487, 4296);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.16:23    ', 500, 4297);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.17:20    ', 526, 4298);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.17:27    ', 535, 4299);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.18:12b   ', 546, 4300);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.18:13    ', 547, 4301);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.19:18-19 ', 590, 4302);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.20:13    ', 614, 4303);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.20:14-15 ', 616, 4304);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.21:25b   ', 659, 4305);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.21:42    ', 682, 4306);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.22:16    ', 698, 4307);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.22:16-17 ', 699, 4308);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.23:37    ', 753, 4309);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.24:38-39 ', 782, 4310);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.25:3     ', 792, 4311);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.25:9     ', 798, 4312);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.25:12    ', 801, 4313);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.25:13    ', 802, 4314);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mat.26:39    ', 862, 4315);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark1:7      ', 985, 4316);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark1:22     ', 998, 4317);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark1:34     ', 1011, 4318);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark1:43-44  ', 1018, 4319);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark1:45     ', 1019, 4320);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark2:2      ', 1021, 4321);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark2:4      ', 1023, 4322);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark2:7      ', 1026, 4323);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark2:12     ', 1030, 4324);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark2:17     ', 1036, 4325);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark2:18b    ', 1038, 4326);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark2:19a    ', 1039, 4327);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark2:19b    ', 1040, 4328);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark2:21     ', 1042, 4329);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark2:22     ', 1043, 4330);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark2:24     ', 1045, 4331);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark2:25-26  ', 1046, 4332);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark2:27-28  ', 1047, 4333);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark3:9-10   ', 1058, 4334);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark3:12     ', 1060, 4335);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark3:20     ', 1063, 4336);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark3:24-25  ', 1067, 4337);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark3:26     ', 1068, 4338);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark3:27     ', 1069, 4339);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark3:28-29  ', 1070, 4340);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark4:5-6    ', 1081, 4341);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark4:13     ', 1087, 4342);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark4:16-17  ', 1090, 4343);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark4:40b    ', 1114, 4344);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark5:37     ', 1146, 4345);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark6:11     ', 1166, 4346);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark6:31b    ', 1183, 4347);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark7:15     ', 1216, 4348);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark8:17a    ', 1251, 4349);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark8:17b    ', 1252, 4350);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark8:18     ', 1254, 4351);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark8:18-19  ', 1255, 4352);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark8:33     ', 1273, 4353);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark12:32-33 ', 1450, 4354);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark13:14-16 ', 1473, 4355);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark15:23    ', 1587, 4356);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark16:6     ', 1613, 4357);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark16:8a    ', 1615, 4358);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark16:12-13 ', 1621, 4359);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Mark16:14    ', 1622, 4360);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke1:7      ', 1631, 4361);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke1:36-37  ', 1654, 4362);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke2:25-26  ', 1698, 4363);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke2:44-45  ', 1708, 4364);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke2:49b    ', 1713, 4365);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke2:50     ', 1714, 4366);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke3:13     ', 1727, 4367);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke4:42     ', 1772, 4368);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke5:21b    ', 1794, 4369);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke5:31-32  ', 1804, 4370);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke5:36     ', 1808, 4371);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke6:2      ', 1812, 4372);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke6:3-4    ', 1813, 4373);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke6:35     ', 1844, 4374);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke6:46     ', 1857, 4375);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke6:47-48  ', 1858, 4376);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke7:6-7    ', 1865, 4377);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke7:44b    ', 1908, 4378);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke7:45     ', 1909, 4379);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke8:6      ', 1918, 4380);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke8:13     ', 1926, 4381);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke8:43-44  ', 1962, 4382);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke8:47     ', 1966, 4383);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke9:27     ', 2004, 4384);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke9:52-53  ', 2028, 4385);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke13:3     ', 2183, 4386);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke13:5     ', 2185, 4387);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke13:7a    ', 2187, 4388);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke13:8-9   ', 2189, 4389);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke13:15    ', 2194, 4390);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke13:16    ', 2195, 4391);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke15:3-4   ', 2249, 4392);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke15:7     ', 2251, 4393);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke15:15-16 ', 2260, 4394);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke17:1-2   ', 2308, 4395);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke17:7-8   ', 2314, 4396);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke17:9     ', 2315, 4397);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke18:1-2   ', 2340, 4398);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke18:4     ', 2342, 4399);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke18:4-5   ', 2343, 4400);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke18:6-7   ', 2344, 4401);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke18:11-12 ', 2348, 4402);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke18:13    ', 2349, 4403);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke20:34-36 ', 2451, 4404);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke21:21-22 ', 2474, 4405);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke22:31-32 ', 2510, 4406);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke23:13-14 ', 2565, 4407);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke23:15-16 ', 2566, 4408);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke23:22b   ', 2571, 4409);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke23:28-29 ', 2576, 4410);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke23:40    ', 2588, 4411);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke23:41    ', 2589, 4412);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Luke24:15-16 ', 2613, 4413);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John1:12-13  ', 2654, 4414);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John2:9-10   ', 2710, 4415);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John3:16     ', 2736, 4416);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John3:17     ', 2737, 4417);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John3:18     ', 2738, 4418);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John4:1-3    ', 2756, 4419);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John4:11     ', 2765, 4420);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John4:17     ', 2770, 4421);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John4:17-18  ', 2771, 4422);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John4:21     ', 2774, 4423);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John4:27     ', 2780, 4424);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John4:28-29  ', 2781, 4425);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John5:7      ', 2812, 4426);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John5:19     ', 2824, 4427);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John5:44     ', 2844, 4428);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John5:45     ', 2845, 4429);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John6:41-42  ', 2886, 4430);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John6:43     ', 2888, 4431);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John7:10     ', 2927, 4432);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John7:12     ', 2929, 4433);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John7:15     ', 2932, 4434);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John7:16-17  ', 2933, 4435);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John7:31     ', 2949, 4436);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John7:40-41  ', 2959, 4437);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John7:42     ', 2960, 4438);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John7:43-44  ', 2961, 4439);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John10:1-2   ', 3088, 4440);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John10:4-5   ', 3090, 4441);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John10:6     ', 3091, 4442);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John10:10    ', 3095, 4443);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John11:51-52 ', 3171, 4444);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John12:4-5   ', 3181, 4445);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John12:6     ', 3182, 4446);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John12:42-43 ', 3217, 4447);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John12:46    ', 3219, 4448);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John12:48    ', 3221, 4449);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John12:49    ', 3222, 4450);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John13:18    ', 3239, 4451);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John13:28-29 ', 3251, 4452);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John14:24    ', 3287, 4453);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John15:15    ', 3311, 4454);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John16:16    ', 3337, 4455);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John16:17    ', 3338, 4456);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John16:18b   ', 3341, 4457);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John18:8-9   ', 3389, 4458);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John18:17a   ', 3396, 4459);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John18:17b   ', 3397, 4460);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John18:20    ', 3400, 4461);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John18:37a   ', 3421, 4462);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John19:32-34 ', 3467, 4463);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'John20:6-7   ', 3480, 4464);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts1:3-5    ', 3551, 4465);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts1:7-8    ', 3553, 4466);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts2:7      ', 3571, 4467);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts2:22-24  ', 3581, 4468);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts4:19-20  ', 3627, 4469);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts4:21-22  ', 3628, 4470);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts5:4a     ', 3641, 4471);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts5:4c     ', 3643, 4472);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts6:9-10   ', 3682, 4473);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts7:4-5    ', 3690, 4474);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts7:19     ', 3701, 4475);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts8:32     ', 3763, 4476);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts10:39-42 ', 3842, 4477);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts10:46-47 ', 3846, 4478);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts13:9-10  ', 3912, 4479);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts13:11a   ', 3913, 4480);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts14:15-17 ', 3956, 4481);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts14:18    ', 3957, 4482);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts15:10    ', 3974, 4483);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts15:28-29 ', 3985, 4484);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts16:37b   ', 4026, 4485);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts17:12    ', 4037, 4486);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts17:21    ', 4047, 4487);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts18:9-10  ', 4065, 4488);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts19:2     ', 4080, 4489);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts19:24-26 ', 4101, 4490);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts20:18-21 ', 4130, 4491);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts20:22-23 ', 4131, 4492);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts20:26-27 ', 4134, 4493);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts21:12    ', 4152, 4494);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts21:13b   ', 4154, 4495);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts21:20-21 ', 4160, 4496);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts21:38    ', 4178, 4497);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts21:39    ', 4179, 4498);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts23:21    ', 4229, 4499);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts23:22    ', 4230, 4500);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts24:4     ', 4239, 4501);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts25:17-19 ', 4264, 4502);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts26:19-20 ', 4286, 4503);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts26:22-23 ', 4288, 4504);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts26:26    ', 4291, 4505);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts27:9-10  ', 4304, 4506);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts27:23-24 ', 4314, 4507);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts27:30-31 ', 4319, 4508);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts28:17-18 ', 4347, 4509);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Acts28:19    ', 4348, 4510);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.1:13     ', 4360, 4511);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.1:16     ', 4362, 4512);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.1:20-21  ', 4365, 4513);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.1:28-32  ', 4369, 4514);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.2:9-11   ', 4375, 4515);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.2:12-13  ', 4376, 4516);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.2:14-16  ', 4377, 4517);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.2:17-21  ', 4378, 4518);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.2:21     ', 4379, 4519);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.2:22a    ', 4380, 4520);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.2:26     ', 4384, 4521);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.2:28-29  ', 4386, 4522);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.3:3b     ', 4391, 4523);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.3:4      ', 4392, 4524);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.3:5b     ', 4394, 4525);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.3:6      ', 4396, 4526);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.3:8a     ', 4398, 4527);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.3:9-11   ', 4402, 4528);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.3:12     ', 4403, 4529);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.3:13-17  ', 4404, 4530);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.3:18     ', 4405, 4531);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.3:19-20  ', 4406, 4532);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.3:22-26  ', 4408, 4533);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.3:27e    ', 4413, 4534);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.3:29b    ', 4416, 4535);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.3:31b    ', 4419, 4536);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.4:2      ', 4421, 4537);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.4:4-8    ', 4424, 4538);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.4:10-12  ', 4429, 4539);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.4:13     ', 4430, 4540);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.4:14-15  ', 4431, 4541);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.4:16-17  ', 4432, 4542);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.6:2a     ', 4451, 4543);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.6:5-7    ', 4455, 4544);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.6:8-9    ', 4456, 4545);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.6:12-13  ', 4459, 4546);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.6:14     ', 4460, 4547);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.6:15b    ', 4462, 4548);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.6:15c    ', 4463, 4549);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.6:16     ', 4464, 4550);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.7:3      ', 4475, 4551);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.7:18-19  ', 4490, 4552);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.7:20     ', 4491, 4553);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.8:1      ', 4496, 4554);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.8:3-4    ', 4498, 4555);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.8:6-8    ', 4500, 4556);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.8:26-27  ', 4516, 4557);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.8:32     ', 4521, 4558);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.8:38-39  ', 4529, 4559);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.9:1-2    ', 4530, 4560);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.9:6      ', 4532, 4561);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.9:6-7    ', 4533, 4562);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.9:8      ', 4534, 4563);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.9:10-13  ', 4536, 4564);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.10:2-3   ', 4558, 4565);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.10:6-7   ', 4561, 4566);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.10:11    ', 4567, 4567);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.10:12-13 ', 4568, 4568);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.10:14a   ', 4569, 4569);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.10:14b   ', 4570, 4570);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.10:15a   ', 4572, 4571);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.10:16a   ', 4574, 4572);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.10:18a   ', 4577, 4573);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.10:19a   ', 4579, 4574);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.10:19b   ', 4580, 4575);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.10:20    ', 4581, 4576);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:1a    ', 4583, 4577);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:1b    ', 4584, 4578);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:2a    ', 4585, 4579);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:2b    ', 4586, 4580);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:4b    ', 4589, 4581);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:5-6   ', 4590, 4582);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:7-8   ', 4592, 4583);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:9-10  ', 4593, 4584);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:11a   ', 4594, 4585);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:11b   ', 4595, 4586);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:15    ', 4598, 4587);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:17-18 ', 4600, 4588);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:20-21 ', 4603, 4589);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:23    ', 4605, 4590);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.11:25-26 ', 4607, 4591);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.12:1-2   ', 4617, 4592);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.12:3     ', 4618, 4593);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.12:4-5   ', 4619, 4594);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.12:9-13  ', 4622, 4595);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.12:14    ', 4623, 4596);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.12:16a   ', 4625, 4597);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.12:16b   ', 4626, 4598);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.12:17-19 ', 4627, 4599);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.12:21    ', 4629, 4600);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.13:1b    ', 4631, 4601);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.13:3     ', 4633, 4602);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.13:3-4   ', 4634, 4603);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.13:4     ', 4635, 4604);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.13:5     ', 4636, 4605);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.13:8     ', 4639, 4606);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.13:9     ', 4640, 4607);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.13:10    ', 4641, 4608);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.13:13-14 ', 4645, 4609);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.14:1     ', 4646, 4610);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.14:3     ', 4648, 4611);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.14:13    ', 4660, 4612);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.14:14    ', 4661, 4613);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.14:21    ', 4668, 4614);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.16:17-18 ', 4710, 4615);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.1:4-8   ', 4720, 4616);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.2:11a   ', 4745, 4617);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.2:11b   ', 4746, 4618);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.3:1     ', 4752, 4619);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.4:6     ', 4778, 4620);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.4:7b    ', 4780, 4621);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.4:7c    ', 4781, 4622);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.4:18-20 ', 4790, 4623);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.5:12b   ', 4803, 4624);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.7:29-31 ', 4860, 4625);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.9:18    ', 4906, 4626);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.9:19-22 ', 4907, 4627);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.10:6    ', 4915, 4628);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.10:24   ', 4936, 4629);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.10:25-26', 4937, 4630);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.10:28-29', 4939, 4631);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.11:14-15', 4955, 4632);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.13:4-7  ', 5009, 4633);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.14:27-28', 5040, 4634);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:1-2  ', 5049, 4635);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:9-10 ', 5051, 4636);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:12   ', 5053, 4637);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:13-15', 5054, 4638);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:16-18', 5055, 4639);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:29b  ', 5066, 4640);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:32b  ', 5070, 4641);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:33   ', 5071, 4642);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:34   ', 5072, 4643);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:36-38', 5075, 4644);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:39   ', 5076, 4645);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:46   ', 5083, 4646);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:50   ', 5086, 4647);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:51-52', 5087, 4648);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.15:58   ', 5093, 4649);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Cor.16:2    ', 5095, 4650);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.1:8-11  ', 5122, 4651);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.1:12    ', 5123, 4652);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.1:13-14 ', 5124, 4653);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.1:17a   ', 5126, 4654);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.1:17b   ', 5127, 4655);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.1:18    ', 5128, 4656);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.1:19    ', 5129, 4657);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.1:23    ', 5132, 4658);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.1:24    ', 5133, 4659);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.2:1     ', 5134, 4660);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.2:2     ', 5135, 4661);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.2:3     ', 5136, 4662);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.2:4     ', 5137, 4663);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.2:5     ', 5138, 4664);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.2:6-7   ', 5139, 4665);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.2:10-11 ', 5141, 4666);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.2:12-13 ', 5142, 4667);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.2:17    ', 5145, 4668);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.3:1b    ', 5147, 4669);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.3:2-3   ', 5148, 4670);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.3:5-6   ', 5150, 4671);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.3:7-8   ', 5151, 4672);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.3:10    ', 5153, 4673);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.3:12-13 ', 5155, 4674);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.3:14-16 ', 5157, 4675);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.4:1-2   ', 5160, 4676);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.4:3-4   ', 5161, 4677);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.4:5     ', 5162, 4678);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.4:7-10  ', 5164, 4679);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.4:16    ', 5169, 4680);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.4:17-18 ', 5170, 4681);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.5:2-3   ', 5172, 4682);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.5:4     ', 5173, 4683);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.5:6-8   ', 5175, 4684);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.5:12    ', 5179, 4685);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.5:14-15 ', 5181, 4686);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.5:16    ', 5182, 4687);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.5:17-19 ', 5183, 4688);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.5:21    ', 5185, 4689);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.6:1-2   ', 5186, 4690);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.6:3-10  ', 5188, 4691);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.6:11-13 ', 5189, 4692);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.6:14    ', 5190, 4693);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.6:17-18 ', 5194, 4694);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.7:2     ', 5196, 4695);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.7:3     ', 5197, 4696);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.7:5     ', 5199, 4697);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.7:6-7   ', 5200, 4698);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.7:8-9   ', 5201, 4699);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.7:12    ', 5205, 4700);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.7:13-14 ', 5207, 4701);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.8:1-6   ', 5210, 4702);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.8:8-9   ', 5212, 4703);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.8:10-11 ', 5213, 4704);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.8:12    ', 5214, 4705);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.8:13-15 ', 5215, 4706);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.8:18-21 ', 5217, 4707);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.9:3-4   ', 5222, 4708);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.9:5     ', 5223, 4709);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.9:7     ', 5225, 4710);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.9:11-12 ', 5228, 4711);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.10:1-2  ', 5231, 4712);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.10:3-6  ', 5232, 4713);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.10:8    ', 5235, 4714);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.10:9-10 ', 5236, 4715);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.10:12   ', 5238, 4716);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.10:13   ', 5239, 4717);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.10:14-16', 5240, 4718);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.10:17-18', 5241, 4719);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.11:2-3  ', 5243, 4720);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.11:4    ', 5244, 4721);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.11:5    ', 5245, 4722);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.11:6    ', 5246, 4723);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.11:8-9  ', 5248, 4724);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.11:10   ', 5249, 4725);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.11:11b  ', 5251, 4726);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.11:14   ', 5255, 4727);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.11:15   ', 5256, 4728);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.11:16   ', 5257, 4729);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.11:17   ', 5258, 4730);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.11:29a  ', 5272, 4731);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.11:29b  ', 5273, 4732);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.11:31   ', 5275, 4733);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:1    ', 5277, 4734);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:2    ', 5278, 4735);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:3-4  ', 5279, 4736);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:5    ', 5280, 4737);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:6-7  ', 5281, 4738);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:7    ', 5282, 4739);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:11b  ', 5288, 4740);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:13a  ', 5290, 4741);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:14a  ', 5292, 4742);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:14b  ', 5293, 4743);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:16   ', 5296, 4744);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:17   ', 5297, 4745);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:18a  ', 5298, 4746);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:18b  ', 5299, 4747);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:18c  ', 5300, 4748);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.12:20-21', 5303, 4749);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.13:2-3  ', 5305, 4750);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.13:5a   ', 5308, 4751);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.13:5b   ', 5309, 4752);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.13:6    ', 5310, 4753);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.13:7    ', 5311, 4754);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.13:8    ', 5312, 4755);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Cor.13:10   ', 5314, 4756);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Gal.1:1-5    ', 5319, 4757);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Gal.2:1-2    ', 5333, 4758);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Gal.2:3-5    ', 5334, 4759);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Gal.2:6-10   ', 5335, 4760);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Gal.2:19-20  ', 5345, 4761);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Gal.3:15     ', 5358, 4762);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Gal.3:16b    ', 5360, 4763);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Gal.3:17     ', 5361, 4764);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Gal.4:1-2    ', 5374, 4765);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Gal.4:12-14  ', 5381, 4766);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Gal.4:21     ', 5387, 4767);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Gal.4:26-27  ', 5392, 4768);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Gal.6:1      ', 5422, 4769);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Gal.6:17     ', 5437, 4770);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Eph.1:15-19  ', 5444, 4771);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Eph.1:20-23  ', 5445, 4772);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Eph.2:8-9    ', 5447, 4773);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Eph.2:11-12  ', 5449, 4774);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Eph.2:19-22  ', 5453, 4775);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Eph.4:9      ', 5462, 4776);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Eph.4:11-16  ', 5464, 4777);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Eph.4:29     ', 5470, 4778);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.1:15-17', 5509, 4779);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.1:18-20', 5512, 4780);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.1:22   ', 5514, 4781);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.1:27-30', 5517, 4782);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.2:1-4  ', 5518, 4783);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.2:5-8  ', 5519, 4784);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.2:12-13', 5521, 4785);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.2:14-16', 5522, 4786);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.2:20-21', 5525, 4787);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.2:27   ', 5529, 4788);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.3:1b   ', 5533, 4789);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.3:3-4  ', 5535, 4790);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.3:8-11 ', 5538, 4791);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.3:12   ', 5539, 4792);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.3:13-14', 5540, 4793);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.4:6    ', 5551, 4794);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.4:11   ', 5555, 4795);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.4:15-16', 5558, 4796);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Philp.4:17   ', 5559, 4797);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Col.1:9-11   ', 5569, 4798);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Col.1:21-23  ', 5571, 4799);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Col.2:18-19  ', 5581, 4800);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Col.2:20-23  ', 5582, 4801);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Col.3:1-2    ', 5584, 4802);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.1:2-5  ', 5615, 4803);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.1:8    ', 5617, 4804);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.2:1-2  ', 5619, 4805);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.2:3-4  ', 5620, 4806);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.2:5-7  ', 5621, 4807);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.2:7-8  ', 5622, 4808);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.2:9    ', 5623, 4809);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.2:13   ', 5625, 4810);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.2:14-16', 5626, 4811);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.4:3-6  ', 5640, 4812);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.4:7    ', 5641, 4813);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.4:8    ', 5642, 4814);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.4:9-10 ', 5643, 4815);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.4:10-12', 5644, 4816);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.4:13   ', 5645, 4817);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Thes.5:3    ', 5650, 4818);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Thes.2:1-3  ', 5670, 4819);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Thes.2:3-4  ', 5671, 4820);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Thes.2:5    ', 5672, 4821);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Thes.3:7-9  ', 5685, 4822);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Tim.1:3-4   ', 5695, 4823);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Tim.1:18-20 ', 5702, 4824);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Tim.3:7     ', 5715, 4825);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Tim.4:12    ', 5729, 4826);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Tim.4:14    ', 5731, 4827);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Tim.5:8     ', 5739, 4828);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Tim.5:9-10  ', 5740, 4829);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Tim.6:2a    ', 5753, 4830);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Tim.1:8-12  ', 5768, 4831);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Titus1:5-6   ', 5817, 4832);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Titus1:7-9   ', 5818, 4833);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Titus1:13-14 ', 5822, 4834);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Titus2:2-5   ', 5826, 4835);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Titus2:6-8   ', 5827, 4836);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Phile.0:8-14 ', 5846, 4837);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Phile.0:15-16', 5847, 4838);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.1:14     ', 5864, 4839);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.2:1      ', 5865, 4840);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.2:5      ', 5867, 4841);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.2:8      ', 5870, 4842);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.2:8-9    ', 5871, 4843);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.2:11-13  ', 5873, 4844);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.6:13-15  ', 5915, 4845);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.7:5-6    ', 5919, 4846);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.7:11     ', 5923, 4847);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.7:13-14  ', 5925, 4848);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.7:26-27  ', 5932, 4849);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.9:2-5    ', 5941, 4850);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.9:6-10   ', 5942, 4851);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.10:8-9   ', 5957, 4852);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.10:18    ', 5962, 4853);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.10:19-25 ', 5963, 4854);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.10:26-27 ', 5964, 4855);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.11:5     ', 5979, 4856);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.11:27    ', 5996, 4857);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.11:28    ', 5997, 4858);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.11:39-40 ', 6004, 4859);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.12:14-16 ', 6016, 4860);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.12:25-26 ', 6020, 4861);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.12:27    ', 6021, 4862);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Heb.13:17    ', 6038, 4863);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James1:4     ', 6049, 4864);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James1:5     ', 6050, 4865);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James1:6     ', 6051, 4866);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James1:7-8   ', 6052, 4867);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James1:13    ', 6056, 4868);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James1:16    ', 6058, 4869);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James1:17    ', 6059, 4870);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James1:19-20 ', 6061, 4871);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James1:22    ', 6063, 4872);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James1:23-24 ', 6064, 4873);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James1:25    ', 6065, 4874);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James1:26    ', 6066, 4875);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James2:1     ', 6068, 4876);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James2:2-4   ', 6069, 4877);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James2:5     ', 6070, 4878);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James2:6b    ', 6072, 4879);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James2:7     ', 6073, 4880);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James2:14a   ', 6079, 4881);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James2:14b   ', 6080, 4882);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James2:15-16 ', 6081, 4883);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James2:17    ', 6082, 4884);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James3:2b    ', 6093, 4885);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James3:10    ', 6099, 4886);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James4:1b    ', 6111, 4887);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James4:2-3   ', 6112, 4888);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James4:13-14 ', 6125, 4889);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'James5:17-18 ', 6145, 4890);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Pet.1:6-9   ', 6149, 4891);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Pet.1:12    ', 6151, 4892);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Pet.3:7     ', 6175, 4893);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Pet.3:10-12 ', 6177, 4894);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Pet.4:4-5   ', 6186, 4895);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Pet.4:12-13 ', 6192, 4896);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1Pet.5:1-4   ', 6198, 4897);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Pet.2:21    ', 6228, 4898);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'2Pet.3:17-18 ', 6239, 4899);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John1:5     ', 6245, 4900);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John1:6-7   ', 6246, 4901);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John1:8     ', 6247, 4902);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John1:10    ', 6249, 4903);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John2:1     ', 6250, 4904);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John2:1-2   ', 6251, 4905);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John2:4-5   ', 6253, 4906);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John2:7     ', 6255, 4907);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John2:10-11 ', 6258, 4908);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John2:15    ', 6265, 4909);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John2:15-16 ', 6266, 4910);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John2:19    ', 6269, 4911);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John2:21    ', 6271, 4912);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John2:22a   ', 6272, 4913);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John2:23    ', 6274, 4914);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John2:27    ', 6279, 4915);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John2:28    ', 6280, 4916);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John3:1b    ', 6283, 4917);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John3:2a    ', 6284, 4918);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John3:5     ', 6288, 4919);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John3:6     ', 6289, 4920);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John3:7-8   ', 6290, 4921);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John3:9     ', 6292, 4922);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John3:10    ', 6293, 4923);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John3:11-12 ', 6294, 4924);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John3:13    ', 6296, 4925);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John3:14    ', 6297, 4926);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John3:15    ', 6298, 4927);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John3:18    ', 6301, 4928);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John3:21-22 ', 6303, 4929);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John4:1     ', 6306, 4930);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John4:2-3   ', 6307, 4931);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John4:6a    ', 6310, 4932);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John4:8     ', 6313, 4933);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John4:10    ', 6315, 4934);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John4:12a   ', 6317, 4935);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John4:18    ', 6325, 4936);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John4:20    ', 6327, 4937);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John5:3     ', 6331, 4938);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John5:5     ', 6333, 4939);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John5:6     ', 6334, 4940);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John5:10    ', 6337, 4941);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John5:12    ', 6339, 4942);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John5:16a   ', 6343, 4943);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John5:16b   ', 6344, 4944);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John5:17    ', 6345, 4945);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'1John5:18    ', 6346, 4946);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Jude0:5-7    ', 6380, 4947);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Jude0:9      ', 6382, 4948);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Jude0:10     ', 6383, 4949);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Jude0:19     ', 6389, 4950);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.1:17-18  ', 6404, 4951);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.2:1-3    ', 6407, 4952);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.2:5      ', 6409, 4953);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.2:8-9    ', 6413, 4954);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.2:10a    ', 6414, 4955);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.2:11b    ', 6418, 4956);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.2:12-13  ', 6419, 4957);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.2:16     ', 6422, 4958);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.2:17b    ', 6424, 4959);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.2:21     ', 6427, 4960);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.2:22-23  ', 6428, 4961);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.2:24-25  ', 6430, 4962);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.3:2      ', 6434, 4963);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.3:3b     ', 6436, 4964);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.3:4      ', 6437, 4965);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.3:5      ', 6438, 4966);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.3:7-8    ', 6440, 4967);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.3:9a     ', 6441, 4968);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.3:11     ', 6444, 4969);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.3:12     ', 6445, 4970);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.3:14-15  ', 6447, 4971);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.3:16     ', 6449, 4972);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.3:17-18  ', 6450, 4973);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.4:8      ', 6461, 4974);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.5:3      ', 6465, 4975);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.5:4      ', 6466, 4976);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.5:5      ', 6467, 4977);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.6:6      ', 6481, 4978);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.6:10     ', 6485, 4979);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.7:1      ', 6489, 4980);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.7:2-3    ', 6490, 4981);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.7:9-10   ', 6492, 4982);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.7:16-17  ', 6498, 4983);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.9:4      ', 6512, 4984);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.9:5      ', 6513, 4985);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.10:4     ', 6527, 4986);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.10:5-7   ', 6528, 4987);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.11:9     ', 6542, 4988);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.13:8     ', 6580, 4989);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.13:15    ', 6587, 4990);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.13:16-17 ', 6588, 4991);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.14:3     ', 6593, 4992);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.16:18    ', 6632, 4993);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.16:20    ', 6635, 4994);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.17:12    ', 6649, 4995);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.18:7     ', 6660, 4996);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.19:10b   ', 6679, 4997);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.19:12-13 ', 6682, 4998);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.20:2-3   ', 6690, 4999);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.20:4a    ', 6692, 5000);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.20:5a    ', 6694, 5001);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.20:6     ', 6696, 5002);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.20:11    ', 6700, 5003);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.20:15    ', 6706, 5004);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rev.21:1b    ', 6708, 5005);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (131, N'Rom.7:19T    ', 6759, 5006);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.1:24-25  ', 12, 5007);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.2:5-6    ', 16, 5008);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.3:11-12  ', 37, 5009);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.4:4      ', 46, 5010);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.5:13b    ', 74, 5011);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.5:14-15  ', 76, 5012);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.5:17     ', 78, 5013);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.5:25-26  ', 85, 5014);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.5:37     ', 94, 5015);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.6:5      ', 108, 5016);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.6:7      ', 110, 5017);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.6:8      ', 111, 5018);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.6:9-13   ', 112, 5019);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.6:34     ', 134, 5020);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.7:1-2    ', 135, 5021);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.7:3      ', 136, 5022);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.7:9      ', 141, 5023);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.7:10     ', 142, 5024);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.7:16b    ', 148, 5025);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.7:18     ', 150, 5026);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.7:19     ', 151, 5027);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.8:4      ', 162, 5028);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.8:8      ', 165, 5029);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.8:10     ', 167, 5030);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.8:20     ', 175, 5031);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.8:28     ', 184, 5032);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.9:36     ', 234, 5033);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.10:5-6   ', 238, 5034);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.10:19-20 ', 248, 5035);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.10:24    ', 252, 5036);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.10:28    ', 257, 5037);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.11:4-6   ', 272, 5038);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.11:11    ', 282, 5039);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:2     ', 301, 5040);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:3-4   ', 302, 5041);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:5     ', 303, 5042);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:7     ', 305, 5043);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:11    ', 310, 5044);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:15-18 ', 317, 5045);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:19    ', 318, 5046);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:20    ', 319, 5047);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:23    ', 322, 5048);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:24    ', 323, 5049);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:25    ', 324, 5050);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:29a   ', 329, 5051);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:30    ', 331, 5052);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:31    ', 332, 5053);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:32    ', 333, 5054);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:39    ', 340, 5055);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.12:43    ', 344, 5056);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.13:5-6   ', 356, 5057);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.15:20    ', 454, 5058);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.16:3     ', 478, 5059);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.16:4a    ', 479, 5060);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.16:8     ', 484, 5061);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.16:9-10  ', 485, 5062);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.16:11a   ', 487, 5063);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.16:23    ', 500, 5064);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.17:20    ', 526, 5065);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.17:27    ', 535, 5066);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.18:12b   ', 546, 5067);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.18:13    ', 547, 5068);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.19:18-19 ', 590, 5069);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.20:13    ', 614, 5070);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.20:14-15 ', 616, 5071);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.21:25b   ', 659, 5072);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.21:42    ', 682, 5073);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.22:16    ', 698, 5074);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.22:16-17 ', 699, 5075);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.23:37    ', 753, 5076);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.24:38-39 ', 782, 5077);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.25:3     ', 792, 5078);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.25:9     ', 798, 5079);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.25:12    ', 801, 5080);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.25:13    ', 802, 5081);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mat.26:39    ', 862, 5082);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark1:7      ', 985, 5083);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark1:22     ', 998, 5084);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark1:34     ', 1011, 5085);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark1:43-44  ', 1018, 5086);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark1:45     ', 1019, 5087);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark2:2      ', 1021, 5088);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark2:4      ', 1023, 5089);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark2:7      ', 1026, 5090);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark2:12     ', 1030, 5091);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark2:17     ', 1036, 5092);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark2:18b    ', 1038, 5093);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark2:19a    ', 1039, 5094);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark2:19b    ', 1040, 5095);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark2:21     ', 1042, 5096);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark2:22     ', 1043, 5097);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark2:24     ', 1045, 5098);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark2:25-26  ', 1046, 5099);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark2:27-28  ', 1047, 5100);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark3:9-10   ', 1058, 5101);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark3:12     ', 1060, 5102);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark3:20     ', 1063, 5103);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark3:24-25  ', 1067, 5104);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark3:26     ', 1068, 5105);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark3:27     ', 1069, 5106);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark3:28-29  ', 1070, 5107);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark4:5-6    ', 1081, 5108);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark4:13     ', 1087, 5109);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark4:16-17  ', 1090, 5110);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark4:40b    ', 1114, 5111);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark5:37     ', 1146, 5112);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark6:11     ', 1166, 5113);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark6:31b    ', 1183, 5114);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark7:15     ', 1216, 5115);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark8:17a    ', 1251, 5116);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark8:17b    ', 1252, 5117);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark8:18     ', 1254, 5118);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark8:18-19  ', 1255, 5119);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark8:33     ', 1273, 5120);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark12:32-33 ', 1450, 5121);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark13:14-16 ', 1473, 5122);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark15:23    ', 1587, 5123);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark16:6     ', 1613, 5124);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark16:8a    ', 1615, 5125);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark16:12-13 ', 1621, 5126);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Mark16:14    ', 1622, 5127);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke1:7      ', 1631, 5128);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke1:36-37  ', 1654, 5129);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke2:25-26  ', 1698, 5130);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke2:44-45  ', 1708, 5131);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke2:49b    ', 1713, 5132);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke2:50     ', 1714, 5133);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke3:13     ', 1727, 5134);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke4:42     ', 1772, 5135);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke5:21b    ', 1794, 5136);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke5:31-32  ', 1804, 5137);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke5:36     ', 1808, 5138);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke6:2      ', 1812, 5139);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke6:3-4    ', 1813, 5140);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke6:35     ', 1844, 5141);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke6:46     ', 1857, 5142);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke6:47-48  ', 1858, 5143);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke7:6-7    ', 1865, 5144);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke7:44b    ', 1908, 5145);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke7:45     ', 1909, 5146);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke8:6      ', 1918, 5147);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke8:13     ', 1926, 5148);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke8:43-44  ', 1962, 5149);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke8:47     ', 1966, 5150);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke9:27     ', 2004, 5151);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke9:52-53  ', 2028, 5152);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke13:3     ', 2183, 5153);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke13:5     ', 2185, 5154);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke13:7a    ', 2187, 5155);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke13:8-9   ', 2189, 5156);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke13:15    ', 2194, 5157);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke13:16    ', 2195, 5158);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke15:3-4   ', 2249, 5159);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke15:7     ', 2251, 5160);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke15:15-16 ', 2260, 5161);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke17:1-2   ', 2308, 5162);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke17:7-8   ', 2314, 5163);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke17:9     ', 2315, 5164);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke18:1-2   ', 2340, 5165);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke18:4     ', 2342, 5166);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke18:4-5   ', 2343, 5167);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke18:6-7   ', 2344, 5168);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke18:11-12 ', 2348, 5169);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke18:13    ', 2349, 5170);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke20:34-36 ', 2451, 5171);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke21:21-22 ', 2474, 5172);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke22:31-32 ', 2510, 5173);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke23:13-14 ', 2565, 5174);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke23:15-16 ', 2566, 5175);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke23:22b   ', 2571, 5176);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke23:28-29 ', 2576, 5177);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke23:40    ', 2588, 5178);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke23:41    ', 2589, 5179);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Luke24:15-16 ', 2613, 5180);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John1:12-13  ', 2654, 5181);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John2:9-10   ', 2710, 5182);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John3:16     ', 2736, 5183);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John3:17     ', 2737, 5184);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John3:18     ', 2738, 5185);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John4:1-3    ', 2756, 5186);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John4:11     ', 2765, 5187);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John4:17     ', 2770, 5188);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John4:17-18  ', 2771, 5189);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John4:21     ', 2774, 5190);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John4:27     ', 2780, 5191);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John4:28-29  ', 2781, 5192);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John5:7      ', 2812, 5193);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John5:19     ', 2824, 5194);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John5:44     ', 2844, 5195);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John5:45     ', 2845, 5196);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John6:41-42  ', 2886, 5197);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John6:43     ', 2888, 5198);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John7:10     ', 2927, 5199);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John7:12     ', 2929, 5200);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John7:15     ', 2932, 5201);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John7:16-17  ', 2933, 5202);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John7:31     ', 2949, 5203);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John7:40-41  ', 2959, 5204);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John7:42     ', 2960, 5205);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John7:43-44  ', 2961, 5206);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John10:1-2   ', 3088, 5207);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John10:4-5   ', 3090, 5208);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John10:6     ', 3091, 5209);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John10:10    ', 3095, 5210);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John11:51-52 ', 3171, 5211);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John12:4-5   ', 3181, 5212);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John12:6     ', 3182, 5213);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John12:42-43 ', 3217, 5214);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John12:46    ', 3219, 5215);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John12:48    ', 3221, 5216);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John12:49    ', 3222, 5217);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John13:18    ', 3239, 5218);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John13:28-29 ', 3251, 5219);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John14:24    ', 3287, 5220);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John15:15    ', 3311, 5221);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John16:16    ', 3337, 5222);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John16:17    ', 3338, 5223);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John16:18b   ', 3341, 5224);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John18:8-9   ', 3389, 5225);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John18:17a   ', 3396, 5226);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John18:17b   ', 3397, 5227);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John18:20    ', 3400, 5228);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John18:37a   ', 3421, 5229);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John19:32-34 ', 3467, 5230);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'John20:6-7   ', 3480, 5231);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts1:3-5    ', 3551, 5232);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts1:7-8    ', 3553, 5233);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts2:7      ', 3571, 5234);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts2:22-24  ', 3581, 5235);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts4:19-20  ', 3627, 5236);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts4:21-22  ', 3628, 5237);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts5:4a     ', 3641, 5238);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts5:4c     ', 3643, 5239);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts6:9-10   ', 3682, 5240);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts7:4-5    ', 3690, 5241);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts7:19     ', 3701, 5242);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts8:32     ', 3763, 5243);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts10:39-42 ', 3842, 5244);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts10:46-47 ', 3846, 5245);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts13:9-10  ', 3912, 5246);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts13:11a   ', 3913, 5247);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts14:15-17 ', 3956, 5248);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts14:18    ', 3957, 5249);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts15:10    ', 3974, 5250);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts15:28-29 ', 3985, 5251);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts17:12    ', 4037, 5252);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts17:21    ', 4047, 5253);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts18:9-10  ', 4065, 5254);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts19:2     ', 4080, 5255);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts19:24-26 ', 4101, 5256);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts20:18-21 ', 4130, 5257);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts20:22-23 ', 4131, 5258);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts20:26-27 ', 4134, 5259);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts21:12    ', 4152, 5260);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts21:13b   ', 4154, 5261);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts21:20-21 ', 4160, 5262);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts21:38    ', 4178, 5263);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts21:39    ', 4179, 5264);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts23:21    ', 4229, 5265);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts23:22    ', 4230, 5266);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts24:4     ', 4239, 5267);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts25:17-19 ', 4264, 5268);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts26:19-20 ', 4286, 5269);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts26:22-23 ', 4288, 5270);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts26:26    ', 4291, 5271);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts27:9-10  ', 4304, 5272);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts27:23-24 ', 4314, 5273);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts27:30-31 ', 4319, 5274);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts28:17-18 ', 4347, 5275);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Acts28:19    ', 4348, 5276);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.1:13     ', 4360, 5277);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.1:16     ', 4362, 5278);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.1:20-21  ', 4365, 5279);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.1:28-32  ', 4369, 5280);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.2:9-11   ', 4375, 5281);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.2:12-13  ', 4376, 5282);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.2:14-16  ', 4377, 5283);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.2:17-21  ', 4378, 5284);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.2:21     ', 4379, 5285);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.2:22a    ', 4380, 5286);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.2:26     ', 4384, 5287);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.2:28-29  ', 4386, 5288);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.3:3b     ', 4391, 5289);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.3:4      ', 4392, 5290);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.3:5b     ', 4394, 5291);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.3:6      ', 4396, 5292);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.3:8a     ', 4398, 5293);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.3:9-11   ', 4402, 5294);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.3:12     ', 4403, 5295);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.3:13-17  ', 4404, 5296);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.3:18     ', 4405, 5297);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.3:19-20  ', 4406, 5298);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.3:22-26  ', 4408, 5299);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.3:29b    ', 4416, 5300);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.3:31b    ', 4419, 5301);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.4:2      ', 4421, 5302);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.4:4-8    ', 4424, 5303);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.4:10-12  ', 4429, 5304);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.4:13     ', 4430, 5305);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.4:14-15  ', 4431, 5306);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.4:16-17  ', 4432, 5307);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.6:2a     ', 4451, 5308);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.6:5-7    ', 4455, 5309);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.6:8-9    ', 4456, 5310);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.6:12-13  ', 4459, 5311);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.6:14     ', 4460, 5312);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.6:15b    ', 4462, 5313);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.6:15c    ', 4463, 5314);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.6:16     ', 4464, 5315);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.7:3      ', 4475, 5316);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.7:18-19  ', 4490, 5317);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.7:20     ', 4491, 5318);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.8:1      ', 4496, 5319);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.8:3-4    ', 4498, 5320);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.8:6-8    ', 4500, 5321);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.8:26-27  ', 4516, 5322);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.8:32     ', 4521, 5323);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.8:38-39  ', 4529, 5324);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.9:1-2    ', 4530, 5325);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.9:6      ', 4532, 5326);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.9:6-7    ', 4533, 5327);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.9:8      ', 4534, 5328);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.9:10-13  ', 4536, 5329);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.10:2-3   ', 4558, 5330);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.10:6-7   ', 4561, 5331);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.10:11    ', 4567, 5332);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.10:12-13 ', 4568, 5333);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.10:14a   ', 4569, 5334);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.10:14b   ', 4570, 5335);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.10:15a   ', 4572, 5336);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.10:16a   ', 4574, 5337);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.10:18a   ', 4577, 5338);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.10:19a   ', 4579, 5339);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.10:19b   ', 4580, 5340);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.10:20    ', 4581, 5341);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:1a    ', 4583, 5342);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:1b    ', 4584, 5343);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:2a    ', 4585, 5344);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:2b    ', 4586, 5345);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:4b    ', 4589, 5346);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:5-6   ', 4590, 5347);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:7-8   ', 4592, 5348);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:9-10  ', 4593, 5349);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:11a   ', 4594, 5350);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:11b   ', 4595, 5351);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:15    ', 4598, 5352);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:17-18 ', 4600, 5353);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:20-21 ', 4603, 5354);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:23    ', 4605, 5355);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.11:25-26 ', 4607, 5356);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.12:1-2   ', 4617, 5357);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.12:3     ', 4618, 5358);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.12:4-5   ', 4619, 5359);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.12:9-13  ', 4622, 5360);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.12:14    ', 4623, 5361);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.12:16a   ', 4625, 5362);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.12:16b   ', 4626, 5363);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.12:17-19 ', 4627, 5364);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.12:21    ', 4629, 5365);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.13:1b    ', 4631, 5366);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.13:3     ', 4633, 5367);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.13:3-4   ', 4634, 5368);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.13:4     ', 4635, 5369);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.13:5     ', 4636, 5370);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.13:8     ', 4639, 5371);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.13:9     ', 4640, 5372);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.13:10    ', 4641, 5373);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.13:13-14 ', 4645, 5374);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.14:1     ', 4646, 5375);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.14:3     ', 4648, 5376);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.14:13    ', 4660, 5377);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.14:14    ', 4661, 5378);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.14:21    ', 4668, 5379);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.16:17-18 ', 4710, 5380);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.1:4-8   ', 4720, 5381);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.2:11a   ', 4745, 5382);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.2:11b   ', 4746, 5383);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.3:1     ', 4752, 5384);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.4:6     ', 4778, 5385);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.4:7b    ', 4780, 5386);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.4:7c    ', 4781, 5387);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.4:18-20 ', 4790, 5388);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.5:12b   ', 4803, 5389);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.7:29-31 ', 4860, 5390);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.9:18    ', 4906, 5391);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.9:19-22 ', 4907, 5392);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.10:6    ', 4915, 5393);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.10:24   ', 4936, 5394);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.10:25-26', 4937, 5395);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.10:28-29', 4939, 5396);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.11:14-15', 4955, 5397);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.13:4-7  ', 5009, 5398);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.14:27-28', 5040, 5399);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:1-2  ', 5049, 5400);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:9-10 ', 5051, 5401);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:12   ', 5053, 5402);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:13-15', 5054, 5403);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:16-18', 5055, 5404);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:29b  ', 5066, 5405);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:32b  ', 5070, 5406);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:33   ', 5071, 5407);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:34   ', 5072, 5408);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:36-38', 5075, 5409);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:39   ', 5076, 5410);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:46   ', 5083, 5411);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:50   ', 5086, 5412);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:51-52', 5087, 5413);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.15:58   ', 5093, 5414);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Cor.16:2    ', 5095, 5415);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.1:8-11  ', 5122, 5416);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.1:12    ', 5123, 5417);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.1:13-14 ', 5124, 5418);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.1:17a   ', 5126, 5419);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.1:17b   ', 5127, 5420);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.1:18    ', 5128, 5421);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.1:19    ', 5129, 5422);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.1:23    ', 5132, 5423);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.1:24    ', 5133, 5424);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.2:1     ', 5134, 5425);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.2:2     ', 5135, 5426);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.2:3     ', 5136, 5427);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.2:4     ', 5137, 5428);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.2:5     ', 5138, 5429);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.2:6-7   ', 5139, 5430);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.2:10-11 ', 5141, 5431);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.2:12-13 ', 5142, 5432);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.2:17    ', 5145, 5433);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.3:1b    ', 5147, 5434);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.3:2-3   ', 5148, 5435);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.3:5-6   ', 5150, 5436);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.3:7-8   ', 5151, 5437);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.3:10    ', 5153, 5438);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.3:12-13 ', 5155, 5439);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.3:14-16 ', 5157, 5440);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.4:1-2   ', 5160, 5441);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.4:3-4   ', 5161, 5442);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.4:5     ', 5162, 5443);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.4:7-10  ', 5164, 5444);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.4:16    ', 5169, 5445);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.4:17-18 ', 5170, 5446);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.5:2-3   ', 5172, 5447);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.5:4     ', 5173, 5448);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.5:6-8   ', 5175, 5449);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.5:12    ', 5179, 5450);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.5:14-15 ', 5181, 5451);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.5:16    ', 5182, 5452);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.5:17-19 ', 5183, 5453);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.5:21    ', 5185, 5454);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.6:1-2   ', 5186, 5455);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.6:3-10  ', 5188, 5456);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.6:11-13 ', 5189, 5457);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.6:14    ', 5190, 5458);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.6:17-18 ', 5194, 5459);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.7:2     ', 5196, 5460);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.7:3     ', 5197, 5461);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.7:5     ', 5199, 5462);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.7:6-7   ', 5200, 5463);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.7:8-9   ', 5201, 5464);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.7:12    ', 5205, 5465);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.7:13-14 ', 5207, 5466);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.8:1-6   ', 5210, 5467);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.8:8-9   ', 5212, 5468);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.8:10-11 ', 5213, 5469);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.8:12    ', 5214, 5470);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.8:13-15 ', 5215, 5471);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.8:18-21 ', 5217, 5472);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.9:3-4   ', 5222, 5473);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.9:5     ', 5223, 5474);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.9:7     ', 5225, 5475);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.9:11-12 ', 5228, 5476);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.10:1-2  ', 5231, 5477);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.10:3-6  ', 5232, 5478);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.10:8    ', 5235, 5479);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.10:9-10 ', 5236, 5480);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.10:12   ', 5238, 5481);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.10:13   ', 5239, 5482);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.10:14-16', 5240, 5483);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.10:17-18', 5241, 5484);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.11:2-3  ', 5243, 5485);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.11:4    ', 5244, 5486);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.11:5    ', 5245, 5487);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.11:6    ', 5246, 5488);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.11:8-9  ', 5248, 5489);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.11:10   ', 5249, 5490);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.11:11b  ', 5251, 5491);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.11:14   ', 5255, 5492);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.11:15   ', 5256, 5493);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.11:16   ', 5257, 5494);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.11:17   ', 5258, 5495);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.11:29a  ', 5272, 5496);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.11:29b  ', 5273, 5497);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.11:31   ', 5275, 5498);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:1    ', 5277, 5499);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:2    ', 5278, 5500);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:3-4  ', 5279, 5501);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:5    ', 5280, 5502);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:6-7  ', 5281, 5503);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:7    ', 5282, 5504);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:11b  ', 5288, 5505);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:13a  ', 5290, 5506);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:14a  ', 5292, 5507);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:14b  ', 5293, 5508);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:16   ', 5296, 5509);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:17   ', 5297, 5510);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:18a  ', 5298, 5511);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:18b  ', 5299, 5512);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:18c  ', 5300, 5513);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.12:20-21', 5303, 5514);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.13:2-3  ', 5305, 5515);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.13:5a   ', 5308, 5516);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.13:5b   ', 5309, 5517);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.13:6    ', 5310, 5518);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.13:7    ', 5311, 5519);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.13:8    ', 5312, 5520);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Cor.13:10   ', 5314, 5521);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Gal.1:1-5    ', 5319, 5522);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Gal.2:1-2    ', 5333, 5523);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Gal.2:3-5    ', 5334, 5524);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Gal.2:6-10   ', 5335, 5525);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Gal.2:19-20  ', 5345, 5526);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Gal.3:15     ', 5358, 5527);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Gal.3:16b    ', 5360, 5528);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Gal.3:17     ', 5361, 5529);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Gal.4:1-2    ', 5374, 5530);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Gal.4:12-14  ', 5381, 5531);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Gal.4:21     ', 5387, 5532);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Gal.4:26-27  ', 5392, 5533);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Gal.6:1      ', 5422, 5534);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Gal.6:17     ', 5437, 5535);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Eph.1:15-19  ', 5444, 5536);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Eph.1:20-23  ', 5445, 5537);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Eph.2:8-9    ', 5447, 5538);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Eph.2:11-12  ', 5449, 5539);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Eph.2:19-22  ', 5453, 5540);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Eph.4:9      ', 5462, 5541);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Eph.4:11-16  ', 5464, 5542);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Eph.4:29     ', 5470, 5543);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.1:15-17', 5509, 5544);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.1:18-20', 5512, 5545);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.1:22   ', 5514, 5546);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.1:27-30', 5517, 5547);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.2:1-4  ', 5518, 5548);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.2:5-8  ', 5519, 5549);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.2:12-13', 5521, 5550);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.2:14-16', 5522, 5551);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.2:20-21', 5525, 5552);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.2:27   ', 5529, 5553);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.3:1b   ', 5533, 5554);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.3:3-4  ', 5535, 5555);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.3:8-11 ', 5538, 5556);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.3:12   ', 5539, 5557);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.3:13-14', 5540, 5558);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.4:6    ', 5551, 5559);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.4:11   ', 5555, 5560);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.4:15-16', 5558, 5561);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Philp.4:17   ', 5559, 5562);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Col.1:9-11   ', 5569, 5563);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Col.1:21-23  ', 5571, 5564);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Col.2:18-19  ', 5581, 5565);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Col.2:20-23  ', 5582, 5566);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Col.3:1-2    ', 5584, 5567);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.1:2-5  ', 5615, 5568);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.1:8    ', 5617, 5569);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.2:1-2  ', 5619, 5570);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.2:3-4  ', 5620, 5571);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.2:5-7  ', 5621, 5572);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.2:7-8  ', 5622, 5573);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.2:9    ', 5623, 5574);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.2:13   ', 5625, 5575);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.2:14-16', 5626, 5576);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.4:3-6  ', 5640, 5577);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.4:7    ', 5641, 5578);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.4:8    ', 5642, 5579);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.4:9-10 ', 5643, 5580);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.4:10-12', 5644, 5581);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.4:13   ', 5645, 5582);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Thes.5:3    ', 5650, 5583);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Thes.2:1-3  ', 5670, 5584);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Thes.2:3-4  ', 5671, 5585);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Thes.2:5    ', 5672, 5586);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Thes.3:7-9  ', 5685, 5587);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Tim.1:3-4   ', 5695, 5588);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Tim.1:18-20 ', 5702, 5589);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Tim.3:7     ', 5715, 5590);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Tim.4:12    ', 5729, 5591);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Tim.4:14    ', 5731, 5592);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Tim.5:8     ', 5739, 5593);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Tim.5:9-10  ', 5740, 5594);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Tim.6:2a    ', 5753, 5595);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Tim.1:8-12  ', 5768, 5596);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Titus1:5-6   ', 5817, 5597);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Titus1:7-9   ', 5818, 5598);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Titus1:13-14 ', 5822, 5599);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Titus2:2-5   ', 5826, 5600);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Titus2:6-8   ', 5827, 5601);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Phile.0:8-14 ', 5846, 5602);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Phile.0:15-16', 5847, 5603);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.1:14     ', 5864, 5604);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.2:1      ', 5865, 5605);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.2:5      ', 5867, 5606);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.2:8      ', 5870, 5607);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.2:8-9    ', 5871, 5608);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.2:11-13  ', 5873, 5609);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.6:13-15  ', 5915, 5610);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.7:5-6    ', 5919, 5611);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.7:11     ', 5923, 5612);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.7:13-14  ', 5925, 5613);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.7:26-27  ', 5932, 5614);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.9:2-5    ', 5941, 5615);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.9:6-10   ', 5942, 5616);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.10:8-9   ', 5957, 5617);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.10:18    ', 5962, 5618);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.10:19-25 ', 5963, 5619);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.10:26-27 ', 5964, 5620);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.11:5     ', 5979, 5621);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.11:27    ', 5996, 5622);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.11:28    ', 5997, 5623);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.11:39-40 ', 6004, 5624);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.12:14-16 ', 6016, 5625);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.12:25-26 ', 6020, 5626);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.12:27    ', 6021, 5627);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Heb.13:17    ', 6038, 5628);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James1:4     ', 6049, 5629);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James1:5     ', 6050, 5630);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James1:6     ', 6051, 5631);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James1:7-8   ', 6052, 5632);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James1:13    ', 6056, 5633);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James1:16    ', 6058, 5634);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James1:17    ', 6059, 5635);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James1:19-20 ', 6061, 5636);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James1:22    ', 6063, 5637);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James1:23-24 ', 6064, 5638);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James1:25    ', 6065, 5639);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James1:26    ', 6066, 5640);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James2:1     ', 6068, 5641);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James2:2-4   ', 6069, 5642);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James2:5     ', 6070, 5643);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James2:6b    ', 6072, 5644);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James2:7     ', 6073, 5645);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James2:14a   ', 6079, 5646);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James2:14b   ', 6080, 5647);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James2:15-16 ', 6081, 5648);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James2:17    ', 6082, 5649);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James3:2b    ', 6093, 5650);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James3:10    ', 6099, 5651);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James4:1b    ', 6111, 5652);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James4:2-3   ', 6112, 5653);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James4:13-14 ', 6125, 5654);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'James5:17-18 ', 6145, 5655);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Pet.1:6-9   ', 6149, 5656);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Pet.1:12    ', 6151, 5657);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Pet.3:7     ', 6175, 5658);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Pet.3:10-12 ', 6177, 5659);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Pet.4:4-5   ', 6186, 5660);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Pet.4:12-13 ', 6192, 5661);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1Pet.5:1-4   ', 6198, 5662);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Pet.2:21    ', 6228, 5663);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'2Pet.3:17-18 ', 6239, 5664);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John1:5     ', 6245, 5665);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John1:6-7   ', 6246, 5666);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John1:8     ', 6247, 5667);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John1:10    ', 6249, 5668);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John2:1     ', 6250, 5669);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John2:1-2   ', 6251, 5670);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John2:4-5   ', 6253, 5671);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John2:7     ', 6255, 5672);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John2:10-11 ', 6258, 5673);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John2:15    ', 6265, 5674);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John2:15-16 ', 6266, 5675);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John2:19    ', 6269, 5676);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John2:21    ', 6271, 5677);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John2:22a   ', 6272, 5678);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John2:23    ', 6274, 5679);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John2:27    ', 6279, 5680);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John2:28    ', 6280, 5681);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John3:1b    ', 6283, 5682);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John3:2a    ', 6284, 5683);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John3:5     ', 6288, 5684);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John3:6     ', 6289, 5685);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John3:7-8   ', 6290, 5686);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John3:9     ', 6292, 5687);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John3:10    ', 6293, 5688);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John3:11-12 ', 6294, 5689);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John3:13    ', 6296, 5690);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John3:14    ', 6297, 5691);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John3:15    ', 6298, 5692);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John3:18    ', 6301, 5693);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John3:21-22 ', 6303, 5694);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John4:1     ', 6306, 5695);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John4:2-3   ', 6307, 5696);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John4:6a    ', 6310, 5697);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John4:8     ', 6313, 5698);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John4:10    ', 6315, 5699);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John4:12a   ', 6317, 5700);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John4:18    ', 6325, 5701);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John4:20    ', 6327, 5702);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John5:3     ', 6331, 5703);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John5:5     ', 6333, 5704);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John5:6     ', 6334, 5705);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John5:10    ', 6337, 5706);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John5:12    ', 6339, 5707);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John5:16a   ', 6343, 5708);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John5:16b   ', 6344, 5709);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John5:17    ', 6345, 5710);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'1John5:18    ', 6346, 5711);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Jude0:5-7    ', 6380, 5712);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Jude0:9      ', 6382, 5713);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Jude0:10     ', 6383, 5714);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Jude0:19     ', 6389, 5715);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.1:17-18  ', 6404, 5716);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.2:1-3    ', 6407, 5717);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.2:5      ', 6409, 5718);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.2:8-9    ', 6413, 5719);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.2:10a    ', 6414, 5720);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.2:11b    ', 6418, 5721);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.2:12-13  ', 6419, 5722);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.2:16     ', 6422, 5723);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.2:17b    ', 6424, 5724);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.2:21     ', 6427, 5725);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.2:22-23  ', 6428, 5726);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.2:24-25  ', 6430, 5727);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.3:2      ', 6434, 5728);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.3:3b     ', 6436, 5729);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.3:4      ', 6437, 5730);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.3:5      ', 6438, 5731);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.3:7-8    ', 6440, 5732);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.3:9a     ', 6441, 5733);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.3:11     ', 6444, 5734);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.3:12     ', 6445, 5735);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.3:14-15  ', 6447, 5736);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.3:16     ', 6449, 5737);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.3:17-18  ', 6450, 5738);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.4:8      ', 6461, 5739);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.5:3      ', 6465, 5740);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.5:4      ', 6466, 5741);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.5:5      ', 6467, 5742);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.6:6      ', 6481, 5743);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.6:10     ', 6485, 5744);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.7:1      ', 6489, 5745);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.7:2-3    ', 6490, 5746);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.7:9-10   ', 6492, 5747);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.7:16-17  ', 6498, 5748);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.9:4      ', 6512, 5749);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.9:5      ', 6513, 5750);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.10:4     ', 6527, 5751);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.10:5-7   ', 6528, 5752);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.11:9     ', 6542, 5753);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.13:8     ', 6580, 5754);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.13:15    ', 6587, 5755);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.13:16-17 ', 6588, 5756);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.14:3     ', 6593, 5757);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.16:18    ', 6632, 5758);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.16:20    ', 6635, 5759);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.17:12    ', 6649, 5760);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.18:7     ', 6660, 5761);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.19:10b   ', 6679, 5762);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.19:12-13 ', 6682, 5763);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.20:2-3   ', 6690, 5764);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.20:4a    ', 6692, 5765);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.20:5a    ', 6694, 5766);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.20:6     ', 6696, 5767);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.20:11    ', 6700, 5768);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.20:15    ', 6706, 5769);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rev.21:1b    ', 6708, 5770);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (132, N'Rom.7:19T    ', 6759, 5771);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.1:24-25  ', 12, 5772);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.2:5-6    ', 16, 5773);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.3:11-12  ', 37, 5774);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.4:4      ', 46, 5775);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.5:13b    ', 74, 5776);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.5:14-15  ', 76, 5777);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.5:17     ', 78, 5778);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.5:25-26  ', 85, 5779);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.5:37     ', 94, 5780);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.6:5      ', 108, 5781);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.6:7      ', 110, 5782);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.6:8      ', 111, 5783);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.6:9-13   ', 112, 5784);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.6:34     ', 134, 5785);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.7:1-2    ', 135, 5786);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.7:3      ', 136, 5787);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.7:9      ', 141, 5788);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.7:10     ', 142, 5789);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.7:16b    ', 148, 5790);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.7:18     ', 150, 5791);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.7:19     ', 151, 5792);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.8:4      ', 162, 5793);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.8:8      ', 165, 5794);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.8:10     ', 167, 5795);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.8:20     ', 175, 5796);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.8:28     ', 184, 5797);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.9:36     ', 234, 5798);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.10:5-6   ', 238, 5799);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.10:19-20 ', 248, 5800);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.10:24    ', 252, 5801);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.10:28    ', 257, 5802);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.11:4-6   ', 272, 5803);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.11:11    ', 282, 5804);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:2     ', 301, 5805);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:3-4   ', 302, 5806);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:5     ', 303, 5807);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:7     ', 305, 5808);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:11    ', 310, 5809);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:15-18 ', 317, 5810);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:19    ', 318, 5811);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:20    ', 319, 5812);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:23    ', 322, 5813);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:24    ', 323, 5814);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:25    ', 324, 5815);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:29a   ', 329, 5816);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:30    ', 331, 5817);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:31    ', 332, 5818);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:32    ', 333, 5819);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:39    ', 340, 5820);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.12:43    ', 344, 5821);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.13:5-6   ', 356, 5822);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.15:20    ', 454, 5823);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.16:3     ', 478, 5824);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.16:4a    ', 479, 5825);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.16:8     ', 484, 5826);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.16:9-10  ', 485, 5827);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.16:11a   ', 487, 5828);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.16:23    ', 500, 5829);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.17:27    ', 535, 5830);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.18:12b   ', 546, 5831);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.18:13    ', 547, 5832);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.19:18-19 ', 590, 5833);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.20:13    ', 614, 5834);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.20:14-15 ', 616, 5835);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.21:25b   ', 659, 5836);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.21:42    ', 682, 5837);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.22:16    ', 698, 5838);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.22:16-17 ', 699, 5839);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.23:37    ', 753, 5840);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.24:38-39 ', 782, 5841);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.25:3     ', 792, 5842);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.25:9     ', 798, 5843);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.25:12    ', 801, 5844);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.25:13    ', 802, 5845);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mat.26:39    ', 862, 5846);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark1:7      ', 985, 5847);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark1:34     ', 1011, 5848);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark1:43-44  ', 1018, 5849);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark2:2      ', 1021, 5850);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark2:4      ', 1023, 5851);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark2:7      ', 1026, 5852);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark2:12     ', 1030, 5853);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark2:18b    ', 1038, 5854);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark2:19a    ', 1039, 5855);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark2:19b    ', 1040, 5856);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark2:21     ', 1042, 5857);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark2:22     ', 1043, 5858);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark2:24     ', 1045, 5859);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark2:25-26  ', 1046, 5860);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark2:27-28  ', 1047, 5861);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark3:9-10   ', 1058, 5862);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark3:12     ', 1060, 5863);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark3:20     ', 1063, 5864);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark3:24-25  ', 1067, 5865);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark3:26     ', 1068, 5866);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark3:27     ', 1069, 5867);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark3:28-29  ', 1070, 5868);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark4:13     ', 1087, 5869);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark4:16-17  ', 1090, 5870);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark4:40b    ', 1114, 5871);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark5:37     ', 1146, 5872);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark6:11     ', 1166, 5873);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark6:31b    ', 1183, 5874);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark8:17a    ', 1251, 5875);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark8:17b    ', 1252, 5876);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark8:18     ', 1254, 5877);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark8:18-19  ', 1255, 5878);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark8:33     ', 1273, 5879);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark12:32-33 ', 1450, 5880);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark13:14-16 ', 1473, 5881);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark15:23    ', 1587, 5882);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark16:6     ', 1613, 5883);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark16:8a    ', 1615, 5884);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark16:12-13 ', 1621, 5885);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Mark16:14    ', 1622, 5886);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke1:7      ', 1631, 5887);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke1:36-37  ', 1654, 5888);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke2:25-26  ', 1698, 5889);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke2:44-45  ', 1708, 5890);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke2:49b    ', 1713, 5891);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke2:50     ', 1714, 5892);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke5:21b    ', 1794, 5893);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke5:36     ', 1808, 5894);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke6:2      ', 1812, 5895);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke6:3-4    ', 1813, 5896);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke6:46     ', 1857, 5897);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke6:47-48  ', 1858, 5898);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke7:6-7    ', 1865, 5899);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke7:44b    ', 1908, 5900);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke7:45     ', 1909, 5901);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke8:13     ', 1926, 5902);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke8:43-44  ', 1962, 5903);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke8:47     ', 1966, 5904);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke9:27     ', 2004, 5905);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke9:52-53  ', 2028, 5906);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke13:3     ', 2183, 5907);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke13:5     ', 2185, 5908);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke13:7a    ', 2187, 5909);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke13:8-9   ', 2189, 5910);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke13:15    ', 2194, 5911);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke13:16    ', 2195, 5912);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke15:3-4   ', 2249, 5913);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke15:7     ', 2251, 5914);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke15:15-16 ', 2260, 5915);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke17:1-2   ', 2308, 5916);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke17:7-8   ', 2314, 5917);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke17:9     ', 2315, 5918);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke18:1-2   ', 2340, 5919);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke18:4     ', 2342, 5920);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke18:4-5   ', 2343, 5921);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke18:6-7   ', 2344, 5922);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke18:11-12 ', 2348, 5923);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke18:13    ', 2349, 5924);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke20:34-36 ', 2451, 5925);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke21:21-22 ', 2474, 5926);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke22:31-32 ', 2510, 5927);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke23:13-14 ', 2565, 5928);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke23:15-16 ', 2566, 5929);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke23:22b   ', 2571, 5930);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke23:28-29 ', 2576, 5931);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke23:40    ', 2588, 5932);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Luke23:41    ', 2589, 5933);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John1:12-13  ', 2654, 5934);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John2:9-10   ', 2710, 5935);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John3:16     ', 2736, 5936);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John3:17     ', 2737, 5937);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John3:18     ', 2738, 5938);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John4:1-3    ', 2756, 5939);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John4:17     ', 2770, 5940);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John4:17-18  ', 2771, 5941);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John4:21     ', 2774, 5942);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John4:27     ', 2780, 5943);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John4:28-29  ', 2781, 5944);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John5:7      ', 2812, 5945);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John5:19     ', 2824, 5946);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John5:44     ', 2844, 5947);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John5:45     ', 2845, 5948);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John6:41-42  ', 2886, 5949);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John6:43     ', 2888, 5950);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John7:10     ', 2927, 5951);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John7:12     ', 2929, 5952);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John7:15     ', 2932, 5953);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John7:16-17  ', 2933, 5954);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John7:31     ', 2949, 5955);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John7:40-41  ', 2959, 5956);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John7:42     ', 2960, 5957);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John7:43-44  ', 2961, 5958);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John10:1-2   ', 3088, 5959);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John10:4-5   ', 3090, 5960);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John10:6     ', 3091, 5961);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John10:10    ', 3095, 5962);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John11:51-52 ', 3171, 5963);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John12:4-5   ', 3181, 5964);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John12:6     ', 3182, 5965);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John12:42-43 ', 3217, 5966);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John12:46    ', 3219, 5967);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John12:49    ', 3222, 5968);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John13:18    ', 3239, 5969);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John13:28-29 ', 3251, 5970);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John15:15    ', 3311, 5971);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John16:16    ', 3337, 5972);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John16:17    ', 3338, 5973);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John16:18b   ', 3341, 5974);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John18:8-9   ', 3389, 5975);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John18:17a   ', 3396, 5976);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John18:17b   ', 3397, 5977);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John18:20    ', 3400, 5978);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John18:37a   ', 3421, 5979);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'John19:32-34 ', 3467, 5980);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts1:3-5    ', 3551, 5981);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts1:7-8    ', 3553, 5982);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts2:7      ', 3571, 5983);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts2:22-24  ', 3581, 5984);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts4:19-20  ', 3627, 5985);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts4:21-22  ', 3628, 5986);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts5:4a     ', 3641, 5987);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts5:4c     ', 3643, 5988);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts6:9-10   ', 3682, 5989);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts7:4-5    ', 3690, 5990);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts7:19     ', 3701, 5991);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts8:32     ', 3763, 5992);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts10:39-42 ', 3842, 5993);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts13:9-10  ', 3912, 5994);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts13:11a   ', 3913, 5995);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts14:15-17 ', 3956, 5996);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts15:10    ', 3974, 5997);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts17:12    ', 4037, 5998);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts17:21    ', 4047, 5999);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts19:2     ', 4080, 6000);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts19:24-26 ', 4101, 6001);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts20:18-21 ', 4130, 6002);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts20:22-23 ', 4131, 6003);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts21:20-21 ', 4160, 6004);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts21:38    ', 4178, 6005);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts21:39    ', 4179, 6006);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts23:21    ', 4229, 6007);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts24:4     ', 4239, 6008);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts25:17-19 ', 4264, 6009);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts26:19-20 ', 4286, 6010);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts27:9-10  ', 4304, 6011);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts27:23-24 ', 4314, 6012);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts27:30-31 ', 4319, 6013);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Acts28:19    ', 4348, 6014);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.1:13     ', 4360, 6015);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.1:16     ', 4362, 6016);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.1:20-21  ', 4365, 6017);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.1:28-32  ', 4369, 6018);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.2:9-11   ', 4375, 6019);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.2:12-13  ', 4376, 6020);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.2:14-16  ', 4377, 6021);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.2:17-21  ', 4378, 6022);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.2:21     ', 4379, 6023);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.2:22a    ', 4380, 6024);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.2:26     ', 4384, 6025);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.2:28-29  ', 4386, 6026);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.3:3b     ', 4391, 6027);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.3:4      ', 4392, 6028);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.3:5b     ', 4394, 6029);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.3:6      ', 4396, 6030);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.3:8a     ', 4398, 6031);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.3:9-11   ', 4402, 6032);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.3:12     ', 4403, 6033);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.3:13-17  ', 4404, 6034);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.3:18     ', 4405, 6035);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.3:19-20  ', 4406, 6036);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.3:22-26  ', 4408, 6037);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.3:29b    ', 4416, 6038);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.3:31b    ', 4419, 6039);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.4:2      ', 4421, 6040);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.4:4-8    ', 4424, 6041);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.4:10-12  ', 4429, 6042);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.4:13     ', 4430, 6043);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.4:14-15  ', 4431, 6044);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.4:16-17  ', 4432, 6045);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.6:2a     ', 4451, 6046);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.6:5-7    ', 4455, 6047);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.6:8-9    ', 4456, 6048);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.6:12-13  ', 4459, 6049);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.6:14     ', 4460, 6050);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.6:15b    ', 4462, 6051);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.6:15c    ', 4463, 6052);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.6:16     ', 4464, 6053);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.7:18-19  ', 4490, 6054);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.7:20     ', 4491, 6055);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.8:1      ', 4496, 6056);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.8:3-4    ', 4498, 6057);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.8:6-8    ', 4500, 6058);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.8:26-27  ', 4516, 6059);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.8:32     ', 4521, 6060);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.8:38-39  ', 4529, 6061);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.9:1-2    ', 4530, 6062);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.9:6      ', 4532, 6063);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.9:6-7    ', 4533, 6064);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.9:8      ', 4534, 6065);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.9:10-13  ', 4536, 6066);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.10:2-3   ', 4558, 6067);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.10:6-7   ', 4561, 6068);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.10:11    ', 4567, 6069);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.10:12-13 ', 4568, 6070);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.10:14a   ', 4569, 6071);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.10:14b   ', 4570, 6072);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.10:15a   ', 4572, 6073);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.10:16a   ', 4574, 6074);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.10:18a   ', 4577, 6075);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.10:19a   ', 4579, 6076);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.10:19b   ', 4580, 6077);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.10:20    ', 4581, 6078);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:1a    ', 4583, 6079);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:1b    ', 4584, 6080);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:2a    ', 4585, 6081);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:2b    ', 4586, 6082);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:4b    ', 4589, 6083);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:5-6   ', 4590, 6084);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:7-8   ', 4592, 6085);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:9-10  ', 4593, 6086);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:11a   ', 4594, 6087);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:11b   ', 4595, 6088);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:15    ', 4598, 6089);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:17-18 ', 4600, 6090);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:20-21 ', 4603, 6091);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:23    ', 4605, 6092);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.11:25-26 ', 4607, 6093);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.12:1-2   ', 4617, 6094);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.12:3     ', 4618, 6095);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.12:4-5   ', 4619, 6096);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.12:9-13  ', 4622, 6097);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.12:14    ', 4623, 6098);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.12:16a   ', 4625, 6099);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.12:16b   ', 4626, 6100);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.12:17-19 ', 4627, 6101);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.12:21    ', 4629, 6102);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.13:1b    ', 4631, 6103);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.13:3     ', 4633, 6104);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.13:3-4   ', 4634, 6105);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.13:4     ', 4635, 6106);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.13:5     ', 4636, 6107);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.13:8     ', 4639, 6108);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.13:9     ', 4640, 6109);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.13:10    ', 4641, 6110);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.13:13-14 ', 4645, 6111);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.14:1     ', 4646, 6112);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.14:3     ', 4648, 6113);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.14:14    ', 4661, 6114);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.16:17-18 ', 4710, 6115);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.2:11a   ', 4745, 6116);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.2:11b   ', 4746, 6117);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.3:1     ', 4752, 6118);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.4:6     ', 4778, 6119);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.4:7b    ', 4780, 6120);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.4:7c    ', 4781, 6121);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.4:18-20 ', 4790, 6122);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.5:12b   ', 4803, 6123);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.9:19-22 ', 4907, 6124);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.10:24   ', 4936, 6125);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.10:28-29', 4939, 6126);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.11:14-15', 4955, 6127);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.14:27-28', 5040, 6128);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:1-2  ', 5049, 6129);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:9-10 ', 5051, 6130);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:12   ', 5053, 6131);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:13-15', 5054, 6132);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:16-18', 5055, 6133);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:29b  ', 5066, 6134);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:32b  ', 5070, 6135);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:33   ', 5071, 6136);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:34   ', 5072, 6137);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:36-38', 5075, 6138);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:39   ', 5076, 6139);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:46   ', 5083, 6140);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:50   ', 5086, 6141);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:51-52', 5087, 6142);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.15:58   ', 5093, 6143);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Cor.16:2    ', 5095, 6144);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.1:8-11  ', 5122, 6145);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.1:12    ', 5123, 6146);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.1:13-14 ', 5124, 6147);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.1:17a   ', 5126, 6148);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.1:17b   ', 5127, 6149);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.1:18    ', 5128, 6150);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.1:19    ', 5129, 6151);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.1:23    ', 5132, 6152);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.1:24    ', 5133, 6153);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.2:1     ', 5134, 6154);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.2:2     ', 5135, 6155);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.2:3     ', 5136, 6156);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.2:4     ', 5137, 6157);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.2:5     ', 5138, 6158);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.2:6-7   ', 5139, 6159);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.2:10-11 ', 5141, 6160);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.2:12-13 ', 5142, 6161);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.2:17    ', 5145, 6162);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.3:1b    ', 5147, 6163);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.3:2-3   ', 5148, 6164);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.3:5-6   ', 5150, 6165);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.3:7-8   ', 5151, 6166);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.3:10    ', 5153, 6167);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.3:12-13 ', 5155, 6168);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.3:14-16 ', 5157, 6169);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.4:1-2   ', 5160, 6170);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.4:3-4   ', 5161, 6171);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.4:5     ', 5162, 6172);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.4:7-10  ', 5164, 6173);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.4:16    ', 5169, 6174);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.4:17-18 ', 5170, 6175);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.5:2-3   ', 5172, 6176);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.5:6-8   ', 5175, 6177);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.5:12    ', 5179, 6178);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.5:14-15 ', 5181, 6179);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.5:16    ', 5182, 6180);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.5:17-19 ', 5183, 6181);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.5:21    ', 5185, 6182);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.6:1-2   ', 5186, 6183);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.6:3-10  ', 5188, 6184);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.6:11-13 ', 5189, 6185);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.6:14    ', 5190, 6186);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.6:17-18 ', 5194, 6187);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.7:2     ', 5196, 6188);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.7:3     ', 5197, 6189);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.7:5     ', 5199, 6190);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.7:6-7   ', 5200, 6191);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.7:8-9   ', 5201, 6192);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.7:12    ', 5205, 6193);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.7:13-14 ', 5207, 6194);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.8:1-6   ', 5210, 6195);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.8:8-9   ', 5212, 6196);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.8:12    ', 5214, 6197);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.8:13-15 ', 5215, 6198);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.8:18-21 ', 5217, 6199);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.9:3-4   ', 5222, 6200);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.9:5     ', 5223, 6201);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.9:7     ', 5225, 6202);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.10:1-2  ', 5231, 6203);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.10:3-6  ', 5232, 6204);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.10:8    ', 5235, 6205);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.10:9-10 ', 5236, 6206);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.10:12   ', 5238, 6207);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.10:13   ', 5239, 6208);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.10:14-16', 5240, 6209);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.10:17-18', 5241, 6210);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.11:2-3  ', 5243, 6211);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.11:4    ', 5244, 6212);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.11:5    ', 5245, 6213);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.11:6    ', 5246, 6214);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.11:8-9  ', 5248, 6215);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.11:10   ', 5249, 6216);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.11:11b  ', 5251, 6217);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.11:14   ', 5255, 6218);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.11:15   ', 5256, 6219);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.11:16   ', 5257, 6220);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.11:17   ', 5258, 6221);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.11:29a  ', 5272, 6222);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.11:29b  ', 5273, 6223);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.11:31   ', 5275, 6224);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:1    ', 5277, 6225);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:2    ', 5278, 6226);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:3-4  ', 5279, 6227);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:5    ', 5280, 6228);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:6-7  ', 5281, 6229);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:7    ', 5282, 6230);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:11b  ', 5288, 6231);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:13a  ', 5290, 6232);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:14a  ', 5292, 6233);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:14b  ', 5293, 6234);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:16   ', 5296, 6235);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:17   ', 5297, 6236);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:18a  ', 5298, 6237);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:18b  ', 5299, 6238);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:18c  ', 5300, 6239);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.12:20-21', 5303, 6240);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.13:2-3  ', 5305, 6241);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.13:5a   ', 5308, 6242);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.13:5b   ', 5309, 6243);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.13:6    ', 5310, 6244);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.13:7    ', 5311, 6245);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Cor.13:10   ', 5314, 6246);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Gal.1:1-5    ', 5319, 6247);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Gal.2:1-2    ', 5333, 6248);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Gal.2:3-5    ', 5334, 6249);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Gal.2:6-10   ', 5335, 6250);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Gal.2:19-20  ', 5345, 6251);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Gal.3:15     ', 5358, 6252);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Gal.3:16b    ', 5360, 6253);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Gal.3:17     ', 5361, 6254);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Gal.4:1-2    ', 5374, 6255);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Gal.4:12-14  ', 5381, 6256);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Gal.4:21     ', 5387, 6257);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Gal.6:17     ', 5437, 6258);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Eph.1:15-19  ', 5444, 6259);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Eph.1:20-23  ', 5445, 6260);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Eph.2:8-9    ', 5447, 6261);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Eph.2:11-12  ', 5449, 6262);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Eph.2:19-22  ', 5453, 6263);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Eph.4:9      ', 5462, 6264);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Eph.4:11-16  ', 5464, 6265);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Eph.4:29     ', 5470, 6266);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.1:15-17', 5509, 6267);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.1:18-20', 5512, 6268);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.1:22   ', 5514, 6269);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.1:27-30', 5517, 6270);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.2:1-4  ', 5518, 6271);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.2:5-8  ', 5519, 6272);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.2:12-13', 5521, 6273);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.2:14-16', 5522, 6274);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.2:20-21', 5525, 6275);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.2:27   ', 5529, 6276);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.3:1b   ', 5533, 6277);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.3:3-4  ', 5535, 6278);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.3:8-11 ', 5538, 6279);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.3:12   ', 5539, 6280);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.3:13-14', 5540, 6281);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.4:6    ', 5551, 6282);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.4:11   ', 5555, 6283);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.4:15-16', 5558, 6284);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Philp.4:17   ', 5559, 6285);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Col.1:9-11   ', 5569, 6286);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Col.1:21-23  ', 5571, 6287);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Col.2:18-19  ', 5581, 6288);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Col.2:20-23  ', 5582, 6289);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Col.3:1-2    ', 5584, 6290);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Thes.1:2-5  ', 5615, 6291);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Thes.1:8    ', 5617, 6292);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Thes.2:1-2  ', 5619, 6293);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Thes.2:3-4  ', 5620, 6294);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Thes.2:5-7  ', 5621, 6295);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Thes.2:13   ', 5625, 6296);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Thes.2:14-16', 5626, 6297);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Thes.4:3-6  ', 5640, 6298);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Thes.4:7    ', 5641, 6299);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Thes.4:8    ', 5642, 6300);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Thes.4:9-10 ', 5643, 6301);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Thes.4:10-12', 5644, 6302);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Thes.5:3    ', 5650, 6303);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Thes.2:1-3  ', 5670, 6304);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Thes.2:3-4  ', 5671, 6305);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Thes.2:5    ', 5672, 6306);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Tim.1:3-4   ', 5695, 6307);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Tim.1:18-20 ', 5702, 6308);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Tim.3:7     ', 5715, 6309);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Tim.4:14    ', 5731, 6310);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Tim.5:8     ', 5739, 6311);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Tim.5:9-10  ', 5740, 6312);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Tim.6:2a    ', 5753, 6313);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Tim.1:8-12  ', 5768, 6314);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Titus1:5-6   ', 5817, 6315);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Titus1:7-9   ', 5818, 6316);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Titus1:13-14 ', 5822, 6317);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Titus2:2-5   ', 5826, 6318);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Titus2:6-8   ', 5827, 6319);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Phile.0:8-14 ', 5846, 6320);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Phile.0:15-16', 5847, 6321);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.1:14     ', 5864, 6322);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.2:1      ', 5865, 6323);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.2:5      ', 5867, 6324);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.2:8      ', 5870, 6325);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.2:8-9    ', 5871, 6326);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.2:11-13  ', 5873, 6327);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.6:13-15  ', 5915, 6328);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.7:5-6    ', 5919, 6329);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.7:13-14  ', 5925, 6330);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.7:26-27  ', 5932, 6331);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.9:2-5    ', 5941, 6332);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.9:6-10   ', 5942, 6333);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.10:8-9   ', 5957, 6334);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.10:18    ', 5962, 6335);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.10:19-25 ', 5963, 6336);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.10:26-27 ', 5964, 6337);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.11:27    ', 5996, 6338);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.11:28    ', 5997, 6339);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.11:39-40 ', 6004, 6340);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.12:14-16 ', 6016, 6341);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.12:25-26 ', 6020, 6342);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.12:27    ', 6021, 6343);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Heb.13:17    ', 6038, 6344);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James1:4     ', 6049, 6345);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James1:5     ', 6050, 6346);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James1:6     ', 6051, 6347);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James1:7-8   ', 6052, 6348);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James1:13    ', 6056, 6349);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James1:16    ', 6058, 6350);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James1:17    ', 6059, 6351);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James1:19-20 ', 6061, 6352);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James1:22    ', 6063, 6353);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James1:23-24 ', 6064, 6354);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James1:25    ', 6065, 6355);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James1:26    ', 6066, 6356);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James2:1     ', 6068, 6357);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James2:2-4   ', 6069, 6358);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James2:5     ', 6070, 6359);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James2:6b    ', 6072, 6360);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James2:7     ', 6073, 6361);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James2:14a   ', 6079, 6362);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James2:14b   ', 6080, 6363);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James2:15-16 ', 6081, 6364);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James2:17    ', 6082, 6365);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James3:2b    ', 6093, 6366);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James3:10    ', 6099, 6367);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James4:1b    ', 6111, 6368);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James4:2-3   ', 6112, 6369);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'James4:13-14 ', 6125, 6370);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Pet.1:6-9   ', 6149, 6371);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Pet.1:12    ', 6151, 6372);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Pet.4:4-5   ', 6186, 6373);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Pet.4:12-13 ', 6192, 6374);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1Pet.5:1-4   ', 6198, 6375);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Pet.2:21    ', 6228, 6376);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'2Pet.3:17-18 ', 6239, 6377);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John1:5     ', 6245, 6378);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John1:6-7   ', 6246, 6379);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John1:8     ', 6247, 6380);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John1:10    ', 6249, 6381);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John2:1     ', 6250, 6382);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John2:1-2   ', 6251, 6383);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John2:4-5   ', 6253, 6384);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John2:7     ', 6255, 6385);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John2:10-11 ', 6258, 6386);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John2:15    ', 6265, 6387);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John2:15-16 ', 6266, 6388);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John2:19    ', 6269, 6389);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John2:21    ', 6271, 6390);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John2:22a   ', 6272, 6391);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John2:23    ', 6274, 6392);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John2:27    ', 6279, 6393);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John2:28    ', 6280, 6394);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John3:1b    ', 6283, 6395);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John3:2a    ', 6284, 6396);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John3:5     ', 6288, 6397);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John3:6     ', 6289, 6398);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John3:7-8   ', 6290, 6399);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John3:9     ', 6292, 6400);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John3:10    ', 6293, 6401);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John3:11-12 ', 6294, 6402);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John3:13    ', 6296, 6403);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John3:14    ', 6297, 6404);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John3:15    ', 6298, 6405);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John3:18    ', 6301, 6406);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John3:21-22 ', 6303, 6407);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John4:1     ', 6306, 6408);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John4:2-3   ', 6307, 6409);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John4:6a    ', 6310, 6410);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John4:8     ', 6313, 6411);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John4:10    ', 6315, 6412);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John4:12a   ', 6317, 6413);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John4:18    ', 6325, 6414);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John4:20    ', 6327, 6415);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John5:3     ', 6331, 6416);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John5:5     ', 6333, 6417);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John5:6     ', 6334, 6418);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John5:10    ', 6337, 6419);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John5:12    ', 6339, 6420);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John5:16a   ', 6343, 6421);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John5:16b   ', 6344, 6422);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John5:17    ', 6345, 6423);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'1John5:18    ', 6346, 6424);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Jude0:5-7    ', 6380, 6425);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Jude0:9      ', 6382, 6426);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Jude0:10     ', 6383, 6427);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Jude0:19     ', 6389, 6428);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.1:17-18  ', 6404, 6429);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.2:1-3    ', 6407, 6430);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.2:5      ', 6409, 6431);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.2:8-9    ', 6413, 6432);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.2:10a    ', 6414, 6433);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.2:11b    ', 6418, 6434);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.2:12-13  ', 6419, 6435);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.2:16     ', 6422, 6436);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.2:17b    ', 6424, 6437);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.2:21     ', 6427, 6438);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.2:22-23  ', 6428, 6439);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.2:24-25  ', 6430, 6440);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.3:2      ', 6434, 6441);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.3:3b     ', 6436, 6442);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.3:4      ', 6437, 6443);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.3:5      ', 6438, 6444);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.3:7-8    ', 6440, 6445);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.3:9a     ', 6441, 6446);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.3:11     ', 6444, 6447);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.3:12     ', 6445, 6448);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.3:14-15  ', 6447, 6449);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.3:16     ', 6449, 6450);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.3:17-18  ', 6450, 6451);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.4:8      ', 6461, 6452);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.5:3      ', 6465, 6453);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.5:4      ', 6466, 6454);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.5:5      ', 6467, 6455);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.6:6      ', 6481, 6456);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.6:10     ', 6485, 6457);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.7:1      ', 6489, 6458);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.7:2-3    ', 6490, 6459);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.7:9-10   ', 6492, 6460);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.7:16-17  ', 6498, 6461);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.9:4      ', 6512, 6462);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.9:5      ', 6513, 6463);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.10:4     ', 6527, 6464);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.10:5-7   ', 6528, 6465);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.11:9     ', 6542, 6466);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.13:8     ', 6580, 6467);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.13:15    ', 6587, 6468);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.13:16-17 ', 6588, 6469);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.14:3     ', 6593, 6470);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.16:18    ', 6632, 6471);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.16:20    ', 6635, 6472);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.17:12    ', 6649, 6473);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.18:7     ', 6660, 6474);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.19:10b   ', 6679, 6475);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.19:12-13 ', 6682, 6476);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.20:2-3   ', 6690, 6477);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.20:4a    ', 6692, 6478);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.20:5a    ', 6694, 6479);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.20:6     ', 6696, 6480);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.20:11    ', 6700, 6481);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.20:15    ', 6706, 6482);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rev.21:1b    ', 6708, 6483);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (133, N'Rom.7:19T    ', 6759, 6484);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (134, N'Acts16:37b   ', 4026, 6485);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (134, N'Rom.3:9-11   ', 4402, 6486);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (134, N'Rom.3:27e    ', 4413, 6487);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (134, N'Rom.4:10-12  ', 4429, 6488);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (134, N'Rom.9:10-13  ', 4536, 6489);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (135, N'Acts16:37b   ', 4026, 6490);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (135, N'Rom.3:9-11   ', 4402, 6491);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (135, N'Rom.3:27e    ', 4413, 6492);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mat.5:25-26  ', 85, 6493);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mat.5:37     ', 94, 6494);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mat.7:9      ', 141, 6495);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mat.7:10     ', 142, 6496);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mat.7:16b    ', 148, 6497);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mat.12:23    ', 322, 6498);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mat.12:24    ', 323, 6499);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mat.12:39    ', 340, 6500);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mat.16:4a    ', 479, 6501);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mat.25:9     ', 798, 6502);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mark2:7      ', 1026, 6503);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mark2:19a    ', 1039, 6504);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mark2:21     ', 1042, 6505);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mark2:22     ', 1043, 6506);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Mark5:37     ', 1146, 6507);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Luke5:21b    ', 1794, 6508);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Luke5:36     ', 1808, 6509);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Luke9:27     ', 2004, 6510);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Luke13:8-9   ', 2189, 6511);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Luke17:9     ', 2315, 6512);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Luke18:6-7   ', 2344, 6513);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'John3:17     ', 2737, 6514);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'John4:28-29  ', 2781, 6515);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'John7:31     ', 2949, 6516);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'John7:40-41  ', 2959, 6517);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'John10:4-5   ', 3090, 6518);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'John18:17a   ', 3396, 6519);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Acts27:9-10  ', 4304, 6520);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rom.3:3b     ', 4391, 6521);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rom.3:5b     ', 4394, 6522);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rom.3:8a     ', 4398, 6523);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rom.4:4-8    ', 4424, 6524);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rom.10:18a   ', 4577, 6525);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rom.10:19a   ', 4579, 6526);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rom.11:1a    ', 4583, 6527);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rom.11:11a   ', 4594, 6528);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rom.11:15    ', 4598, 6529);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rom.11:20-21 ', 4603, 6530);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rom.13:1b    ', 4631, 6531);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rom.14:14    ', 4661, 6532);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'1Cor.2:11a   ', 4745, 6533);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'1Cor.2:11b   ', 4746, 6534);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'1Cor.15:1-2  ', 5049, 6535);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'2Cor.1:17a   ', 5126, 6536);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'2Cor.1:17b   ', 5127, 6537);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'2Cor.2:4     ', 5137, 6538);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'2Cor.3:1b    ', 5147, 6539);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'2Cor.12:5    ', 5280, 6540);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'2Cor.12:13a  ', 5290, 6541);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'2Cor.12:17   ', 5297, 6542);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'2Cor.12:18a  ', 5298, 6543);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'2Cor.13:5b   ', 5309, 6544);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'2Cor.13:7    ', 5311, 6545);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Eph.4:9      ', 5462, 6546);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Philp.4:15-16', 5558, 6547);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'1Thes.2:5-7  ', 5621, 6548);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'1Thes.5:3    ', 5650, 6549);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Phile.0:15-16', 5847, 6550);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Heb.6:13-15  ', 5915, 6551);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'James2:14b   ', 6080, 6552);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rev.2:5      ', 6409, 6553);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rev.2:11b    ', 6418, 6554);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rev.2:16     ', 6422, 6555);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rev.3:3b     ', 6436, 6556);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rev.3:5      ', 6438, 6557);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rev.3:12     ', 6445, 6558);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rev.7:16-17  ', 6498, 6559);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rev.9:4      ', 6512, 6560);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rev.14:3     ', 6593, 6561);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rev.18:7     ', 6660, 6562);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (136, N'Rev.19:12-13 ', 6682, 6563);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.1:24-25  ', 12, 6564);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.2:5-6    ', 16, 6565);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.3:11-12  ', 37, 6566);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.4:4      ', 46, 6567);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.5:13b    ', 74, 6568);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.5:14-15  ', 76, 6569);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.5:17     ', 78, 6570);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.5:25-26  ', 85, 6571);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.6:5      ', 108, 6572);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.6:7      ', 110, 6573);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.6:8      ', 111, 6574);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.6:9-13   ', 112, 6575);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.6:34     ', 134, 6576);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.7:1-2    ', 135, 6577);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.7:3      ', 136, 6578);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.7:18     ', 150, 6579);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.7:19     ', 151, 6580);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.8:4      ', 162, 6581);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.8:8      ', 165, 6582);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.8:20     ', 175, 6583);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.8:28     ', 184, 6584);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.9:36     ', 234, 6585);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.10:5-6   ', 238, 6586);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.10:19-20 ', 248, 6587);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.10:24    ', 252, 6588);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.10:28    ', 257, 6589);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.11:4-6   ', 272, 6590);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.11:11    ', 282, 6591);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:2     ', 301, 6592);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:3-4   ', 302, 6593);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:5     ', 303, 6594);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:7     ', 305, 6595);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:11    ', 310, 6596);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:15-18 ', 317, 6597);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:19    ', 318, 6598);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:20    ', 319, 6599);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:24    ', 323, 6600);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:25    ', 324, 6601);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:30    ', 331, 6602);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:31    ', 332, 6603);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:32    ', 333, 6604);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:39    ', 340, 6605);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.12:43    ', 344, 6606);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.13:5-6   ', 356, 6607);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.15:20    ', 454, 6608);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.16:3     ', 478, 6609);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.16:4a    ', 479, 6610);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.16:8     ', 484, 6611);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.16:9-10  ', 485, 6612);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.16:11a   ', 487, 6613);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.16:23    ', 500, 6614);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.17:20    ', 526, 6615);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.17:27    ', 535, 6616);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.18:12b   ', 546, 6617);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.18:13    ', 547, 6618);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.19:18-19 ', 590, 6619);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.20:13    ', 614, 6620);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.20:14-15 ', 616, 6621);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.21:25b   ', 659, 6622);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.21:42    ', 682, 6623);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.22:16    ', 698, 6624);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.22:16-17 ', 699, 6625);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.23:37    ', 753, 6626);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.24:38-39 ', 782, 6627);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.25:3     ', 792, 6628);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.25:9     ', 798, 6629);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.25:12    ', 801, 6630);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mat.25:13    ', 802, 6631);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark1:7      ', 985, 6632);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark1:22     ', 998, 6633);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark1:34     ', 1011, 6634);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark1:43-44  ', 1018, 6635);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark1:45     ', 1019, 6636);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark2:2      ', 1021, 6637);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark2:4      ', 1023, 6638);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark2:12     ', 1030, 6639);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark2:17     ', 1036, 6640);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark2:18b    ', 1038, 6641);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark2:19b    ', 1040, 6642);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark2:21     ', 1042, 6643);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark2:22     ', 1043, 6644);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark2:24     ', 1045, 6645);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark2:25-26  ', 1046, 6646);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark2:27-28  ', 1047, 6647);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark3:9-10   ', 1058, 6648);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark3:12     ', 1060, 6649);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark3:20     ', 1063, 6650);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark3:24-25  ', 1067, 6651);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark3:26     ', 1068, 6652);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark3:27     ', 1069, 6653);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark3:28-29  ', 1070, 6654);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark4:5-6    ', 1081, 6655);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark4:13     ', 1087, 6656);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark4:16-17  ', 1090, 6657);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark4:40b    ', 1114, 6658);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark5:37     ', 1146, 6659);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark6:11     ', 1166, 6660);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark6:31b    ', 1183, 6661);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark7:15     ', 1216, 6662);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark8:17a    ', 1251, 6663);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark8:17b    ', 1252, 6664);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark8:18     ', 1254, 6665);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark8:18-19  ', 1255, 6666);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark8:33     ', 1273, 6667);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark12:32-33 ', 1450, 6668);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark13:14-16 ', 1473, 6669);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark15:23    ', 1587, 6670);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark16:6     ', 1613, 6671);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark16:8a    ', 1615, 6672);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark16:12-13 ', 1621, 6673);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Mark16:14    ', 1622, 6674);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke1:7      ', 1631, 6675);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke1:36-37  ', 1654, 6676);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke2:25-26  ', 1698, 6677);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke2:44-45  ', 1708, 6678);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke2:49b    ', 1713, 6679);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke2:50     ', 1714, 6680);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke3:13     ', 1727, 6681);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke4:42     ', 1772, 6682);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke5:31-32  ', 1804, 6683);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke5:36     ', 1808, 6684);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke6:2      ', 1812, 6685);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke6:3-4    ', 1813, 6686);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke6:35     ', 1844, 6687);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke6:46     ', 1857, 6688);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke6:47-48  ', 1858, 6689);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke7:6-7    ', 1865, 6690);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke7:44b    ', 1908, 6691);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke7:45     ', 1909, 6692);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke8:6      ', 1918, 6693);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke8:13     ', 1926, 6694);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke8:43-44  ', 1962, 6695);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke8:47     ', 1966, 6696);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke9:27     ', 2004, 6697);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke9:52-53  ', 2028, 6698);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke13:7a    ', 2187, 6699);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke13:8-9   ', 2189, 6700);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke13:15    ', 2194, 6701);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke13:16    ', 2195, 6702);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke15:3-4   ', 2249, 6703);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke15:7     ', 2251, 6704);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke15:15-16 ', 2260, 6705);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke17:1-2   ', 2308, 6706);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke17:7-8   ', 2314, 6707);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke18:1-2   ', 2340, 6708);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke18:4     ', 2342, 6709);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke18:4-5   ', 2343, 6710);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke18:6-7   ', 2344, 6711);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke18:11-12 ', 2348, 6712);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke18:13    ', 2349, 6713);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke20:34-36 ', 2451, 6714);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke21:21-22 ', 2474, 6715);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke22:31-32 ', 2510, 6716);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke23:13-14 ', 2565, 6717);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke23:15-16 ', 2566, 6718);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke23:22b   ', 2571, 6719);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke23:28-29 ', 2576, 6720);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke23:40    ', 2588, 6721);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke23:41    ', 2589, 6722);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Luke24:15-16 ', 2613, 6723);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John1:12-13  ', 2654, 6724);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John2:9-10   ', 2710, 6725);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John3:16     ', 2736, 6726);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John3:18     ', 2738, 6727);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John4:1-3    ', 2756, 6728);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John4:11     ', 2765, 6729);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John4:17     ', 2770, 6730);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John4:17-18  ', 2771, 6731);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John4:21     ', 2774, 6732);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John4:27     ', 2780, 6733);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John5:7      ', 2812, 6734);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John5:19     ', 2824, 6735);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John5:44     ', 2844, 6736);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John5:45     ', 2845, 6737);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John6:41-42  ', 2886, 6738);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John6:43     ', 2888, 6739);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John7:10     ', 2927, 6740);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John7:15     ', 2932, 6741);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John7:16-17  ', 2933, 6742);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John7:42     ', 2960, 6743);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John7:43-44  ', 2961, 6744);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John10:1-2   ', 3088, 6745);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John10:4-5   ', 3090, 6746);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John10:6     ', 3091, 6747);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John10:10    ', 3095, 6748);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John11:51-52 ', 3171, 6749);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John12:4-5   ', 3181, 6750);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John12:42-43 ', 3217, 6751);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John12:46    ', 3219, 6752);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John12:48    ', 3221, 6753);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John12:49    ', 3222, 6754);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John13:18    ', 3239, 6755);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John13:28-29 ', 3251, 6756);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John14:24    ', 3287, 6757);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John15:15    ', 3311, 6758);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John16:16    ', 3337, 6759);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John16:17    ', 3338, 6760);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John16:18b   ', 3341, 6761);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John18:8-9   ', 3389, 6762);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John18:17b   ', 3397, 6763);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John18:20    ', 3400, 6764);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John18:37a   ', 3421, 6765);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'John19:32-34 ', 3467, 6766);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts1:3-5    ', 3551, 6767);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts1:7-8    ', 3553, 6768);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts2:7      ', 3571, 6769);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts2:22-24  ', 3581, 6770);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts4:19-20  ', 3627, 6771);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts4:21-22  ', 3628, 6772);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts5:4a     ', 3641, 6773);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts5:4c     ', 3643, 6774);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts6:9-10   ', 3682, 6775);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts7:4-5    ', 3690, 6776);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts7:19     ', 3701, 6777);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts8:32     ', 3763, 6778);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts10:39-42 ', 3842, 6779);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts10:46-47 ', 3846, 6780);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts13:9-10  ', 3912, 6781);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts13:11a   ', 3913, 6782);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts14:15-17 ', 3956, 6783);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts14:18    ', 3957, 6784);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts15:10    ', 3974, 6785);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts15:28-29 ', 3985, 6786);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts17:12    ', 4037, 6787);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts17:21    ', 4047, 6788);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts18:9-10  ', 4065, 6789);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts19:2     ', 4080, 6790);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts19:24-26 ', 4101, 6791);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts20:18-21 ', 4130, 6792);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts20:22-23 ', 4131, 6793);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts20:26-27 ', 4134, 6794);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts21:12    ', 4152, 6795);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts21:13b   ', 4154, 6796);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts21:20-21 ', 4160, 6797);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts21:38    ', 4178, 6798);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts21:39    ', 4179, 6799);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts23:21    ', 4229, 6800);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts23:22    ', 4230, 6801);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts24:4     ', 4239, 6802);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts25:17-19 ', 4264, 6803);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts26:19-20 ', 4286, 6804);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts26:22-23 ', 4288, 6805);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts26:26    ', 4291, 6806);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts27:23-24 ', 4314, 6807);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts27:30-31 ', 4319, 6808);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Acts28:17-18 ', 4347, 6809);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.1:13     ', 4360, 6810);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.1:16     ', 4362, 6811);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.1:20-21  ', 4365, 6812);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.1:28-32  ', 4369, 6813);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.2:9-11   ', 4375, 6814);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.2:12-13  ', 4376, 6815);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.2:14-16  ', 4377, 6816);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.2:17-21  ', 4378, 6817);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.2:21     ', 4379, 6818);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.2:22a    ', 4380, 6819);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.2:26     ', 4384, 6820);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.2:28-29  ', 4386, 6821);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.3:4      ', 4392, 6822);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.3:6      ', 4396, 6823);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.3:9-11   ', 4402, 6824);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.3:12     ', 4403, 6825);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.3:13-17  ', 4404, 6826);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.3:18     ', 4405, 6827);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.3:19-20  ', 4406, 6828);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.3:22-26  ', 4408, 6829);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.3:29b    ', 4416, 6830);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.3:31b    ', 4419, 6831);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.4:2      ', 4421, 6832);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.4:4-8    ', 4424, 6833);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.4:13     ', 4430, 6834);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.4:14-15  ', 4431, 6835);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.4:16-17  ', 4432, 6836);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.6:2a     ', 4451, 6837);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.6:5-7    ', 4455, 6838);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.6:8-9    ', 4456, 6839);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.6:12-13  ', 4459, 6840);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.6:14     ', 4460, 6841);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.6:15b    ', 4462, 6842);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.6:15c    ', 4463, 6843);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.6:16     ', 4464, 6844);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.7:3      ', 4475, 6845);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.7:18-19  ', 4490, 6846);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.7:20     ', 4491, 6847);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.8:1      ', 4496, 6848);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.8:3-4    ', 4498, 6849);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.8:6-8    ', 4500, 6850);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.8:26-27  ', 4516, 6851);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.8:32     ', 4521, 6852);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.8:38-39  ', 4529, 6853);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.9:1-2    ', 4530, 6854);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.9:6      ', 4532, 6855);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.9:6-7    ', 4533, 6856);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.9:8      ', 4534, 6857);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.9:10-13  ', 4536, 6858);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.10:2-3   ', 4558, 6859);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.10:6-7   ', 4561, 6860);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.10:11    ', 4567, 6861);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.10:12-13 ', 4568, 6862);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.10:14a   ', 4569, 6863);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.10:14b   ', 4570, 6864);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.10:16a   ', 4574, 6865);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.10:18a   ', 4577, 6866);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.10:19a   ', 4579, 6867);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.10:19b   ', 4580, 6868);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.10:20    ', 4581, 6869);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.11:1b    ', 4584, 6870);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.11:2a    ', 4585, 6871);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.11:2b    ', 4586, 6872);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.11:4b    ', 4589, 6873);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.11:5-6   ', 4590, 6874);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.11:7-8   ', 4592, 6875);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.11:9-10  ', 4593, 6876);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.11:11b   ', 4595, 6877);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.11:17-18 ', 4600, 6878);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.11:20-21 ', 4603, 6879);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.11:25-26 ', 4607, 6880);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.12:1-2   ', 4617, 6881);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.12:3     ', 4618, 6882);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.12:4-5   ', 4619, 6883);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.12:9-13  ', 4622, 6884);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.12:14    ', 4623, 6885);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.12:16a   ', 4625, 6886);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.12:16b   ', 4626, 6887);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.12:17-19 ', 4627, 6888);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.12:21    ', 4629, 6889);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.13:1b    ', 4631, 6890);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.13:3     ', 4633, 6891);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.13:3-4   ', 4634, 6892);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.13:4     ', 4635, 6893);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.13:5     ', 4636, 6894);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.13:8     ', 4639, 6895);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.13:9     ', 4640, 6896);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.13:10    ', 4641, 6897);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.13:13-14 ', 4645, 6898);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.14:1     ', 4646, 6899);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.14:3     ', 4648, 6900);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.14:13    ', 4660, 6901);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.14:14    ', 4661, 6902);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.14:21    ', 4668, 6903);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.16:17-18 ', 4710, 6904);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.1:4-8   ', 4720, 6905);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.2:11b   ', 4746, 6906);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.3:1     ', 4752, 6907);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.4:6     ', 4778, 6908);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.4:7b    ', 4780, 6909);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.4:7c    ', 4781, 6910);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.4:18-20 ', 4790, 6911);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.5:12b   ', 4803, 6912);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.7:29-31 ', 4860, 6913);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.9:18    ', 4906, 6914);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.9:19-22 ', 4907, 6915);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.10:6    ', 4915, 6916);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.10:24   ', 4936, 6917);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.10:25-26', 4937, 6918);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.10:28-29', 4939, 6919);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.11:14-15', 4955, 6920);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.13:4-7  ', 5009, 6921);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.15:9-10 ', 5051, 6922);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.15:12   ', 5053, 6923);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.15:13-15', 5054, 6924);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.15:16-18', 5055, 6925);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.15:29b  ', 5066, 6926);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.15:32b  ', 5070, 6927);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.15:33   ', 5071, 6928);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.15:34   ', 5072, 6929);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.15:36-38', 5075, 6930);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.15:39   ', 5076, 6931);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.15:46   ', 5083, 6932);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.15:50   ', 5086, 6933);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.15:51-52', 5087, 6934);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.15:58   ', 5093, 6935);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Cor.16:2    ', 5095, 6936);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.1:8-11  ', 5122, 6937);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.1:12    ', 5123, 6938);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.1:13-14 ', 5124, 6939);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.1:18    ', 5128, 6940);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.1:19    ', 5129, 6941);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.1:23    ', 5132, 6942);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.1:24    ', 5133, 6943);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.2:1     ', 5134, 6944);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.2:3     ', 5136, 6945);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.2:5     ', 5138, 6946);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.2:10-11 ', 5141, 6947);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.2:12-13 ', 5142, 6948);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.2:17    ', 5145, 6949);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.3:5-6   ', 5150, 6950);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.3:7-8   ', 5151, 6951);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.3:10    ', 5153, 6952);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.3:12-13 ', 5155, 6953);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.3:14-16 ', 5157, 6954);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.4:1-2   ', 5160, 6955);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.4:3-4   ', 5161, 6956);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.4:5     ', 5162, 6957);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.4:7-10  ', 5164, 6958);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.4:16    ', 5169, 6959);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.4:17-18 ', 5170, 6960);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.5:2-3   ', 5172, 6961);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.5:4     ', 5173, 6962);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.5:6-8   ', 5175, 6963);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.5:12    ', 5179, 6964);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.5:14-15 ', 5181, 6965);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.5:16    ', 5182, 6966);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.5:17-19 ', 5183, 6967);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.5:21    ', 5185, 6968);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.6:1-2   ', 5186, 6969);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.6:3-10  ', 5188, 6970);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.6:11-13 ', 5189, 6971);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.6:14    ', 5190, 6972);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.6:17-18 ', 5194, 6973);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.7:2     ', 5196, 6974);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.7:3     ', 5197, 6975);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.7:5     ', 5199, 6976);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.7:6-7   ', 5200, 6977);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.7:8-9   ', 5201, 6978);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.7:12    ', 5205, 6979);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.7:13-14 ', 5207, 6980);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.8:8-9   ', 5212, 6981);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.8:10-11 ', 5213, 6982);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.8:12    ', 5214, 6983);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.8:13-15 ', 5215, 6984);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.8:18-21 ', 5217, 6985);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.9:3-4   ', 5222, 6986);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.9:5     ', 5223, 6987);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.9:7     ', 5225, 6988);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.9:11-12 ', 5228, 6989);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.10:1-2  ', 5231, 6990);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.10:3-6  ', 5232, 6991);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.10:8    ', 5235, 6992);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.10:9-10 ', 5236, 6993);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.10:12   ', 5238, 6994);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.10:13   ', 5239, 6995);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.10:14-16', 5240, 6996);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.10:17-18', 5241, 6997);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.11:4    ', 5244, 6998);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.11:5    ', 5245, 6999);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.11:6    ', 5246, 7000);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.11:8-9  ', 5248, 7001);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.11:10   ', 5249, 7002);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.11:11b  ', 5251, 7003);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.11:14   ', 5255, 7004);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.11:15   ', 5256, 7005);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.11:16   ', 5257, 7006);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.11:17   ', 5258, 7007);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.11:29a  ', 5272, 7008);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.11:29b  ', 5273, 7009);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.11:31   ', 5275, 7010);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.12:1    ', 5277, 7011);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.12:2    ', 5278, 7012);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.12:3-4  ', 5279, 7013);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.12:5    ', 5280, 7014);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.12:6-7  ', 5281, 7015);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.12:7    ', 5282, 7016);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.12:11b  ', 5288, 7017);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.12:13a  ', 5290, 7018);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.12:14a  ', 5292, 7019);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.12:14b  ', 5293, 7020);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.12:16   ', 5296, 7021);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.12:18b  ', 5299, 7022);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.12:18c  ', 5300, 7023);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.12:20-21', 5303, 7024);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.13:2-3  ', 5305, 7025);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.13:5a   ', 5308, 7026);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.13:6    ', 5310, 7027);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.13:7    ', 5311, 7028);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.13:8    ', 5312, 7029);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Cor.13:10   ', 5314, 7030);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Gal.1:1-5    ', 5319, 7031);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Gal.2:3-5    ', 5334, 7032);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Gal.2:6-10   ', 5335, 7033);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Gal.2:19-20  ', 5345, 7034);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Gal.3:15     ', 5358, 7035);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Gal.3:16b    ', 5360, 7036);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Gal.3:17     ', 5361, 7037);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Gal.4:1-2    ', 5374, 7038);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Gal.4:12-14  ', 5381, 7039);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Gal.4:21     ', 5387, 7040);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Gal.6:1      ', 5422, 7041);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Gal.6:17     ', 5437, 7042);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Eph.1:15-19  ', 5444, 7043);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Eph.2:8-9    ', 5447, 7044);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Eph.2:11-12  ', 5449, 7045);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Eph.2:19-22  ', 5453, 7046);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Eph.4:11-16  ', 5464, 7047);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Eph.4:29     ', 5470, 7048);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.1:15-17', 5509, 7049);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.1:18-20', 5512, 7050);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.1:22   ', 5514, 7051);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.1:27-30', 5517, 7052);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.2:1-4  ', 5518, 7053);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.2:5-8  ', 5519, 7054);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.2:12-13', 5521, 7055);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.2:14-16', 5522, 7056);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.2:20-21', 5525, 7057);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.2:27   ', 5529, 7058);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.3:1b   ', 5533, 7059);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.3:8-11 ', 5538, 7060);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.3:12   ', 5539, 7061);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.3:13-14', 5540, 7062);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.4:6    ', 5551, 7063);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.4:11   ', 5555, 7064);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.4:15-16', 5558, 7065);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Philp.4:17   ', 5559, 7066);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Col.1:9-11   ', 5569, 7067);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Col.1:21-23  ', 5571, 7068);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Col.2:18-19  ', 5581, 7069);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Col.2:20-23  ', 5582, 7070);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Col.3:1-2    ', 5584, 7071);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.1:2-5  ', 5615, 7072);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.1:8    ', 5617, 7073);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.2:1-2  ', 5619, 7074);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.2:3-4  ', 5620, 7075);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.2:5-7  ', 5621, 7076);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.2:7-8  ', 5622, 7077);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.2:9    ', 5623, 7078);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.2:13   ', 5625, 7079);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.2:14-16', 5626, 7080);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.4:3-6  ', 5640, 7081);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.4:7    ', 5641, 7082);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.4:8    ', 5642, 7083);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.4:9-10 ', 5643, 7084);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.4:10-12', 5644, 7085);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.4:13   ', 5645, 7086);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Thes.5:3    ', 5650, 7087);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Thes.2:1-3  ', 5670, 7088);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Thes.2:3-4  ', 5671, 7089);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Thes.2:5    ', 5672, 7090);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Thes.3:7-9  ', 5685, 7091);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Tim.1:3-4   ', 5695, 7092);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Tim.1:18-20 ', 5702, 7093);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Tim.3:7     ', 5715, 7094);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Tim.4:12    ', 5729, 7095);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Tim.4:14    ', 5731, 7096);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Tim.5:8     ', 5739, 7097);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Tim.5:9-10  ', 5740, 7098);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Tim.6:2a    ', 5753, 7099);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Tim.1:8-12  ', 5768, 7100);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Titus1:5-6   ', 5817, 7101);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Titus1:7-9   ', 5818, 7102);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Titus1:13-14 ', 5822, 7103);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Titus2:2-5   ', 5826, 7104);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Titus2:6-8   ', 5827, 7105);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Phile.0:8-14 ', 5846, 7106);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.1:14     ', 5864, 7107);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.2:5      ', 5867, 7108);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.2:8      ', 5870, 7109);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.2:8-9    ', 5871, 7110);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.2:11-13  ', 5873, 7111);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.6:13-15  ', 5915, 7112);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.7:5-6    ', 5919, 7113);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.7:11     ', 5923, 7114);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.7:13-14  ', 5925, 7115);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.7:26-27  ', 5932, 7116);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.9:2-5    ', 5941, 7117);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.9:6-10   ', 5942, 7118);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.10:8-9   ', 5957, 7119);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.10:18    ', 5962, 7120);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.10:19-25 ', 5963, 7121);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.10:26-27 ', 5964, 7122);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.11:5     ', 5979, 7123);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.11:27    ', 5996, 7124);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.11:28    ', 5997, 7125);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.11:39-40 ', 6004, 7126);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.12:14-16 ', 6016, 7127);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.12:25-26 ', 6020, 7128);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.12:27    ', 6021, 7129);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Heb.13:17    ', 6038, 7130);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James1:4     ', 6049, 7131);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James1:5     ', 6050, 7132);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James1:6     ', 6051, 7133);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James1:7-8   ', 6052, 7134);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James1:13    ', 6056, 7135);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James1:16    ', 6058, 7136);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James1:17    ', 6059, 7137);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James1:19-20 ', 6061, 7138);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James1:22    ', 6063, 7139);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James1:23-24 ', 6064, 7140);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James1:26    ', 6066, 7141);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James2:1     ', 6068, 7142);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James2:2-4   ', 6069, 7143);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James2:5     ', 6070, 7144);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James2:6b    ', 6072, 7145);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James2:7     ', 6073, 7146);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James2:14a   ', 6079, 7147);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James2:15-16 ', 6081, 7148);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James3:2b    ', 6093, 7149);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James3:10    ', 6099, 7150);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James4:1b    ', 6111, 7151);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James4:2-3   ', 6112, 7152);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James4:13-14 ', 6125, 7153);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'James5:17-18 ', 6145, 7154);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Pet.1:6-9   ', 6149, 7155);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Pet.1:12    ', 6151, 7156);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Pet.3:7     ', 6175, 7157);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Pet.3:10-12 ', 6177, 7158);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Pet.4:4-5   ', 6186, 7159);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Pet.4:12-13 ', 6192, 7160);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1Pet.5:1-4   ', 6198, 7161);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Pet.2:21    ', 6228, 7162);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'2Pet.3:17-18 ', 6239, 7163);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John1:5     ', 6245, 7164);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John1:6-7   ', 6246, 7165);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John1:8     ', 6247, 7166);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John1:10    ', 6249, 7167);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John2:1     ', 6250, 7168);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John2:1-2   ', 6251, 7169);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John2:4-5   ', 6253, 7170);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John2:7     ', 6255, 7171);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John2:10-11 ', 6258, 7172);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John2:15    ', 6265, 7173);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John2:15-16 ', 6266, 7174);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John2:19    ', 6269, 7175);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John2:21    ', 6271, 7176);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John2:22a   ', 6272, 7177);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John2:23    ', 6274, 7178);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John2:27    ', 6279, 7179);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John2:28    ', 6280, 7180);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John3:1b    ', 6283, 7181);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John3:2a    ', 6284, 7182);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John3:5     ', 6288, 7183);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John3:6     ', 6289, 7184);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John3:7-8   ', 6290, 7185);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John3:9     ', 6292, 7186);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John3:10    ', 6293, 7187);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John3:13    ', 6296, 7188);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John3:14    ', 6297, 7189);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John3:15    ', 6298, 7190);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John3:18    ', 6301, 7191);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John4:1     ', 6306, 7192);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John4:2-3   ', 6307, 7193);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John4:6a    ', 6310, 7194);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John4:8     ', 6313, 7195);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John4:12a   ', 6317, 7196);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John4:18    ', 6325, 7197);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John4:20    ', 6327, 7198);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John5:3     ', 6331, 7199);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John5:10    ', 6337, 7200);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John5:12    ', 6339, 7201);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John5:16a   ', 6343, 7202);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John5:16b   ', 6344, 7203);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John5:17    ', 6345, 7204);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'1John5:18    ', 6346, 7205);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Jude0:5-7    ', 6380, 7206);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Jude0:9      ', 6382, 7207);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Jude0:10     ', 6383, 7208);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Jude0:19     ', 6389, 7209);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.1:17-18  ', 6404, 7210);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.2:1-3    ', 6407, 7211);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.2:8-9    ', 6413, 7212);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.2:10a    ', 6414, 7213);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.2:11b    ', 6418, 7214);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.2:12-13  ', 6419, 7215);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.2:17b    ', 6424, 7216);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.2:21     ', 6427, 7217);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.2:24-25  ', 6430, 7218);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.3:2      ', 6434, 7219);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.3:3b     ', 6436, 7220);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.3:4      ', 6437, 7221);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.3:5      ', 6438, 7222);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.3:7-8    ', 6440, 7223);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.3:9a     ', 6441, 7224);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.3:11     ', 6444, 7225);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.3:12     ', 6445, 7226);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.3:14-15  ', 6447, 7227);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.3:16     ', 6449, 7228);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.3:17-18  ', 6450, 7229);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.4:8      ', 6461, 7230);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.5:3      ', 6465, 7231);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.5:4      ', 6466, 7232);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.5:5      ', 6467, 7233);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.6:6      ', 6481, 7234);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.6:10     ', 6485, 7235);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.7:1      ', 6489, 7236);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.7:2-3    ', 6490, 7237);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.7:9-10   ', 6492, 7238);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.7:16-17  ', 6498, 7239);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.9:4      ', 6512, 7240);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.9:5      ', 6513, 7241);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.10:4     ', 6527, 7242);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.10:5-7   ', 6528, 7243);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.11:9     ', 6542, 7244);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.13:8     ', 6580, 7245);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.13:15    ', 6587, 7246);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.14:3     ', 6593, 7247);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.16:18    ', 6632, 7248);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.16:20    ', 6635, 7249);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.17:12    ', 6649, 7250);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.18:7     ', 6660, 7251);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.19:10b   ', 6679, 7252);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.19:12-13 ', 6682, 7253);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.20:2-3   ', 6690, 7254);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.20:4a    ', 6692, 7255);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.20:5a    ', 6694, 7256);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.20:6     ', 6696, 7257);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.20:11    ', 6700, 7258);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.20:15    ', 6706, 7259);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rev.21:1b    ', 6708, 7260);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (137, N'Rom.7:19T    ', 6759, 7261);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Mat.5:13b    ', 74, 7262);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Mat.5:25-26  ', 85, 7263);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Mat.8:10     ', 167, 7264);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Mat.12:3-4   ', 302, 7265);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Mat.12:29a   ', 329, 7266);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Mat.16:9-10  ', 485, 7267);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Mat.25:9     ', 798, 7268);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Mat.26:39    ', 862, 7269);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Mark2:25-26  ', 1046, 7270);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Mark3:27     ', 1069, 7271);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Luke6:3-4    ', 1813, 7272);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Luke13:3     ', 2183, 7273);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Luke13:5     ', 2185, 7274);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'John5:19     ', 2824, 7275);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'John7:12     ', 2929, 7276);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'John10:10    ', 3095, 7277);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'John12:6     ', 3182, 7278);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'John20:6-7   ', 3480, 7279);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Acts27:30-31 ', 4319, 7280);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Rom.4:10-12  ', 4429, 7281);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Rom.9:10-13  ', 4536, 7282);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Rom.10:15a   ', 4572, 7283);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Rom.11:23    ', 4605, 7284);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Rom.13:8     ', 4639, 7285);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'1Cor.14:27-28', 5040, 7286);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'1Cor.15:36-38', 5075, 7287);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'2Cor.1:18    ', 5128, 7288);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'2Cor.1:19    ', 5129, 7289);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'2Cor.2:2     ', 5135, 7290);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'2Cor.2:6-7   ', 5139, 7291);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'2Cor.7:8-9   ', 5201, 7292);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'2Cor.8:1-6   ', 5210, 7293);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'2Cor.8:12    ', 5214, 7294);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'2Cor.8:18-21 ', 5217, 7295);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'2Cor.9:3-4   ', 5222, 7296);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'2Cor.11:2-3  ', 5243, 7297);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'2Cor.11:16   ', 5257, 7298);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'2Cor.12:6-7  ', 5281, 7299);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'2Cor.12:20-21', 5303, 7300);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Gal.2:1-2    ', 5333, 7301);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'2Thes.2:3-4  ', 5671, 7302);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Heb.2:1      ', 5865, 7303);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Heb.12:14-16 ', 6016, 7304);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Heb.12:25-26 ', 6020, 7305);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'James2:17    ', 6082, 7306);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'1John2:21    ', 6271, 7307);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'1John2:22a   ', 6272, 7308);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'1John3:11-12 ', 6294, 7309);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'1John3:21-22 ', 6303, 7310);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'1John4:10    ', 6315, 7311);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'1John5:5     ', 6333, 7312);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Rev.2:5      ', 6409, 7313);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Rev.2:17b    ', 6424, 7314);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Rev.2:22-23  ', 6428, 7315);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Rev.3:3b     ', 6436, 7316);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (138, N'Rev.13:16-17 ', 6588, 7317);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mat.3:11-12  ', 37, 7318);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mat.5:37     ', 94, 7319);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mat.10:15    ', 245, 7320);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mat.11:11    ', 282, 7321);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mat.11:22    ', 292, 7322);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mat.12:6     ', 304, 7323);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mat.12:12a   ', 311, 7324);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mat.12:41    ', 342, 7325);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mat.12:42    ', 343, 7326);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mat.12:45a   ', 346, 7327);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mat.18:8     ', 542, 7328);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mat.18:13    ', 547, 7329);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mat.19:24    ', 595, 7330);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mark1:7      ', 985, 7331);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Mark12:32-33 ', 1450, 7332);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Luke15:7     ', 2251, 7333);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Luke17:1-2   ', 2308, 7334);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'John3:19     ', 2739, 7335);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'John4:1-3    ', 2756, 7336);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'John5:36     ', 2838, 7337);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'John7:31     ', 2949, 7338);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'John12:42-43 ', 3217, 7339);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Acts4:19-20  ', 3627, 7340);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Acts4:21-22  ', 3628, 7341);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Acts17:21    ', 4047, 7342);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Acts23:21    ', 4229, 7343);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Rom.13:11    ', 4642, 7344);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'1Cor.15:9-10 ', 5051, 7345);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'1Cor.15:19   ', 5056, 7346);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'1Cor.15:41   ', 5078, 7347);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Gal.4:1-2    ', 5374, 7348);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Philp.2:1-4  ', 5518, 7349);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'1Tim.1:3-4   ', 5695, 7350);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'1Tim.5:8     ', 5739, 7351);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'1Tim.5:9-10  ', 5740, 7352);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Heb.1:1-4    ', 5856, 7353);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Heb.7:26-27  ', 5932, 7354);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'1Pet.1:6-9   ', 6149, 7355);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'2Pet.2:21    ', 6228, 7356);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'1John3:19-20 ', 6302, 7357);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'1John4:4     ', 6308, 7358);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (139, N'Rev.2:18-19  ', 6425, 7359);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'Mat.3:11-12  ', 37, 7360);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'Mat.5:37     ', 94, 7361);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'Mat.11:11    ', 282, 7362);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'Mat.12:6     ', 304, 7363);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'Mat.12:41    ', 342, 7364);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'Mat.12:42    ', 343, 7365);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'Mat.12:45a   ', 346, 7366);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'Mark1:7      ', 985, 7367);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'Mark12:32-33 ', 1450, 7368);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'John5:36     ', 2838, 7369);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'Acts4:21-22  ', 3628, 7370);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'Acts23:21    ', 4229, 7371);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'1Cor.15:19   ', 5056, 7372);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'1Tim.5:8     ', 5739, 7373);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'Heb.1:1-4    ', 5856, 7374);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'Heb.7:26-27  ', 5932, 7375);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'1Pet.1:6-9   ', 6149, 7376);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'1John3:19-20 ', 6302, 7377);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (140, N'Rev.2:18-19  ', 6425, 7378);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (141, N'1Cor.15:9-10 ', 5051, 7379);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (141, N'1Tim.5:9-10  ', 5740, 7380);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (142, N'Mat.12:12a   ', 311, 7381);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (142, N'1Cor.15:41   ', 5078, 7382);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (142, N'Gal.4:1-2    ', 5374, 7383);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (142, N'Philp.2:1-4  ', 5518, 7384);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (143, N'John7:31     ', 2949, 7385);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (144, N'Mat.10:15    ', 245, 7386);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (144, N'Mat.11:22    ', 292, 7387);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (144, N'Mat.18:13    ', 547, 7388);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (144, N'Mat.19:24    ', 595, 7389);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (144, N'John3:19     ', 2739, 7390);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (144, N'John4:1-3    ', 2756, 7391);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (144, N'John12:42-43 ', 3217, 7392);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (144, N'Acts4:19-20  ', 3627, 7393);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (144, N'Acts17:21    ', 4047, 7394);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (144, N'Rom.13:11    ', 4642, 7395);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (144, N'1Tim.1:3-4   ', 5695, 7396);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (144, N'2Pet.2:21    ', 6228, 7397);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (144, N'1John4:4     ', 6308, 7398);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (145, N'Mat.18:8     ', 542, 7399);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (145, N'Luke15:7     ', 2251, 7400);
+
+INSERT INTO [cnstvers] ([CNSTROW], [BKVERS], [SENP], [SETNUM]) VALUES (145, N'Luke17:1-2   ', 2308, 7401);

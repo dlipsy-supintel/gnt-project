@@ -1,0 +1,73 @@
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (6, N'DD   ', N't', True, 589, 1);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (12, N'DD   ', N'T', True, 1, 2);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (28, N'DD   ', N'f', True, 21, 3);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (7, N'ID   ', N't', True, 360, 4);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (13, N'ID   ', N'T', True, 4, 5);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (18, N'ID   ', N'G', True, 37, 6);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (26, N'ID   ', N'd', True, 14, 7);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (29, N'ID   ', N'f', True, 34, 8);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (2, N'DO   ', N't', NULL, 3122, 9);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (8, N'DO   ', N't', True, 694, 10);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (15, N'DO   ', N'G', NULL, 18, 11);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (19, N'DO   ', N'G', True, 72, 12);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (3, N'GO   ', N't', NULL, 2, 13);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (16, N'GO   ', N'G', NULL, 19, 14);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (20, N'GO   ', N'G', True, 43, 15);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (21, N'GO   ', N'g', NULL, 113, 16);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (24, N'DATOB', N'd', NULL, 274, 17);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (27, N'DATOB', N'd', True, 28, 18);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (4, N'NC   ', N't', NULL, 96, 19);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (10, N'NC   ', N'T', NULL, 4, 20);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (17, N'NC   ', N'G', NULL, 1, 21);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (22, N'NC   ', N'g', NULL, 2, 22);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (25, N'NC   ', N'd', NULL, 5, 23);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (30, N'NC   ', N'f', True, 8, 24);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (32, N'NC   ', N'n', NULL, 17, 25);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (33, N'NC   ', N'h', NULL, 103, 26);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (34, N'NC   ', N'H', NULL, 5, 27);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (1, N'IO   ', N'e', NULL, 178, 28);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (5, N'IO   ', N't', NULL, 468, 29);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (9, N'IO   ', N't', True, 422, 30);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (11, N'IO   ', N'T', NULL, 12, 31);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (14, N'IO   ', N'T', True, 2, 32);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (23, N'IO   ', N'g', NULL, 2, 33);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (31, N'IO   ', N'f', True, 31, 34);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (35, N'IO   ', N'm', NULL, 22, 35);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (36, N'IO   ', N'i', NULL, 59, 36);
+
+INSERT INTO [gvd] ([GVD], [GREL], [VERBTYPE], [DISCLEM], [CNT], [ROWORD]) VALUES (37, N'IO   ', N'3', NULL, 18, 37);

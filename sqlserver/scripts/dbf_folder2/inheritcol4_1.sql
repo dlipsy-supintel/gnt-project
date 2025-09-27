@@ -1,0 +1,32 @@
+-- INSERT script for inheritcol4 (batch 1)
+-- Records: 29
+
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [inheritcol4] ([filnam], [fk], [pfilnam], [puk], [fkey1col], [fk2], [pfilnam2], [puk2], [fk3], [pfilnam3], [puk3], [pcolnam]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);

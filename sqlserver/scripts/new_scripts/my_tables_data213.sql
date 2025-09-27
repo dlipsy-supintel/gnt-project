@@ -1,0 +1,193 @@
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'ACCENT    ', N'INFLTYP   ', 1);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'ACDFUNC   ', N'DFUNC     ', 2);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'ADJTYP    ', N'DFUNC     ', 3);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'ADVTYPE   ', N'DFUNC     ', 4);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'ANCPAIR   ', N'FK        ', 5);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'APHTYP    ', N'STRUCTYP  ', 6);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'ART       ', N'HDPTR     ', 7);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'ATTRSCALE ', N'HDPTR     ', 8);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'AUG       ', N'INFLTYP   ', 9);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'AUG       ', N'TRUNK     ', 10);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'BACK      ', N'INFLTYP   ', 11);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'BKCHAPVERS', N'HDPTR     ', 12);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'CASE      ', N'PARS7     ', 13);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'CC        ', N'FCOLNUM   ', 14);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'CJUG      ', N'INFLTYP   ', 15);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'CLASS     ', N'LEMMA     ', 16);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'CLAUSTYP  ', N'STRUCTYP  ', 17);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'CNTPRG    ', N'FCOLNUM   ', 18);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'CODE      ', N'FCOLNUM   ', 19);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'CODPOLNUM ', N'SQLNUM    ', 20);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'COMPARSUP ', N'LEMMA     ', 21);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'CONJTYP   ', N'CLASS     ', 22);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'DECL      ', N'INFLTYP   ', 23);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'DECL      ', N'PARS7     ', 24);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'DISCTYP   ', N'SCRNUM    ', 25);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'DUSC      ', N'DFUNC     ', 26);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'EANGNTNUM ', N'LEMMA     ', 27);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'ELLIPS    ', N'GNTNUM    ', 28);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'FCOLNUM   ', N'COLTYPE   ', 29);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'FCOLNUM   ', N'VVCOLTYP  ', 30);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'FCOLNUM   ', N'VVPALIAS  ', 31);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'FCOLNUM   ', N'VVTYPE    ', 32);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'FILORDCOL ', N'FCOLNUM   ', 33);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'FK        ', N'UK1UK     ', 34);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'FPAIR     ', N'DFUNC     ', 35);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'GCCHANG   ', N'INFLTYP   ', 36);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'GEND      ', N'PARS7     ', 37);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'GRAMTAG   ', N'TOCMENU   ', 38);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'GREL      ', N'DFUNC     ', 39);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'INHERTYP  ', N'FK        ', 40);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'INTIMLEV  ', N'HDPTR     ', 41);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'IS        ', N'BKCHAPVERS', 42);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'IS        ', N'MCLAUFTYP ', 43);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'IS        ', N'SENP      ', 44);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'JUSTREAS  ', N'SQLNUM    ', 45);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'KAIGRP    ', N'CNSTNUM   ', 46);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'LEMMA     ', N'EANGNTNUM ', 47);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'LEMMA     ', N'MARKER    ', 48);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'LEMMA     ', N'WSTYP     ', 49);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'LXSUFFIX  ', N'INFLTYP   ', 50);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'MCLAUFTYP ', N'CLAUSTYP  ', 51);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'MEMOFIELD ', N'FCOLNUM   ', 52);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'MENCNST   ', N'CNSTNUM   ', 53);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'MJPOTETYP ', N'LEMMA     ', 54);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'MOOD      ', N'PARS7     ', 55);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'MSVTYP    ', N'CJUG      ', 56);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'MSVTYP    ', N'LEMMA     ', 57);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'NAMEKEY   ', N'FCOLNUM   ', 58);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'NEGMO     ', N'CNSTNUM   ', 59);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'NUMB      ', N'PARS7     ', 60);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'PARS7     ', N'PPART     ', 61);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'PERS      ', N'PARS7     ', 62);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'PLEMMA    ', N'CASE      ', 63);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'PPMLEMMA  ', N'PPART     ', 64);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'PREDTYP   ', N'VERBTYPE  ', 65);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'PREFIX    ', N'INFLTYP   ', 66);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'PRK1DEDEF ', N'FCOLNUM   ', 67);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'PRK1NOTES ', N'BKCHAPVERS', 68);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'PRONTYP   ', N'CLASS     ', 69);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'PTCMLEMMA ', N'LEMMA     ', 70);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'PTCMLEMMA ', N'PPART     ', 71);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'PUNCTSTR  ', N'GNTNUM    ', 72);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'REFREL    ', N'SCRNUM    ', 73);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'SCTR      ', N'STRUCTYP  ', 74);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'SEMFUNC   ', N'GREL      ', 75);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'STRUCTYP  ', N'HCFUNCSET ', 76);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'SUBDECLCG ', N'CLASS     ', 77);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'SUBDECLCG ', N'DECL      ', 78);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'TENS      ', N'PARS7     ', 79);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'TENSMOOD  ', N'MOOD      ', 80);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'TENSMOOD  ', N'TENS      ', 81);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'TERM      ', N'SCRNUM    ', 82);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'TERMIN    ', N'DECL      ', 83);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'TGNTNUM   ', N'BKCHAPVERS', 84);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'TRUNK     ', N'INFLTYP   ', 85);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'TRUNK     ', N'ROOT      ', 86);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'TV        ', N'PPART     ', 87);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'TV        ', N'TENS      ', 88);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'TV        ', N'VOIC      ', 89);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'UK1BTYPDCL', N'BACK      ', 90);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'UK1BTYPDCL', N'DECL      ', 91);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'UK1UK     ', N'FCOLNUM   ', 92);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'UNIT      ', N'CLAUSTYP  ', 93);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'UNITARYV  ', N'GREL      ', 94);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'VIEW      ', N'FCOLNUM   ', 95);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'VOIC      ', N'PARS7     ', 96);
+
+INSERT INTO [systcol_xref] ([SYSTCOL], [PSYSTCOL], [PRK1SCX]) VALUES (N'VPFCOMPON ', N'VPTYP     ', 97);

@@ -1,0 +1,173 @@
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'AGNOEW            1E   ', N'ID   ', N'f', N'DCLAU', 6, 94502, 110550);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'AKOUW             1D   ', N'ID   ', N'f', N'DCLAU', 2, 87711, 143698);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'AKOUW             1D   ', N'ID   ', N'f', N'QCLAU', 7, 49732, 147444);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'ANADEIKNUMI       1F   ', N'IDN  ', N'n', N'INF  ', 1, 74354, 74354);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'APAGGELLW         1F   ', N'ID   ', N'f', N'DCLAU', 1, 41509, 41509);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'APAGGELLW         1F   ', N'ID   ', N'f', N'QCLAU', 2, 124632, 124638);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'APODEIKNUMI       1F   ', N'ID   ', N'f', N'DCLAU', 1, 126462, 126462);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'APOKRINOMAI       1F   ', N'DD   ', N'f', N'ICLAU', 2, 59206, 59227);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'APOLOGEOMAI       1G   ', N'DD   ', N'f', N'ICLAU', 2, 92161, 92183);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'DEOMAI            1B   ', N'DD   ', N'f', N'ICLAU', 1, 89620, 89620);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'DEOMAI            1B   ', N'ID   ', N'f', N'DCLAU', 1, 94450, 94450);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'DEOMAI            1B   ', N'IDN  ', N'n', N'INF  ', 1, 92185, 92185);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'DIALOGIZOMAI      1G   ', N'ID   ', N'f', N'DCLAU', 1, 10660, 10660);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'DIAMARTUROMAI     1H   ', N'ID   ', N'f', N'DCLAU', 2, 81496, 88478);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'DIDASKW           1D   ', N'IDN  ', N'n', N'INF  ', 1, 146526, 146526);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'DOGMATIZW         1G   ', N'DD   ', N'f', N'ICLAU', 3, 123630, 123634);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'DOKEW             1D   ', N'ID   ', N'f', N'DCLAU', 3, 3010, 67924);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'DOKEW             1D   ', N'IDN  ', N'n', N'INF  ', 5, 86267, 321909);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'DOKIMAZW          1F   ', N'ID   ', N'f', N'QCLAU', 1, 300226, 300226);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'DOKIMAZW          1F   ', N'IDN  ', N'n', N'INF  ', 1, 94818, 94818);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EIDON             3B   ', N'ID   ', N'f', N'DCLAU', 3, 841, 116034);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EIDON             3B   ', N'ID   ', N'f', N'QCLAU', 1, 143093, 143093);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EIPON             3B   ', N'DD   ', N'f', N'DCLAU', 2, 27458, 58398);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EIPON             3B   ', N'DD   ', N'f', N'ICLAU', 137, 1426, 335225);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EIPON             3B   ', N'ID   ', N'f', N'DCLAU', 3, 20763, 109397);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EIPON             3B   ', N'ID   ', N'f', N'QCLAU', 3, 14181, 87213);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EIPON             3B   ', N'IDN  ', N'n', N'INF  ', 3, 90147, 95894);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EIPON             3B   ', N'SUBJD', N'f', N'DCLAU', 3, 98728, 149469);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EKLALEW           1F   ', N'DD   ', N'f', N'DCLAU', 1, 90818, 90818);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'ELPIZW            1D   ', N'ID   ', N'f', N'DCLAU', 1, 110582, 110582);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EPIGINWSKW        1G   ', N'ID   ', N'f', N'DCLAU', 1, 94880, 94880);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EPIGINWSKW        1G   ', N'ID   ', N'f', N'RCLAU', 1, 90155, 90155);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EPIKRINW          1F   ', N'IDN  ', N'n', N'INF  ', 1, 54384, 54384);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EPISTAMAI         1C   ', N'ID   ', N'f', N'DCLAU', 1, 87693, 87693);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EPISTAMAI         1C   ', N'ID   ', N'f', N'QCLAU', 1, 338611, 338611);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'ERWTAW            1E   ', N'ID   ', N'f', N'DCLAU', 1, 90757, 90757);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EUCOMAI           1B   ', N'IDN  ', N'n', N'INF  ', 1, 98543, 98543);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EXAITEW           1F   ', N'IDNA ', N'n', N'INF  ', 1, 53251, 53251);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'EXETAZW           1E   ', N'ID   ', N'f', N'QCLAU', 1, 5757, 5757);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'FJMI              1D   ', N'DD   ', N'f', N'ICLAU', 6, 4262, 92137);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'FJMI              1D   ', N'IDN  ', N'n', N'INF  ', 1, 95540, 95540);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'GINWSKW           1D   ', N'ID   ', N'f', N'DCLAU', 5, 59188, 147124);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'GINWSKW           1D   ', N'ID   ', N'f', N'QCLAU', 6, 7076, 286291);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'GRAFW             1C   ', N'DD   ', N'f', N'ICLAU', 14, 94592, 354507);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'GRAFW             1C   ', N'ID   ', N'f', N'DCLAU', 1, 99182, 99182);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'GRAFW             1C   ', N'IDN  ', N'n', N'INF  ', 1, 90877, 90877);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'GRAFW             1C   ', N'SUBJD', N'f', N'DCLAU', 8, 95459, 98455);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'GRAFW             1C   ', N'SUBJD', N'f', N'ICLAU', 11, 1445, 309732);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'JGEOMAI           6C   ', N'IDN  ', N'n', N'INF  ', 1, 121962, 121962);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'KATAXIOW          1G   ', N'IDN  ', N'n', N'INF  ', 1, 51891, 51891);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'KELEUW            1E   ', N'IDN  ', N'n', N'INF  ', 1, 90139, 90139);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'KJRUSSW           1D   ', N'IDN  ', N'n', N'INF  ', 1, 95252, 95252);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'KRAZW             1C   ', N'DD   ', N'f', N'ICLAU', 2, 148410, 148412);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'KRINW             1C   ', N'ID   ', N'f', N'QCLAU', 1, 76228, 76228);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'LEGW              1B   ', N'DD   ', N'f', N'     ', 1, 7178, 7178);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'LEGW              1B   ', N'DD   ', N'f', N'DCLAU', 7, 49760, 147311);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'LEGW              1B   ', N'DD   ', N'f', N'ICLAU', 151, 1376, 354325);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'LEGW              1B   ', N'ID   ', N'f', N'DCLAU', 9, 4355, 298538);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'LEGW              1B   ', N'IDN  ', N'n', N'INF  ', 11, 10748, 210774);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'LOGIZOMAI         1D   ', N'ID   ', N'f', N'DCLAU', 1, 94953, 94953);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'LOGIZOMAI         1D   ', N'IDN  ', N'n', N'INF  ', 3, 95841, 101132);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'MARTUREW          1G   ', N'ID   ', N'f', N'DCLAU', 4, 59833, 299135);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'MERIMNAW          1G   ', N'ID   ', N'f', N'QCLAU', 1, 5914, 5914);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'MNJMONEUW         1H   ', N'ID   ', N'f', N'QCLAU', 3, 146262, 146928);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'NOEW              1C   ', N'ID   ', N'f', N'DCLAU', 1, 10695, 10695);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'OIDA              3B   ', N'ID   ', N'f', N'DCLAU', 29, 14942, 310506);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'OIDA              3B   ', N'ID   ', N'f', N'QCLAU', 8, 56978, 318430);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'OIDA              3B   ', N'ID   ', N'f', N'RCLAU', 2, 69700, 124545);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'OIDA              3B   ', N'IDN  ', N'n', N'INF  ', 2, 3748, 125455);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'OIOMAI            1B   ', N'IDN  ', N'n', N'INF  ', 1, 121073, 121073);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'PARAGGELLW        1G   ', N'IDN  ', N'n', N'INF  ', 6, 73898, 90815);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'PARAKALEW         1H   ', N'IDN  ', N'n', N'INF  ', 13, 41374, 130667);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'PARALAMBANW       1I   ', N'ID   ', N'f', N'DCLAU', 3, 107254, 107260);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'PARALAMBANW       1I   ', N'ID   ', N'f', N'QCLAU', 1, 125406, 125406);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'PEIQW             1C   ', N'ID   ', N'f', N'DCLAU', 4, 49791, 301124);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'PEIQW             1C   ', N'IDN  ', N'n', N'INF  ', 1, 95215, 95215);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'PISTEUW           1F   ', N'ID   ', N'f', N'DCLAU', 3, 58463, 99274);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'PISTEUW           1F   ', N'IDN  ', N'n', N'INF  ', 2, 84553, 100876);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'PLANAW            1E   ', N'IDN  ', N'n', N'INF  ', 2, 146689, 146691);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'PROAITIAOMAI      1H   ', N'IDN  ', N'n', N'INF  ', 1, 95574, 95574);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'PROFJTEUW         1H   ', N'ID   ', N'f', N'DCLAU', 1, 66207, 66207);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'PROSEUCOMAI       1F   ', N'DD   ', N'f', N'ICLAU', 7, 3043, 3097);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'PUNQANOMAI        1E   ', N'DD   ', N'f', N'ICLAU', 1, 90738, 90738);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'SUMBOULEUW        1I   ', N'IDN  ', N'n', N'INF  ', 1, 147332, 147332);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'SUNTIQJMI         1E   ', N'IDNA ', N'n', N'INF  ', 1, 90751, 90751);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'SUZJTEW           1F   ', N'ID   ', N'f', N'QCLAU', 1, 27200, 27200);
+
+INSERT INTO [discoursctrl] ([LEMPROFIL], [REPORT], [CLASS], [UNIT], [CNT], [MIN_RECNUM], [MAX_RECNUM]) VALUES (N'UPODEIKNUMI       6F   ', N'ID   ', N'f', N'QCLAU', 2, 39339, 45080);

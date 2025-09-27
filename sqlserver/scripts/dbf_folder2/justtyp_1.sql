@@ -1,0 +1,39 @@
+-- INSERT script for justtyp (batch 1)
+-- Records: 36
+
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [justtyp] ([justtyp], [descr], [comment], [codpolnum]) VALUES (NULL, NULL, NULL, NULL);

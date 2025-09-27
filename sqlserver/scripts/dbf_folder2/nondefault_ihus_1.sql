@@ -1,0 +1,44 @@
+-- INSERT script for nondefault_ihus (batch 1)
+-- Records: 41
+
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [nondefault_ihus] ([ihfunc], [hlxcat], [acfpair], [grel], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);

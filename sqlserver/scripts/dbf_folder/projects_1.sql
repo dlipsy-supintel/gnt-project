@@ -1,0 +1,42 @@
+-- INSERT script for projects (batch 1)
+-- Records: 39
+
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [projects] ([projnum], [project], [entrydate], [comment], [projgoals]) VALUES (NULL, NULL, NULL, NULL, NULL);

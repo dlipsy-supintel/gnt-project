@@ -1,0 +1,35 @@
+-- INSERT script for outlev (batch 1)
+-- Records: 32
+
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [outlev] ([outlev1], [outlev2], [outlev3], [outlev4], [cnstnum], [outlevord], [outlevuk], [outlab1], [outlab2], [outlab3], [outlab4]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);

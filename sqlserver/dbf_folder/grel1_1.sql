@@ -1,0 +1,42 @@
+-- INSERT script for grel1 (batch 1)
+-- Records: 39
+
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grel1] ([grel1], [descr], [acdfunc], [xhfunc], [cnt], [roword], [pct], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);

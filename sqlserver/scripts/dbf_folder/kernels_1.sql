@@ -1,0 +1,39 @@
+-- INSERT script for kernels (batch 1)
+-- Records: 36
+
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);
+INSERT INTO [kernels] ([kgntnum], [kernel], [bkchapvers]) VALUES (NULL, NULL, NULL);

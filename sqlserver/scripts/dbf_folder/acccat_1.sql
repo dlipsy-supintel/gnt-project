@@ -1,0 +1,43 @@
+-- INSERT script for acccat (batch 1)
+-- Records: 40
+
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [acccat] ([acccsect], [acccat], [descr], [acccatsql], [inflcnt], [gntcnt], [inflpct], [gntpct]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);

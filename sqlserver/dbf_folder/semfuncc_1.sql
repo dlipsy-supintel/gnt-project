@@ -1,0 +1,41 @@
+-- INSERT script for semfuncc (batch 1)
+-- Records: 38
+
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [semfuncc] ([semfunc], [class], [lxcat], [cnt]) VALUES (NULL, NULL, NULL, NULL);

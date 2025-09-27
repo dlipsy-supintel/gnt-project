@@ -1,0 +1,39 @@
+-- INSERT script for lxdtrmtyp2 (batch 1)
+-- Records: 36
+
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [lxdtrmtyp2] ([lxdtrmtyp], [repset], [manyone], [cnt], [uk1lxdtrm2]) VALUES (NULL, NULL, NULL, NULL, NULL);

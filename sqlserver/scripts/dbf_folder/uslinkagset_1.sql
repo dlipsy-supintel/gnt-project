@@ -1,0 +1,41 @@
+-- INSERT script for uslinkagset (batch 1)
+-- Records: 38
+
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [uslinkagset] ([fcnt], [cat], [flinkagset], [cnt], [pct]) VALUES (NULL, NULL, NULL, NULL, NULL);

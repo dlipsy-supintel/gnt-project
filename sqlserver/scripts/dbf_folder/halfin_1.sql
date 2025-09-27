@@ -1,0 +1,43 @@
+-- INSERT script for halfin (batch 1)
+-- Records: 40
+
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);
+INSERT INTO [halfin] ([halfin], [comment], [curdate]) VALUES (NULL, NULL, NULL);

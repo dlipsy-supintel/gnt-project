@@ -1,0 +1,99 @@
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'1A', N'1A', 1896, 572, 1, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'1A', N'2J', 11, 5, 2, N'A');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'1C', N'1C', 13, 4, 3, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'1D', N'1D', 19, 6, 4, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'1H', N'1H', 12, 1, 5, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'1J', N'1J', 2150, 469, 6, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'1J', N'2J', 112, 32, 7, N'A');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'1N', N'1N', 56, 23, 8, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'1O', N'1O', 334, 21, 9, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'1S', N'1S', 177, 76, 10, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'1T', N'1T', 411, 156, 11, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'1X', N'1X', 100, 34, 12, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'2J', N'2J', 978, 462, 13, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'2M', N'2M', 1753, 538, 14, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'2N', N'2N', 719, 255, 15, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'2V', N'2V', 1, 1, 16, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'H ', N'H ', 3, 1, 17, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'IA', N'IA', 85, 33, 18, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'II', N'II', 527, 168, 19, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'IN', N'IN', 159, 22, 20, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'NA', N'NA', 82, 37, 21, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'NI', N'NI', 4, 1, 22, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'NJ', N'NJ', 10, 5, 23, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'NU', N'NU', 7, 2, 24, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'NW', N'NW', 5, 2, 25, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'O ', N'O ', 229, 38, 26, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'O1', N'O1', 66, 13, 27, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'O3', N'O3', 54, 3, 28, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'O4', N'O4', 4, 2, 29, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'OB', N'OB', 4, 1, 30, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'OM', N'OM', 740, 239, 31, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'ON', N'ON', 571, 193, 32, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'OU', N'OU', 52, 14, 33, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'P ', N'P ', 34, 5, 34, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'P1', N'P1', 6, 1, 35, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'P2', N'P2', 3, 1, 36, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'UA', N'UA', 4, 2, 37, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'UE', N'UE', 14, 2, 38, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'UM', N'UM', 236, 96, 39, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'UO', N'UO', 188, 61, 40, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'UW', N'UW', 2, 1, 41, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'WF', N'WF', 3, 1, 42, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'WI', N'WI', 527, 213, 43, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'WJ', N'WJ', 2, 1, 44, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'WK', N'WK', 90, 27, 45, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'WP', N'WP', 4, 1, 46, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'WR', N'WR', 4, 2, 47, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'WU', N'WU', 72, 15, 48, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'p1', N'p1', 16267, 1998, 49, N' ');
+
+INSERT INTO [mslxdecl_mlxdecl] ([MSLXDECL], [MLXDECL], [CNT], [MLEMCNT], [UK1MSLXMLX], [AMBIG2]) VALUES (N'p2', N'p2', 190, 18, 50, N' ');

@@ -1,0 +1,47 @@
+-- INSERT script for cnstn5 (batch 2)
+-- Records: 44
+
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);
+INSERT INTO [cnstn5] ([cnstnp], [cnstgrp], [gntnum], [prk1cnstnp]) VALUES (NULL, NULL, NULL, NULL);

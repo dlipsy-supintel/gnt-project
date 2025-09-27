@@ -1,0 +1,47 @@
+-- INSERT script for accrulexcep (batch 1)
+-- Records: 44
+
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [accrulexcep] ([accrul0], [accrule], [accrul], [descr], [dfltreces], [accsql], [labelar07], [exaccrul], [comment]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);

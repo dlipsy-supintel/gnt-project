@@ -1,0 +1,1284 @@
+from dbfread import DBF, FieldParser
+import pyodbc
+import os
+import json
+import argparse
+import traceback
+from tqdm import tqdm
+import time
+import pandas as pd
+from collections import defaultdict
+import sys
+import itertools
+import tempfile
+import gc
+import psutil
+
+# Constants
+SKIP_FILE_PATH = "Skip_files.json"
+ERROR_LOG_PATH = "errors.log"
+DB_CONFIG_FILE = "db_config_server.json"  # Fixed path to config file
+
+def ensure_output_directory(base_dir='dbf_folder'):
+    """Create the output directory if it doesn't exist."""
+    if not os.path.exists(base_dir):
+        os.makedirs(base_dir, exist_ok=True)
+    return base_dir
+
+def check_memory_usage(max_memory_mb=4096):
+    """Check current memory usage and warn if approaching limit."""
+    process = psutil.Process(os.getpid())
+    memory_mb = process.memory_info().rss / 1024 / 1024
+    memory_percent = memory_mb / max_memory_mb * 100
+    
+    if memory_percent > 80:
+        print(f"WARNING: Memory usage is high: {memory_mb:.1f} MB ({memory_percent:.1f}% of limit)")
+        if memory_percent > 90:
+            print("Critical memory usage! Attempting to free memory...")
+            gc.collect()
+    
+    return memory_mb
+
+def detect_unique_keys(dbf_path, chunk_size=100000, sample_size=None, max_memory_mb=4096):
+    """Identify columns with unique values in a DBF file using memory-efficient chunking."""
+    print(f"Analyzing unique keys in {dbf_path}...")
+    dbf = DBF(dbf_path, encoding='utf-8', char_decode_errors='replace',
+             parserclass=CustomFieldParser, ignore_missing_memofile=True)
+    
+    # Get total records and column names first
+    total_records = len(dbf)
+    if total_records == 0:
+        return []
+    
+    # For extremely large files, consider sampling
+    if sample_size and total_records > sample_size:
+        print(f"Large file detected ({total_records} rows). Using sampling approach...")
+        return detect_unique_keys_sampling(dbf_path, sample_size, max_memory_mb)
+    
+    # Process in chunks to avoid memory issues
+    print(f"Processing {total_records} records in chunks of {chunk_size}...")
+    
+    # Initialize sets to track unique values for each column
+    field_names = [field.name for field in dbf.fields]
+    unique_value_counts = {field: set() for field in field_names}
+    potential_unique_fields = set(field_names)
+    
+    # Process the file in chunks
+    processed = 0
+    for i in range(0, total_records, chunk_size):
+        check_memory_usage(max_memory_mb)
+        if not potential_unique_fields:
+            print("No potential unique fields remaining. Stopping early.")
+            break
+        
+        # Only process a chunk of records
+        chunk_end = min(i + chunk_size, total_records)
+        chunk_records = list(itertools.islice(dbf, i, chunk_end))
+        chunk_df = pd.DataFrame(chunk_records)
+        
+        # Update our potential unique fields
+        for field in list(potential_unique_fields):
+            if field not in chunk_df.columns:
+                potential_unique_fields.remove(field)
+                continue
+            
+            # Check if this column still has only unique values
+            column_values = chunk_df[field].dropna()
+            if len(column_values) != len(column_values.unique()):
+                # Found duplicates, remove from candidates
+                potential_unique_fields.remove(field)
+            else:
+                # Still potentially unique, update our uniqueness tracking
+                unique_value_counts[field].update(column_values)
+                
+                # If we've seen duplicates across chunks, remove from candidates
+                if len(unique_value_counts[field]) < processed + len(column_values):
+                    potential_unique_fields.remove(field)
+        
+        processed += len(chunk_df)
+        print(f"Processed {processed}/{total_records} records. {len(potential_unique_fields)} potential unique columns remaining.")
+        
+        # Explicitly free memory
+        del chunk_records
+        del chunk_df
+        gc.collect()
+    
+    # Final verification - make sure our counts match expected
+    unique_columns = []
+    for field in potential_unique_fields:
+        if len(unique_value_counts[field]) == total_records:
+            unique_columns.append(field)
+    
+    return unique_columns
+
+def detect_unique_keys_sampling(dbf_path, sample_size=100000, max_memory_mb=4096):
+    """Use statistical sampling to estimate unique keys in very large files."""
+    print(f"Using sampling approach with {sample_size} records...")
+    dbf = DBF(dbf_path, encoding='utf-8', char_decode_errors='replace',
+             parserclass=CustomFieldParser, ignore_missing_memofile=True)
+    
+    total_records = len(dbf)
+    
+    # Take samples from beginning, middle and end of file
+    samples = []
+    sample_points = [0, total_records//2, max(0, total_records-sample_size//3)]
+    sample_size_per_point = sample_size // 3
+    
+    for start_point in sample_points:
+        check_memory_usage(max_memory_mb)
+        end_point = min(start_point + sample_size_per_point, total_records)
+        sample_chunk = list(itertools.islice(dbf, start_point, end_point))
+        samples.extend(sample_chunk)
+        print(f"Collected {len(samples)} sample records so far...")
+    
+    # Create DataFrame from samples
+    df = pd.DataFrame(samples)
+    
+    # Find columns with unique values in the sample
+    unique_candidates = []
+    for column in df.columns:
+        if df[column].nunique() == len(df) and df[column].notna().all():
+            unique_candidates.append(column)
+    
+    # Free memory
+    del samples
+    del df
+    gc.collect()
+    
+    print(f"Found {len(unique_candidates)} potential unique columns from sampling.")
+    return unique_candidates
+
+def detect_unique_keys_sql(dbf_path, chunk_size=50000, max_sample=100000):
+    """Use SQLite to analyze uniqueness in very large files with limited sampling."""
+    import sqlite3
+    
+    print(f"Using SQLite for unique key analysis of {dbf_path}...")
+    dbf = DBF(dbf_path, encoding='utf-8', char_decode_errors='replace',
+             parserclass=CustomFieldParser, ignore_missing_memofile=True)
+    
+    total_records = len(dbf)
+    sample_size = min(max_sample, total_records)
+    
+    # Calculate how many records to take from start, middle, end
+    sample_per_segment = sample_size // 3
+    
+    print(f"Taking {sample_size} sample records from {total_records} total records")
+    
+    # Define sample points (start, middle, end of file)
+    sample_points = [
+        0,  # Beginning
+        total_records // 2 - sample_per_segment // 2,  # Middle
+        max(0, total_records - sample_per_segment)  # End
+    ]
+    
+    with tempfile.NamedTemporaryFile(suffix='.db') as temp_db:
+        conn = sqlite3.connect(temp_db.name)
+        
+        # Get field definitions
+        field_names = [field.name for field in dbf.fields]
+        field_defs = ', '.join([f'"{name}" TEXT' for name in field_names])
+        
+        # Create table
+        conn.execute(f'CREATE TABLE temp_table ({field_defs})')
+        
+        # Insert limited sample data with progress bar
+        with tqdm(total=sample_size, desc="Loading sample data") as pbar:
+            records_added = 0
+            
+            for start_point in sample_points:
+                # Skip to starting position
+                dbf_iter = itertools.islice(dbf, start_point, None)
+                segment_records = list(itertools.islice(dbf_iter, sample_per_segment))
+                
+                if segment_records:
+                    df_chunk = pd.DataFrame(segment_records)
+                    df_chunk.to_sql('temp_table', conn, if_exists='append', index=False)
+                    
+                    records_added += len(segment_records)
+                    pbar.update(len(segment_records))
+                    
+                    print(f"Loaded {len(segment_records)} records from position {start_point}")
+                
+                # Free memory
+                del segment_records
+                gc.collect()
+        
+        # Check uniqueness with progress
+        unique_columns = []
+        print(f"Checking {len(field_names)} columns for uniqueness...")
+        
+        with tqdm(total=len(field_names), desc="Analyzing columns") as pbar:
+            for column in field_names:
+                pbar.set_description(f"Checking column: {column}")
+                try:
+                    cursor = conn.execute(f'SELECT COUNT(*) FROM temp_table GROUP BY "{column}" HAVING COUNT(*) > 1 LIMIT 1')
+                    if not cursor.fetchone():
+                        # No duplicates in sample - likely unique
+                        unique_columns.append(column)
+                except Exception as e:
+                    print(f"  Error checking column {column}: {e}")
+                pbar.update(1)
+        
+        conn.close()
+        print(f"Found {len(unique_columns)} potentially unique columns")
+        return unique_columns
+
+def analyze_keys(dbf_path, max_sample=500000, skip_large=False, max_memory_mb=4096, skip_keys=False):
+    """Choose appropriate method based on file size"""
+    if skip_keys:
+        print(f"Skipping key analysis for {os.path.basename(dbf_path)} (--skip-keys enabled)")
+        return []
+        
+    dbf = DBF(dbf_path, encoding='utf-8', char_decode_errors='replace',
+             parserclass=CustomFieldParser, ignore_missing_memofile=True)
+    
+    record_count = len(dbf)
+    file_name = os.path.basename(dbf_path)
+    print(f"Analyzing {file_name}: {record_count} records")
+    
+    if record_count > 1000000 and skip_large:
+        print(f"Skipping large file {file_name} (--skip-large-tables enabled)")
+        return []
+    
+    if record_count > 5000000: # 5 million+
+        print(f"Using optimized sampling for large file {file_name}")
+        return detect_unique_keys_sql(dbf_path, max_sample=max_sample)
+    elif record_count > 1000000: # 1 million+
+        print(f"Using chunked approach for medium file {file_name}")
+        return detect_unique_keys(dbf_path, chunk_size=100000, sample_size=min(500000, max_sample), max_memory_mb=max_memory_mb)
+    else:
+        return detect_unique_keys(dbf_path, max_memory_mb=max_memory_mb) # Original method for smaller files
+
+def console_analyze_keys(dbf_folder, max_memory_mb=4096, skip_large=False, skip_keys=False):
+    """Analyze and display potential key constraints in the console."""
+    print("\n=== Key Analysis Report ===\n")
+    
+    dbf_files = [f for f in os.listdir(dbf_folder) if f.lower().endswith('.dbf')]
+    dbf_files_dict = {os.path.splitext(f)[0]: os.path.join(dbf_folder, f) for f in dbf_files}
+    
+    # Modified to use analyze_keys indirectly through modified infer_foreign_keys
+    foreign_keys, primary_keys_by_table, unique_keys_by_table = infer_foreign_keys(
+        dbf_files_dict, 
+        max_memory_mb=max_memory_mb, 
+        skip_large=skip_large,
+        skip_keys=skip_keys
+    )
+    
+    # Display results
+    print("\n--- Primary Key Candidates ---")
+    for table_name, columns in sorted(primary_keys_by_table.items()):
+        if columns:
+            print(f"\nTable: {table_name}")
+            for col in columns:
+                print(f" - {col}")
+    
+    print("\n--- Unique Key Candidates ---")
+    for table_name, columns in sorted(unique_keys_by_table.items()):
+        pks = primary_keys_by_table.get(table_name, [])
+        unique_only = [col for col in columns if col not in pks]
+        if unique_only:
+            print(f"\nTable: {table_name}")
+            for col in unique_only:
+                print(f" - {col}")
+    
+    print("\n--- Foreign Key Candidates ---")
+    for table_name, fk_list in sorted(foreign_keys.items()):
+        if fk_list:
+            print(f"\nTable: {table_name}")
+            for fk_col, parent_table, parent_col in fk_list:
+                print(f" - {fk_col} → {parent_table}.{parent_col}")
+    
+    print("\nAnalysis complete. These are candidate keys based on data patterns and naming conventions.")
+    print("Review carefully before implementing as actual database constraints.\n")
+
+def detect_primary_keys(dbf_path):
+    """Identify potential primary key columns based on naming patterns and uniqueness."""
+    table_name = os.path.splitext(os.path.basename(dbf_path))[0].upper()
+    unique_keys = detect_unique_keys(dbf_path)
+    
+    if not unique_keys:
+        return []
+    
+    # Priority candidates for primary keys
+    primary_candidates = []
+    
+    # Check columns that match table name or common PK patterns
+    for column in unique_keys:
+        col_upper = column.upper()
+        if (col_upper == table_name or 
+            col_upper == f"{table_name}ID" or 
+            col_upper.endswith('ID') or 
+            col_upper.endswith('NUM') or 
+            col_upper in ['RECNUM', 'ID', 'KEY']):
+            primary_candidates.append(column)
+    
+    # If no matches by naming convention, use the first unique column
+    if not primary_candidates and unique_keys:
+        primary_candidates.append(unique_keys[0])
+    
+    return primary_candidates
+
+def infer_foreign_keys(dbf_files_dict, max_memory_mb=4096, skip_large=False, skip_keys=False):
+    """Analyze relationships between DBF files to identify potential foreign keys."""
+    print("Analyzing potential foreign key relationships...")
+    foreign_keys = defaultdict(list)
+    
+    if skip_keys:
+        print("Skipping all key analysis (--skip-keys enabled)")
+        return foreign_keys, {}, {}
+    
+    # First identify all unique key candidates in each table
+    unique_keys_by_table = {}
+    primary_keys_by_table = {}
+    
+    for table_name, dbf_path in dbf_files_dict.items():
+        check_memory_usage(max_memory_mb)
+        # Use analyze_keys instead of detect_unique_keys directly
+        unique_keys_by_table[table_name] = analyze_keys(
+            dbf_path, 
+            skip_large=skip_large, 
+            max_memory_mb=max_memory_mb, 
+            skip_keys=skip_keys
+        )
+        
+        # Find primary key candidates from the unique keys
+        unique_keys = unique_keys_by_table[table_name]
+        table_name_upper = os.path.splitext(os.path.basename(dbf_path))[0].upper()
+        
+        # Find primary key candidates
+        primary_candidates = []
+        for column in unique_keys:
+            col_upper = column.upper()
+            if (col_upper == table_name_upper or 
+                col_upper == f"{table_name_upper}ID" or 
+                col_upper.endswith('ID') or 
+                col_upper.endswith('NUM') or 
+                col_upper in ['RECNUM', 'ID', 'KEY']):
+                primary_candidates.append(column)
+        
+        if not primary_candidates and unique_keys:
+            primary_candidates.append(unique_keys[0])
+        
+        primary_keys_by_table[table_name] = primary_candidates
+    
+    # Add known special cases for problem tables
+    add_special_case_keys(primary_keys_by_table, unique_keys_by_table)
+    
+    # Look for columns in other tables that might reference these keys
+    for child_table, child_path in dbf_files_dict.items():
+        child_dbf = DBF(child_path, encoding='utf-8', char_decode_errors='replace',
+                      parserclass=CustomFieldParser, ignore_missing_memofile=True)
+        child_columns = [field.name for field in child_dbf.fields]
+        
+        for parent_table, parent_keys in primary_keys_by_table.items():
+            if parent_table == child_table or not parent_keys:
+                continue # Skip self-references or tables without PKs
+            
+            for parent_key in parent_keys:
+                # Check for column name matches or naming patterns like tablename_id
+                for child_column in child_columns:
+                    if (child_column == parent_key or 
+                        child_column.lower() == f"{parent_table.lower()}_id" or 
+                        child_column.lower() == f"{parent_table.lower()}id"):
+                        
+                        # Only add if the parent column is a primary key or has a unique constraint
+                        if parent_key in primary_keys_by_table.get(parent_table, []) or parent_key in unique_keys_by_table.get(parent_table, []):
+                            foreign_keys[child_table].append((child_column, parent_table, parent_key))
+        
+        # Free memory after each table
+        del child_dbf
+        gc.collect()
+    
+    return foreign_keys, primary_keys_by_table, unique_keys_by_table
+
+def add_special_case_keys(primary_keys_by_table, unique_keys_by_table):
+    """Add special case handling for tables mentioned in error messages."""
+    special_cases = {
+        'BKCHAP': ['BKCHAP'],
+        'btermindet': ['BTERMINDET'],
+        'clitic': ['IACCTYP', 'LEMMA'], # Composite key
+        'clitics': ['IACCTYP', 'LEMMA'], # Composite key
+        'cnstmenu': ['CNSTSNUM'],
+        'ehfuncderiv2': ['EHFUNCDERIV2'],
+        'hgrel': ['HREL'],
+        'KAIREP': ['KAIREP'],
+        'lxstructyp': ['LXSTRUCTYP'],
+        'MSCJUGPPRT': ['MSCJUGPPRT'],
+        'PARS71': ['PARS71'],
+        'redundold': ['REDUNDOLD'],
+        'structyp': ['STRUCTYP'],
+        'SUBDECL3G_TERMIN': ['SUBDECL3G_TERMIN'],
+        'SYSTCOL': ['SYSTCOL'],
+        'term': ['TERM'],
+        'TOCOUTLIN': ['TOCOUTLIN'],
+        'vpfcord': ['VPFCORD'],
+        'vpfcs': ['VPFCS']
+    }
+    
+    for table, pk_columns in special_cases.items():
+        if table in primary_keys_by_table:
+            primary_keys_by_table[table] = pk_columns
+            
+            # Also ensure these are marked as unique
+            if table in unique_keys_by_table:
+                for col in pk_columns:
+                    if col not in unique_keys_by_table[table]:
+                        unique_keys_by_table[table].append(col)
+
+def map_field_type(field):
+    field_type = field.type
+    length = field.length
+    decimal_count = field.decimal_count
+    
+    if field.name == 'Utf8m': # Handle the Utf8m field as TEXT
+        return "NVARCHAR(MAX)"
+    
+    if field_type == 'C': # Character
+        if length > 0:
+            return f"NVARCHAR({length})"
+        else:
+            return "NVARCHAR(MAX)"
+    elif field_type == 'N': # Numeric
+        if decimal_count == 0:
+            if length <= 9:
+                return "INT"
+            elif length <= 18:
+                return "BIGINT"
+            else:
+                return "DECIMAL"
+        else:
+            return f"DECIMAL({length},{decimal_count})"
+    elif field_type == 'F': # Float
+        return "FLOAT"
+    elif field_type == 'D': # Date
+        return "DATE"
+    elif field_type == 'T': # Timestamp
+        return "DATETIME"
+    elif field_type == 'L': # Logical
+        return "BIT"
+    elif field_type == 'M': # Memo
+        return "NVARCHAR(MAX)"
+    elif field_type in ('B', 'G', 'P'): # Binary, General, Picture
+        return "VARBINARY(MAX)"
+    else:
+        return "NVARCHAR(MAX)" # Default type
+
+class CustomFieldParser(FieldParser):
+    def parseC(self, field, data):
+        if field.name == 'Utf8m': # Decode Utf8m field using UTF-8
+            try:
+                return data.decode('utf-8')
+            except UnicodeDecodeError:
+                return data.decode('utf-8', errors='replace')
+        else:
+            try:
+                return data.decode('utf-8')
+            except UnicodeDecodeError:
+                return data.decode('utf-8', errors='replace')
+
+def generate_create_table_sql(dbf_table, table_name):
+    """Generate SQL to create a table from a DBF table structure."""
+    field_names_set = set()
+    fields_sql = []
+    
+    for field in dbf_table.fields:
+        field_name = field.name.strip().lower()
+        field_name = field_name.replace(' ', '_')
+        
+        # Handle duplicate field names
+        original_field_name = field_name
+        counter = 1
+        while field_name in field_names_set:
+            field_name = f"{original_field_name}_{counter}"
+            counter += 1
+        
+        field_names_set.add(field_name)
+        sql_type = map_field_type(field)
+        fields_sql.append(f'[{field_name}] {sql_type}')
+    
+    fields_sql_str = ',\n    '.join(fields_sql)
+    create_table_sql = f"""
+CREATE TABLE [{table_name.lower()}] (
+    {fields_sql_str}
+);
+"""
+    return create_table_sql
+
+def generate_pk_constraint_sql(table_name, pk_columns):
+    """Generate SQL to add primary key constraint to a table with proper data type handling."""
+    if not pk_columns:
+        return None
+    
+    # For simplicity, we'll use just the first column as PK if multiple are provided
+    pk_col = pk_columns[0].lower()
+    
+    # This SQL script will:
+    # 1. Check for NULL values in the column (can't make NOT NULL if NULL exists)
+    # 2. Check for duplicate values (can't make PK if duplicates exist)
+    # 3. Get the actual data type from system tables
+    # 4. Make a proper ALTER COLUMN statement with the correct data type
+    # 5. Add the PRIMARY KEY constraint
+    
+    sql = f"""
+BEGIN TRY
+    -- Check for NULL values
+    IF EXISTS (SELECT 1 FROM [{table_name}] WHERE [{pk_col}] IS NULL)
+    BEGIN
+        PRINT 'Error: NULL values found in {table_name}.{pk_col}. Cannot create primary key.';
+        THROW 51000, 'Null values in primary key column', 1;
+    END
+    
+    -- Check for duplicates
+    IF EXISTS (
+        SELECT [{pk_col}]
+        FROM [{table_name}]
+        GROUP BY [{pk_col}]
+        HAVING COUNT(*) > 1
+    )
+    BEGIN
+        PRINT 'Error: Duplicate values found in {table_name}.{pk_col}. Cannot create primary key.';
+        THROW 51000, 'Duplicate values in primary key column', 1;
+    END
+    
+    -- Get the column's current data type information for proper ALTER COLUMN
+    DECLARE @sql NVARCHAR(MAX);
+    DECLARE @type_name NVARCHAR(128);
+    DECLARE @max_length INT;
+    DECLARE @precision INT;
+    DECLARE @scale INT;
+    
+    SELECT 
+        @type_name = t.name,
+        @max_length = c.max_length,
+        @precision = c.precision,
+        @scale = c.scale
+    FROM sys.columns c
+    JOIN sys.types t ON c.user_type_id = t.user_type_id
+    WHERE c.object_id = OBJECT_ID('{table_name}') AND c.name = '{pk_col}';
+    
+    -- Build the correct type definition based on data type
+    DECLARE @type_definition NVARCHAR(100);
+    IF @type_name IN ('nvarchar', 'nchar')
+        SET @type_definition = @type_name + CASE WHEN @max_length = -1 THEN '(MAX)' ELSE '(' + CAST(@max_length/2 AS VARCHAR(10)) + ')' END;
+    ELSE IF @type_name IN ('varchar', 'char')
+        SET @type_definition = @type_name + CASE WHEN @max_length = -1 THEN '(MAX)' ELSE '(' + CAST(@max_length AS VARCHAR(10)) + ')' END;
+    ELSE IF @type_name = 'decimal'
+        SET @type_definition = @type_name + '(' + CAST(@precision AS VARCHAR(10)) + ',' + CAST(@scale AS VARCHAR(10)) + ')';
+    ELSE
+        SET @type_definition = @type_name;
+    
+    -- Alter column to NOT NULL with its proper type
+    SET @sql = 'ALTER TABLE [{0}] ALTER COLUMN [{1}] ' + @type_definition + ' NOT NULL';
+    EXEC sp_executesql @sql, N'@0 nvarchar(128), @1 nvarchar(128)', '{table_name}', '{pk_col}';
+    
+    -- Add primary key constraint
+    IF NOT EXISTS (SELECT * FROM sys.key_constraints WHERE name = 'PK_{table_name}')
+        ALTER TABLE [{table_name}] ADD CONSTRAINT [PK_{table_name}] PRIMARY KEY CLUSTERED ([{pk_col}]);
+    
+    PRINT 'Successfully added primary key constraint to {table_name}';
+END TRY
+BEGIN CATCH
+    PRINT 'Error setting primary key on {table_name}: ' + ERROR_MESSAGE();
+END CATCH
+"""
+    return sql
+
+def generate_uk_constraint_sql(table_name, uk_columns, pk_columns):
+    """Generate SQL to add unique key constraints to a table."""
+    if not uk_columns:
+        return []
+    
+    # Filter out columns that are already part of the PK
+    uk_only = [col.lower() for col in uk_columns if col not in pk_columns]
+    if not uk_only:
+        return []
+    
+    sql_statements = []
+    for uk_col in uk_only:
+        sql = f"""
+BEGIN TRY
+    -- Check for duplicates (excluding NULLs)
+    IF EXISTS (
+        SELECT [{uk_col}]
+        FROM [{table_name}]
+        WHERE [{uk_col}] IS NOT NULL
+        GROUP BY [{uk_col}]
+        HAVING COUNT(*) > 1
+    )
+    BEGIN
+        PRINT 'Error: Duplicate values found in {table_name}.{uk_col}. Cannot create unique constraint.';
+        THROW 51000, 'Duplicate values in unique key column', 1;
+    END
+    
+    -- Add unique constraint
+    IF NOT EXISTS (SELECT * FROM sys.key_constraints WHERE name = 'UQ_{table_name}_{uk_col}')
+        ALTER TABLE [{table_name}] ADD CONSTRAINT [UQ_{table_name}_{uk_col}] UNIQUE ([{uk_col}]);
+END TRY
+BEGIN CATCH
+    PRINT 'Error setting unique constraint on {table_name}: ' + ERROR_MESSAGE();
+END CATCH
+"""
+        sql_statements.append(sql)
+    
+    return sql_statements
+
+def execute_sql(db_config, sql):
+    """Execute a SQL statement."""
+    try:
+        conn_str = f"DRIVER={{ODBC Driver 17 for SQL Server}};SERVER={db_config['server']};DATABASE={db_config['database']};UID={db_config['username']};PWD={db_config['password']}"
+        conn = pyodbc.connect(conn_str)
+        cursor = conn.cursor()
+        cursor.execute(sql)
+        conn.commit()
+        cursor.close()
+        conn.close()
+        return True
+    except pyodbc.Error as err:
+        print(f"SQL Error: {err}")
+        return False
+    except Exception as e:
+        print(f"Unexpected error: {str(e)}")
+        return False
+
+def table_exists(db_config, table_name):
+    """Check if a table exists in the database."""
+    try:
+        conn_str = f"DRIVER={{ODBC Driver 17 for SQL Server}};SERVER={db_config['server']};DATABASE={db_config['database']};UID={db_config['username']};PWD={db_config['password']}"
+        conn = pyodbc.connect(conn_str)
+        cursor = conn.cursor()
+        
+        cursor.execute(f"SELECT 1 FROM INFORMATION_SCHEMA.TABLES WHERE TABLE_NAME = '{table_name.lower()}'")
+        result = cursor.fetchone()
+        
+        cursor.close()
+        conn.close()
+        
+        return result is not None
+    except pyodbc.Error as err:
+        print(f"Error checking if table exists: {err}")
+        return False
+
+def load_skip_list():
+    """Load the list of already processed files from JSON."""
+    if os.path.exists(SKIP_FILE_PATH):
+        with open(SKIP_FILE_PATH, 'r') as f:
+            return set(json.load(f))
+    return set()
+
+def load_skip_config(config_file_path):
+    """Load files marked as SKIP from a configuration CSV file, handling case and whitespace issues."""
+    skip_files = set()
+    try:
+        config_df = pd.read_csv(config_file_path)
+        if 'File' not in config_df.columns or 'Status' not in config_df.columns:
+            print(f"Error: The configuration file {config_file_path} must contain 'File' and 'Status' columns.")
+            return skip_files
+        
+        # Convert 'Status' to uppercase, strip whitespace, and filter files marked as 'SKIP'
+        skip_files = set(config_df[config_df['Status'].str.upper().str.strip() == 'SKIP']['File'].str.strip())
+        print(f"Loaded {len(skip_files)} files marked as 'SKIP' from configuration.")
+    except Exception as e:
+        print(f"Error loading skip configuration from {config_file_path}: {e}")
+    
+    return skip_files
+
+def update_skip_list(skip_list):
+    """Update the skip list JSON file with newly processed files."""
+    with open(SKIP_FILE_PATH, 'w') as f:
+        json.dump(list(skip_list), f)
+
+def log_error(file_name, error_details):
+    """Log the error details to the error log file."""
+    with open(ERROR_LOG_PATH, 'a') as log_file:
+        log_file.write(f"Error processing file: {file_name}\n")
+        log_file.write(f"{error_details}\n\n")
+
+def sanitize_value(value):
+    """Clean up value for SQL insertion."""
+    if value is None:
+        return "NULL"
+    elif isinstance(value, str):
+        # Do replacements outside of the f-string
+        escaped_value = value.replace('\x00', '').replace("'", "''")
+        # Then use the result in the f-string
+        return f"N'{escaped_value}'"
+    elif isinstance(value, bytes):
+        # Handle bytes by decoding and then sanitizing
+        try:
+            text = value.decode('utf-8', errors='replace')
+            escaped_text = text.replace('\x00', '').replace("'", "''")
+            return f"N'{escaped_text}'"
+        except:
+            # If decoding fails, convert to hex representation
+            return f"0x{value.hex()}"
+    elif isinstance(value, bool):
+        return "1" if value else "0"
+    elif isinstance(value, (int, float)):
+        return str(value)
+    else:
+        # For any other types, convert to string and sanitize
+        str_value = str(value)
+        escaped_value = str_value.replace('\x00', '').replace("'", "''")
+        return f"N'{escaped_value}'"
+
+def generate_insert_scripts(dbf_folder, output_dir='dbf_folder', batch_size=100000, max_memory_mb=4096):
+    """
+    Generate SQL INSERT statements from DBF files and write them to SQL files.
+    For large files, creates multiple files with specified batch size (default 100k) rows per file.
+    """
+    ensure_output_directory(output_dir)
+    
+    print(f"Generating INSERT statement files ({batch_size} rows per file)...")
+    
+    # Get list of DBF files
+    dbf_files = [f for f in os.listdir(dbf_folder) if f.lower().endswith('.dbf')]
+    total_files = 0
+    
+    for dbf_file in dbf_files:
+        # Process each DBF file
+        dbf_path = os.path.join(dbf_folder, dbf_file)
+        table_name = os.path.splitext(os.path.basename(dbf_path))[0].lower()
+        
+        try:
+            # Open the DBF file
+            dbf = DBF(dbf_path, encoding='utf-8', char_decode_errors='replace',
+                       parserclass=CustomFieldParser, ignore_missing_memofile=True)
+            
+            total_records = len(dbf)
+            if total_records == 0:
+                print(f"Skipping {dbf_file} - no records")
+                continue
+                
+            print(f"Processing {dbf_file}: {total_records} records")
+            
+            # Get column names
+            columns = [field.name.lower() for field in dbf.fields]
+            columns_str = ', '.join(f'[{col}]' for col in columns)
+            
+            # Process in batches without loading entire file at once
+            file_counter = 1
+            processed_records = 0
+            
+            for i in range(0, total_records, batch_size):
+                check_memory_usage(max_memory_mb)
+                
+                # Extract just the batch we need
+                batch_end = min(i + batch_size, total_records)
+                batch_records = list(itertools.islice(dbf, i, batch_end))
+                batch_size_actual = len(batch_records)
+                
+                # Start a new file for this batch
+                output_file = os.path.join(output_dir, f"{table_name}_{file_counter}.sql")
+                
+                with open(output_file, 'w', encoding='utf-8') as f:
+                    # Add header info
+                    f.write(f"-- INSERT script for {table_name} (batch {file_counter})\n")
+                    f.write(f"-- Records: {batch_size_actual}\n\n")
+                    
+                    # Write each insert statement
+                    for record in batch_records:
+                        values = []
+                        for col in columns:
+                            val = record.get(col)
+                            values.append(sanitize_value(val))
+                        
+                        values_str = ', '.join(values)
+                        f.write(f"INSERT INTO [{table_name}] ({columns_str}) VALUES ({values_str});\n")
+                
+                processed_records += batch_size_actual
+                print(f"  Created {output_file} with {batch_size_actual} records ({processed_records}/{total_records} total)")
+                
+                file_counter += 1
+                total_files += 1
+                
+                # Explicitly free memory
+                del batch_records
+                gc.collect()
+                
+        except Exception as e:
+            print(f"Error processing {dbf_file}: {e}")
+            continue
+    
+    print(f"Generated {total_files} SQL insert files in {output_dir}")
+
+def create_sql_scripts(dbf_folder, output_dir='dbf_folder', analyze_keys=False, batch_size=100000, 
+                       max_memory_mb=4096, skip_large=False, skip_keys=False):
+    """Generate SQL scripts for table creation, constraints, and data loading."""
+    
+    # Ensure output directory exists
+    ensure_output_directory(output_dir)
+    
+    # Get all DBF files
+    dbf_files = [f for f in os.listdir(dbf_folder) if f.lower().endswith('.dbf')]
+    dbf_files_dict = {os.path.splitext(f)[0].lower(): os.path.join(dbf_folder, f) for f in dbf_files}
+    
+    print(f"Found {len(dbf_files)} DBF files to process")
+    
+    # Step 1: Generate table creation scripts
+    table_creation_script = os.path.join(output_dir, "01_create_tables.sql")
+    with open(table_creation_script, 'w') as f:
+        f.write("-- SQL Server table creation script\n\n")
+        for dbf_file in dbf_files:
+            full_path = os.path.join(dbf_folder, dbf_file)
+            table_name = os.path.splitext(dbf_file)[0].lower()
+            print(f"Generating creation script for {table_name}...")
+            dbf_table = DBF(full_path, encoding='utf-8', char_decode_errors='replace',
+                           parserclass=CustomFieldParser, ignore_missing_memofile=True)
+            create_table_sql = generate_create_table_sql(dbf_table, table_name)
+            f.write(f"IF NOT EXISTS (SELECT * FROM sys.tables WHERE name = '{table_name}')\nBEGIN\n")
+            f.write(create_table_sql)
+            f.write("END\nGO\n\n")
+            
+            # Free memory after each table
+            del dbf_table
+            gc.collect()
+            check_memory_usage(max_memory_mb)
+    
+    print(f"Table creation script generated: {table_creation_script}")
+    
+    # Step 2: Generate constraint scripts if requested
+    if analyze_keys and not skip_keys:
+        print("Analyzing tables for key relationships...")
+        foreign_keys, primary_keys_by_table, unique_keys_by_table = infer_foreign_keys(
+            dbf_files_dict, 
+            max_memory_mb=max_memory_mb,
+            skip_large=skip_large,
+            skip_keys=skip_keys
+        )
+        
+        constraints_script = os.path.join(output_dir, "02_add_constraints.sql")
+        with open(constraints_script, 'w') as f:
+            f.write("-- SQL Server constraint creation script\n\n")
+            
+            # Generate PRIMARY KEY constraints
+            f.write("-- PRIMARY KEY CONSTRAINTS\n")
+            for table_name in sorted(dbf_files_dict.keys()):
+                pks = primary_keys_by_table.get(table_name, [])
+                if pks:
+                    f.write(f"-- Primary Key constraint for table [{table_name}]\n")
+                    pk_sql = generate_pk_constraint_sql(table_name, pks)
+                    if pk_sql:
+                        f.write(pk_sql + "\nGO\n\n")
+            
+            # Generate UNIQUE constraints
+            f.write("-- UNIQUE CONSTRAINTS\n")
+            for table_name in sorted(dbf_files_dict.keys()):
+                pks = primary_keys_by_table.get(table_name, [])
+                uks = [col for col in unique_keys_by_table.get(table_name, []) if col not in pks]
+                if uks:
+                    f.write(f"-- Unique constraints for table [{table_name}]\n")
+                    uk_sqls = generate_uk_constraint_sql(table_name, uks, pks)
+                    for sql in uk_sqls:
+                        f.write(sql + "\nGO\n\n")
+            
+            # Generate FOREIGN KEY constraints
+            f.write("-- FOREIGN KEY CONSTRAINTS\n")
+            for table_name in sorted(dbf_files_dict.keys()):
+                fks = foreign_keys.get(table_name, [])
+                if fks:
+                    f.write(f"-- Foreign Key constraints for table [{table_name}]\n")
+                    for fk_col, parent_table, parent_col in fks:
+                        fk_sql = f"""
+IF NOT EXISTS (SELECT * FROM sys.foreign_keys WHERE name = 'FK_{table_name}_{fk_col}')
+BEGIN
+    ALTER TABLE [{table_name}] WITH NOCHECK ADD CONSTRAINT [FK_{table_name}_{fk_col}]
+        FOREIGN KEY ([{fk_col}]) REFERENCES [{parent_table}]([{parent_col}]);
+    PRINT 'Created FK constraint FK_{table_name}_{fk_col} (not trusted)';
+END
+GO"""
+                        f.write(fk_sql + "\n\n")
+        
+        print(f"Constraint script generated: {constraints_script}")
+    
+    # Step 3: Generate insert scripts
+    generate_insert_scripts(dbf_folder, output_dir, batch_size, max_memory_mb)
+    
+    print(f"SQL script generation complete. Files are in {output_dir} directory.")
+
+def get_table_column_count(db_config, table_name):
+    try:
+        conn_str = f"DRIVER={{ODBC Driver 17 for SQL Server}};SERVER={db_config['server']};DATABASE={db_config['database']};UID={db_config['username']};PWD={db_config['password']}"
+        conn = pyodbc.connect(conn_str)
+        cursor = conn.cursor()
+        
+        cursor.execute(f"SELECT COUNT(*) FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME = '{table_name}'")
+        column_count = cursor.fetchone()[0]
+        
+        cursor.close()
+        conn.close()
+        
+        return column_count
+    except pyodbc.Error as err:
+        print(f"Error getting column count: {err}")
+        return None
+
+def get_table_row_count(db_config, table_name):
+    try:
+        conn_str = f"DRIVER={{ODBC Driver 17 for SQL Server}};SERVER={db_config['server']};DATABASE={db_config['database']};UID={db_config['username']};PWD={db_config['password']}"
+        conn = pyodbc.connect(conn_str)
+        cursor = conn.cursor()
+        
+        cursor.execute(f"SELECT COUNT(*) FROM [{table_name}]")
+        row_count = cursor.fetchone()[0]
+        
+        cursor.close()
+        conn.close()
+        
+        return row_count
+    except pyodbc.Error as err:
+        print(f"Error getting row count: {err}")
+        return None
+
+def create_table(db_config, create_table_sql, table_name):
+    try:
+        conn_str = f"DRIVER={{ODBC Driver 17 for SQL Server}};SERVER={db_config['server']};DATABASE={db_config['database']};UID={db_config['username']};PWD={db_config['password']}"
+        conn = pyodbc.connect(conn_str)
+        cursor = conn.cursor()
+        
+        cursor.execute(create_table_sql)
+        conn.commit()
+        
+        cursor.close()
+        conn.close()
+        
+        print("Table created successfully.")
+    except pyodbc.Error as err:
+        print(f"Error creating table: {err}")
+
+def clear_table(db_config, table_name):
+    try:
+        conn_str = f"DRIVER={{ODBC Driver 17 for SQL Server}};SERVER={db_config['server']};DATABASE={db_config['database']};UID={db_config['username']};PWD={db_config['password']}"
+        conn = pyodbc.connect(conn_str)
+        cursor = conn.cursor()
+        
+        cursor.execute(f"TRUNCATE TABLE [{table_name}]")
+        conn.commit()
+        
+        cursor.close()
+        conn.close()
+        
+        print("Table cleared successfully.")
+    except pyodbc.Error as err:
+        print(f"Error clearing table: {err}")
+
+def insert_records(db_config, dbf_table, table_name, batch_size=500, max_retries=3, max_memory_mb=4096):
+    total_records = len(dbf_table)
+    print(f"Total records to insert: {total_records}")
+    
+    field_names_set = set()
+    field_mappings = []
+    
+    for field in dbf_table.fields:
+        original_field_name = field.name.strip()
+        field_name = original_field_name.replace(' ', '_')
+        
+        counter = 1
+        while field_name in field_names_set:
+            field_name = f"{field_name}_{counter}"
+            counter += 1
+        
+        field_names_set.add(field_name)
+        field_mappings.append((original_field_name, field_name))
+    
+    columns = ', '.join([f'[{adjusted_field_name}]' for _, adjusted_field_name in field_mappings])
+    placeholders = ', '.join(['?'] * len(field_mappings))
+    insert_sql = f"INSERT INTO [{table_name}] ({columns}) VALUES ({placeholders})"
+    
+    records_inserted = 0
+    retries = 0
+    records_list = list(dbf_table)
+    
+    with tqdm(total=total_records, desc=f"Inserting records into {table_name}", unit='record') as pbar:
+        while records_inserted < total_records:
+            check_memory_usage(max_memory_mb)
+            try:
+                conn_str = f"DRIVER={{ODBC Driver 17 for SQL Server}};SERVER={db_config['server']};DATABASE={db_config['database']};UID={db_config['username']};PWD={db_config['password']}"
+                conn = pyodbc.connect(conn_str, timeout=max_retries * 10) # Set connection timeout
+                cursor = conn.cursor()
+                cursor.fast_executemany = True  # Enable fast batch processing
+                
+                start_index = records_inserted
+                end_index = min(records_inserted + batch_size, total_records)
+                batch_records = records_list[start_index:end_index]
+                
+                data_to_insert = []
+                for record in batch_records:
+                    values = []
+                    for original_field_name, adjusted_field_name in field_mappings:
+                        value = record.get(original_field_name, None)
+                        if isinstance(value, bytes):
+                            value = value.decode('utf-8', errors='replace')
+                        value = sanitize_value(value)
+                        values.append(value)
+                    data_to_insert.append(values)
+                
+                cursor.executemany(insert_sql, data_to_insert)
+                conn.commit()
+                
+                records_inserted += len(data_to_insert)
+                pbar.update(len(data_to_insert))
+                
+                cursor.close()
+                conn.close()
+                
+                # Free memory
+                del batch_records
+                del data_to_insert
+                gc.collect()
+                
+                retries = 0 # Reset retries after a successful batch
+            
+            except pyodbc.Error as err:
+                error_message = f"SQL Server Error inserting records in {table_name}: {err}"
+                log_error(table_name, error_message)
+                print(f"An error occurred while inserting records into {table_name}. Check {ERROR_LOG_PATH} for details.")
+                break # Skip to the next file
+            
+            except Exception as e:
+                error_message = f"Unexpected Error in {table_name}: {traceback.format_exc()}"
+                log_error(table_name, error_message)
+                print(f"An unexpected error occurred while processing {table_name}. Check {ERROR_LOG_PATH} for details.")
+                break # Skip to the next file
+    
+    if records_inserted == total_records:
+        print(f"Data inserted successfully. Total records inserted: {records_inserted}")
+    else:
+        print(f"Data insertion incomplete. Records inserted: {records_inserted} out of {total_records}")
+
+def main():
+    """Main function to parse arguments and run the script."""
+    # Make ERROR_LOG_PATH accessible for modification
+    global ERROR_LOG_PATH
+    
+    parser = argparse.ArgumentParser(description='Convert DBF files to SQL Server tables.')
+    parser.add_argument('dbf_folder', help='Folder path containing DBF files')
+    parser.add_argument('--config', help='Path to database configuration JSON file')
+    parser.add_argument('--batch-size', type=int, default=500, help='Batch size for inserting records')
+    parser.add_argument('--mode', choices=['execute', 'script'], default='execute',
+                      help='Whether to execute SQL commands directly or create SQL script files')
+    parser.add_argument('--output', default='dbf_folder', help='Output directory for SQL scripts')
+    parser.add_argument('--analyze-keys', action='store_true', help='Analyze and display key relationships')
+    parser.add_argument('--config-csv', help='Path to configuration CSV file with Skip/Include status for files')
+    parser.add_argument('--error-log', help=f'Path to error log file (default: {ERROR_LOG_PATH})')
+    parser.add_argument('--max-memory', type=int, default=4096, 
+                       help='Maximum memory usage in MB (default: 4096)')
+    parser.add_argument('--skip-keys', action='store_true',
+                       help='Skip key analysis entirely for all tables')
+    parser.add_argument('--skip-large-tables', action='store_true',
+                       help='Skip constraint analysis for tables over 1 million rows')
+    parser.add_argument('--max-retries', type=int, default=3, 
+                       help='Max DB retries (default:3)')
+    
+    args = parser.parse_args()
+    
+    # Set memory limit for the process
+    print(f"Memory limit set to {args.max_memory} MB")
+    
+    # Assign custom error log path if provided
+    if args.error_log:
+        ERROR_LOG_PATH = args.error_log
+    
+    # Handle database configuration
+    db_config = None
+    if args.config:
+        try:
+            with open(args.config, 'r') as f:
+                db_config = json.load(f)
+        except Exception as e:
+            print(f"Error loading database configuration: {e}")
+            return 1
+    else:
+        # Try to load from default location
+        try:
+            with open(DB_CONFIG_FILE, 'r') as f:
+                db_config = json.load(f)
+        except Exception as e:
+            if args.mode == 'execute':
+                print(f"Error loading database configuration: {e}")
+                return 1
+    
+    # Process based on mode
+    if args.mode == 'script':
+        print(f"Generating SQL scripts in {args.output} directory...")
+        if args.analyze_keys:
+            print("Key analysis enabled, will generate constraint scripts.")
+            if args.skip_keys:
+                print("--skip-keys option will override key analysis!")
+        
+        create_sql_scripts(
+            dbf_folder=args.dbf_folder, 
+            output_dir=args.output, 
+            analyze_keys=args.analyze_keys, 
+            batch_size=args.batch_size, 
+            max_memory_mb=args.max_memory,
+            skip_large=args.skip_large_tables,
+            skip_keys=args.skip_keys
+        )
+        
+        print("SQL script generation complete.")
+        return 0
+    
+    elif args.mode == 'execute':
+        if not db_config:
+            print("Database configuration is required for execute mode.")
+            return 1
+        
+        print(f"Processing DBF files from {args.dbf_folder}...")
+        
+        # Load skip list if using a configuration file
+        skip_list = set()
+        if args.config_csv:
+            skip_list = load_skip_config(args.config_csv)
+        else:
+            skip_list = load_skip_list()
+        
+        # Get all DBF files
+        dbf_files = [f for f in os.listdir(args.dbf_folder) if f.lower().endswith('.dbf')]
+        
+        # First, analyze keys if requested (do this once for all tables)
+        foreign_keys = {}
+        primary_keys_by_table = {}
+        unique_keys_by_table = {}
+        
+        if args.analyze_keys and not args.skip_keys:
+            print("Analyzing tables for key relationships...")
+            foreign_keys, primary_keys_by_table, unique_keys_by_table = infer_foreign_keys(
+                {os.path.splitext(f)[0]: os.path.join(args.dbf_folder, f) for f in dbf_files},
+                max_memory_mb=args.max_memory,
+                skip_large=args.skip_large_tables,
+                skip_keys=args.skip_keys
+            )
+            print("Key analysis complete.")
+        
+        # Step 1: Create all tables first
+        created_tables = []
+        print("\nSTEP 1: Creating all tables...")
+        for dbf_file in dbf_files:
+            if dbf_file in skip_list:
+                print(f"Skipping {dbf_file} (in skip list)")
+                continue
+                
+            table_name = os.path.splitext(dbf_file)[0].lower()
+            print(f"Processing table creation for {dbf_file}...")
+            
+            try:
+                full_path = os.path.join(args.dbf_folder, dbf_file)
+                dbf_table = DBF(full_path, encoding='utf-8', char_decode_errors='replace',
+                              parserclass=CustomFieldParser, ignore_missing_memofile=True)
+                
+                if not table_exists(db_config, table_name):
+                    create_table_sql = generate_create_table_sql(dbf_table, table_name)
+                    create_table(db_config, create_table_sql, table_name)
+                    print(f"Created table: {table_name}")
+                    created_tables.append(table_name)
+                else:
+                    print(f"Table {table_name} already exists.")
+                    db_column_count = get_table_column_count(db_config, table_name)
+                    if db_column_count != len(dbf_table.fields):
+                        print(f"Warning: Column count mismatch. DBF: {len(dbf_table.fields)}, Database: {db_column_count}")
+                    
+                    # Add to list of tables for constraint processing if it exists
+                    created_tables.append(table_name)
+                
+                # Free memory
+                del dbf_table
+                gc.collect()
+                check_memory_usage(args.max_memory)
+                
+            except Exception as e:
+                error_details = traceback.format_exc()
+                log_error(dbf_file, error_details)
+                print(f"Error creating table for {dbf_file}: {e}")
+                print(f"See {ERROR_LOG_PATH} for details.")
+        
+        # Step 2: Add constraints to empty tables if keys were analyzed
+        processed_count = 0
+        if args.analyze_keys and not args.skip_keys and created_tables:
+            print("\nSTEP 2: Adding constraints to tables...")
+            for table_name in created_tables:
+                print(f"Adding constraints to {table_name}...")
+                try:
+                    # Add primary key constraint
+                    pk_columns = primary_keys_by_table.get(table_name, [])
+                    if pk_columns:
+                        pk_sql = generate_pk_constraint_sql(table_name, pk_columns)
+                        if pk_sql and execute_sql(db_config, pk_sql):
+                            print(f"  Added primary key constraint to {table_name}")
+                    
+                    # Add unique key constraints
+                    uk_columns = unique_keys_by_table.get(table_name, [])
+                    uk_sql_list = generate_uk_constraint_sql(table_name, uk_columns, pk_columns)
+                    for uk_sql in uk_sql_list:
+                        if execute_sql(db_config, uk_sql):
+                            print(f"  Added unique constraint to {table_name}")
+                except Exception as e:
+                    error_details = traceback.format_exc()
+                    log_error(f"{table_name}_constraints", error_details)
+                    print(f"Error adding constraints to {table_name}: {e}")
+                    print(f"See {ERROR_LOG_PATH} for details.")
+        
+        # Step 3: Add data to tables
+        print("\nSTEP 3: Loading data into tables...")
+        for dbf_file in dbf_files:
+            if dbf_file in skip_list:
+                print(f"Skipping {dbf_file} data loading (in skip list)")
+                continue
+            
+            table_name = os.path.splitext(dbf_file)[0].lower()
+            if table_name not in created_tables:
+                print(f"Skipping {dbf_file} data loading (table not created)")
+                continue
+            
+            print(f"\nLoading data for {dbf_file}...")
+            try:
+                full_path = os.path.join(args.dbf_folder, dbf_file)
+                dbf_table = DBF(full_path, encoding='utf-8', char_decode_errors='replace',
+                              parserclass=CustomFieldParser, ignore_missing_memofile=True)
+                
+                # Clear the table if it has data
+                row_count = get_table_row_count(db_config, table_name)
+                if row_count and row_count > 0:
+                    print(f"Table contains {row_count} records. Clearing table...")
+                    clear_table(db_config, table_name)
+                
+                # Insert data
+                insert_records(
+                    db_config, 
+                    dbf_table, 
+                    table_name, 
+                    args.batch_size, 
+                    args.max_retries, 
+                    args.max_memory
+                )
+                
+                processed_count += 1
+                
+                # Update skip list
+                skip_list.add(dbf_file)
+                update_skip_list(skip_list)
+                
+                # Free memory
+                del dbf_table
+                gc.collect()
+                check_memory_usage(args.max_memory)
+                
+            except Exception as e:
+                error_details = traceback.format_exc()
+                log_error(dbf_file, error_details)
+                print(f"Error loading data for {dbf_file}: {e}")
+                print(f"See {ERROR_LOG_PATH} for details.")
+        
+        print(f"\nProcessing complete. {processed_count} files processed successfully.")
+        
+        # Final skip list handling
+        if processed_count > 0:
+            clear = input("Clear skip list? (y/n): ").lower().strip()
+            if clear == 'y':
+                skip_list.clear()
+                update_skip_list(skip_list)
+                print("Skip list cleared.")
+    
+    return 0
+
+if __name__ == "__main__":
+    sys.exit(main())

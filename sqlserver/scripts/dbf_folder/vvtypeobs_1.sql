@@ -1,0 +1,24 @@
+-- INSERT script for vvtypeobs (batch 1)
+-- Records: 21
+
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeobs] ([vvtype], [descr], [acoltype], [vvuk], [vv1tab], [vvparsourc], [vvchild], [cnt], [roword], [wholesql], [comment], [errcnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);

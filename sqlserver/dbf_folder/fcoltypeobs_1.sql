@@ -1,0 +1,24 @@
+-- INSERT script for fcoltypeobs (batch 1)
+-- Records: 21
+
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [fcoltypeobs] ([fcoltype], [fcoltypeo], [descr], [cnt], [pct], [comment], [emptyval], [vvemptysw], [uniqval], [vvreq], [inuk], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);

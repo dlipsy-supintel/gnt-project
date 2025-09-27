@@ -1,0 +1,47 @@
+-- INSERT script for vvtypeacoltypefiluk (batch 1)
+-- Records: 44
+
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtypeacoltypefiluk] ([vvtype], [filuk], [acoltype], [fckeytyp], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL);

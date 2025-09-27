@@ -1,0 +1,43 @@
+-- INSERT script for presaordif (batch 1)
+-- Records: 40
+
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [presaordif] ([presaordif], [pstem1], [pstem3], [msvtyp], [cnt], [descr], [roword], [msvstemiw]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);

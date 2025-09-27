@@ -1,0 +1,1237 @@
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'ACFPAIR   ', N'Js   ', 107, 1, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'ACFPAIR   ', N'LV   ', 116, 2, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'ACFPAIR   ', N'Lb   ', 117, 3, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'ACFPAIR   ', N'OP   ', 114, 4, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'ACFPAIR   ', N'OV   ', 113, 5, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'ACFPAIR   ', N'Os   ', 115, 6, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'ACFPAIR   ', N'RV   ', 106, 7, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'ACFPAIR   ', N'SV   ', 111, 8, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'ACFPAIR   ', N'TP   ', 118, 9, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'ACFPAIR   ', N'VV   ', 112, 10, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'ACFPAIR   ', N'Zs   ', 119, 11, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'ACFPAIR   ', N'ii   ', 46, 12, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'CLASS     ', N'A    ', 81, 13, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'CLASS     ', N'B    ', 83, 14, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'CLASS     ', N'C    ', 86, 15, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'CLASS     ', N'I    ', 84, 16, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'CLASS     ', N'J    ', 82, 17, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'CLASS     ', N'M    ', 77, 18, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'CLASS     ', N'N    ', 78, 19, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'CLASS     ', N'O    ', 79, 20, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'CLASS     ', N'P    ', 76, 21, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'CLASS     ', N'T    ', 85, 22, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'CLASS     ', N'f    ', 89, 23, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'CLASS     ', N'n    ', 90, 24, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'CLASS     ', N'o    ', 80, 25, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'CLASS     ', N'p    ', 91, 26, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'DFUNC     ', N'B    ', 35, 27, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'DFUNC     ', N'C    ', 36, 28, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'DFUNC     ', N'J    ', 34, 29, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'DFUNC     ', N'S    ', 33, 30, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'DFUNC     ', N'i    ', 32, 31, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'BF   ', 61, 32, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'BP   ', 58, 33, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'BV   ', 57, 34, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'Bb   ', 59, 35, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'Bc   ', 60, 36, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'Bj   ', 56, 37, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'Bs   ', 55, 38, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'CF   ', 67, 39, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'CP   ', 65, 40, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'CV   ', 64, 41, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'Cb   ', 66, 42, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'Cj   ', 63, 43, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'Cs   ', 62, 44, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'JF   ', 54, 45, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'JV   ', 53, 46, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'Js   ', 52, 47, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'SF   ', 51, 48, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'SP   ', 49, 49, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'SV   ', 48, 50, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'Sb   ', 50, 51, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'Ss   ', 47, 52, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'FPAIR     ', N'ii   ', 46, 53, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GRAMCLAS  ', N'A    ', 110, 54, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GRAMCLAS  ', N'M    ', 97, 55, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GRAMCLAS  ', N'P    ', 96, 56, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GRAMCLAS  ', N'T    ', 100, 57, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'A    ', 28, 58, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'ALSEV', 150, 59, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'APP  ', 137, 60, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'APPB ', 162, 61, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'B    ', 166, 62, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'BART ', 147, 63, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'BC   ', 153, 64, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'BCC  ', 152, 65, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'BOTH ', 630, 66, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'BP   ', 160, 67, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'BSUBS', 154, 68, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'Bb   ', 161, 69, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'Bj   ', 159, 70, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'Bs   ', 164, 71, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'CCMPL', 133, 72, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'CIR  ', 143, 73, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'DATOB', 126, 74, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'DD   ', 121, 75, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'DO   ', 120, 76, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'EPEX ', 138, 77, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'EVER ', 158, 78, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'FC   ', 124, 79, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'GCM  ', 130, 80, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'GEN  ', 136, 81, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'GENOB', 129, 82, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'GNABS', 145, 83, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'GO   ', 127, 84, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'ID   ', 122, 85, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'IFRAG', 142, 86, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'IMCLA', 141, 87, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'IO   ', 125, 88, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'JAPOS', 29, 89, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'JARTX', 636, 90, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'JORG ', 31, 91, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'JPPOS', 27, 92, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'K    ', 624, 93, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'MEN  ', 151, 94, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'NB   ', 156, 95, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'NC   ', 123, 96, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'NECB ', 149, 97, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'NEG  ', 148, 98, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'NPEND', 139, 99, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'OCB  ', 146, 100, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'OCJ  ', 509, 101, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'OCS  ', 132, 102, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'OP   ', 128, 103, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'OPN  ', 118, 104, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'Os   ', 115, 105, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'PAREN', 144, 106, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'PCJN ', 510, 107, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'PCS  ', 131, 108, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'SSMOD', 165, 109, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'SUBJ ', 111, 110, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'TCLF ', 140, 111, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'THAN ', 163, 112, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'THC  ', 135, 113, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'VOC  ', 112, 114, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'WC   ', 134, 115, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'WSC  ', 155, 116, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL      ', N'WST  ', 157, 117, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'A    ', 28, 118, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'CCONJ', 103, 119, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'JANAR', 30, 120, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'JART ', 637, 121, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'LV   ', 116, 122, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'Lb   ', 117, 123, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'MCONJ', 105, 124, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'Os   ', 115, 125, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'PCJE ', 25, 126, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'PCJN ', 26, 127, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'SCONJ', 104, 128, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'SUBJ ', 111, 129, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'VOC  ', 112, 130, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'Zs   ', 119, 131, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'GREL1     ', N'ii   ', 46, 132, N' ');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCAT     ', N'B    ', 73, 133, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCAT     ', N'C    ', 74, 134, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCAT     ', N'J    ', 72, 135, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCAT     ', N'P    ', 69, 136, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCAT     ', N'S    ', 71, 137, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCAT     ', N'V    ', 68, 138, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCLASS   ', N'A    ', 81, 139, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCLASS   ', N'B    ', 83, 140, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCLASS   ', N'C    ', 86, 141, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCLASS   ', N'I    ', 84, 142, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCLASS   ', N'J    ', 82, 143, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCLASS   ', N'M    ', 77, 144, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCLASS   ', N'N    ', 78, 145, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCLASS   ', N'O    ', 79, 146, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCLASS   ', N'P    ', 76, 147, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCLASS   ', N'T    ', 85, 148, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCLASS   ', N'V    ', 75, 149, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'LXCLASS   ', N'o    ', 80, 150, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'NOMCLASS  ', N'B    ', 98, 151, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'NOMCLASS  ', N'C    ', 102, 152, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'NOMCLASS  ', N'N    ', 87, 153, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'NOMCLASS  ', N'O    ', 109, 154, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'NOMCLASS  ', N'P    ', 95, 155, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'NOMCLASS  ', N'V    ', 94, 156, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'1    ', 10, 157, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'2    ', 11, 158, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'4    ', 2, 159, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'5    ', 15, 160, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'=    ', 21, 161, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'A    ', 5, 162, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'B    ', 14, 163, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'C    ', 17, 164, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'I    ', 6, 165, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'J    ', 13, 166, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'N    ', 12, 167, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'O    ', 3, 168, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'R    ', 9, 169, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'S    ', 8, 170, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'V    ', 7, 171, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'a    ', 4, 172, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'g    ', 16, 173, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'i    ', 1, 174, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'o    ', 19, 175, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N'p    ', 20, 176, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'PNSJUST   ', N't    ', 18, 177, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPHFUNC  ', N'F    ', 39, 178, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPHFUNC  ', N'P    ', 41, 179, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPHFUNC  ', N'V    ', 40, 180, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPHFUNC  ', N'b    ', 44, 181, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPHFUNC  ', N'c    ', 45, 182, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPHFUNC  ', N'i    ', 38, 183, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPHFUNC  ', N'j    ', 43, 184, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPHFUNC  ', N's    ', 42, 185, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'A    ', 527, 186, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ABLAT', 431, 187, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ABLO ', 447, 188, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'AC   ', 531, 189, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ADVRS', 371, 190, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'AGEN ', 276, 191, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'AGNTC', 448, 192, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'AGNTD', 419, 193, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ALSB ', 489, 194, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ALSF ', 410, 195, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ALSJ ', 338, 196, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ALSP ', 474, 197, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ALSS ', 324, 198, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ALSTE', 412, 199, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ALSV ', 411, 200, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APP  ', 279, 201, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APP2 ', 287, 202, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPB ', 501, 203, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPD ', 283, 204, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPF ', 296, 205, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPIN', 302, 206, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPNN', 288, 207, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPNO', 298, 208, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPNP', 621, 209, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPO ', 285, 210, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPOO', 295, 211, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPOP', 284, 212, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPOR', 303, 213, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPP ', 481, 214, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPPR', 286, 215, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPR ', 282, 216, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPTA', 281, 217, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPTM', 290, 218, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPTS', 291, 219, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'APPTU', 289, 220, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'AQ   ', 532, 221, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ART  ', 530, 222, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ART2 ', 528, 223, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ART2S', 280, 224, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ARTI ', 529, 225, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'B    ', 358, 226, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BA   ', 399, 227, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BACC ', 426, 228, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BACCA', 422, 229, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BACCJ', 416, 230, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BACCO', 418, 231, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BAJ  ', 442, 232, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BAPP ', 325, 233, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BBB  ', 495, 234, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BBD  ', 493, 235, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BBJA ', 500, 236, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BBJD ', 494, 237, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BBNEG', 487, 238, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BBP  ', 483, 239, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BCCJ ', 340, 240, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BCCP ', 476, 241, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BCCS ', 327, 242, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BCCV ', 414, 243, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BCJ  ', 341, 244, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BCP  ', 477, 245, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BCS  ', 328, 246, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BCV  ', 415, 247, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BDE  ', 497, 248, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BEACH', 443, 249, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BEI  ', 367, 250, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BFJ  ', 350, 251, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BFNEG', 406, 252, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BFO  ', 353, 253, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BIMPR', 374, 254, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BJ   ', 349, 255, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BJA  ', 351, 256, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BJD  ', 352, 257, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BJJAC', 354, 258, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BJNEG', 335, 259, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BJNOM', 425, 260, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BKAQA', 369, 261, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BKAQN', 372, 262, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BN   ', 332, 263, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BNJ  ', 342, 264, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BNJAC', 343, 265, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BNNOM', 449, 266, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BOTHB', 635, 267, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BOTHJ', 632, 268, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BOTHP', 634, 269, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BOTHS', 631, 270, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BOTHV', 633, 271, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BP   ', 480, 272, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BP2IO', 363, 273, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BPABS', 387, 274, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BPIO ', 359, 275, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BPN  ', 333, 276, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BPNEG', 470, 277, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BVN  ', 330, 278, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'BVN1 ', 334, 279, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'C2FAC', 375, 280, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CACC ', 434, 281, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CACCA', 430, 282, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CACCF', 373, 283, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CACCO', 436, 284, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CALL ', 217, 285, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CALLJ', 247, 286, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CALLN', 223, 287, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CALLP', 252, 288, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CALNJ', 250, 289, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CAUSL', 437, 290, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CBNEG', 404, 291, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CCMPL', 214, 292, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CEBP ', 482, 293, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CEBV ', 376, 294, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CGDAT', 432, 295, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CIR  ', 379, 296, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CIRA ', 383, 297, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CIRCR', 384, 298, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CIRD ', 388, 299, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CIRE ', 380, 300, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CIREP', 389, 301, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CIRN ', 381, 302, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CIROB', 382, 303, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CIRPT', 386, 304, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'CMB  ', 364, 305, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DATJJ', 205, 306, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DATN ', 319, 307, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DATOB', 200, 308, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DATOP', 365, 309, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DATOS', 206, 310, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DD   ', 183, 311, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DO   ', 173, 312, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DO1  ', 176, 313, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DO2  ', 179, 314, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DOAID', 177, 315, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DOEPX', 181, 316, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DOIDN', 186, 317, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DOP  ', 174, 318, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DOSID', 180, 319, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DOSUN', 175, 320, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DPRN1', 390, 321, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'DPRN2', 392, 322, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EMPHP', 484, 323, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EPEX ', 293, 324, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EPEX1', 304, 325, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EPEXB', 305, 326, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EPEXN', 306, 327, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EPEXP', 307, 328, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EPEXQ', 300, 329, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EPEXR', 301, 330, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EPEXS', 294, 331, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EPXIA', 308, 332, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EPXO ', 292, 333, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EVERB', 492, 334, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EVERK', 503, 335, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EVERO', 348, 336, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EVERP', 479, 337, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'EXTNT', 441, 338, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'FCN  ', 193, 339, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'FCQ  ', 194, 340, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'FILLA', 444, 341, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'FILLD', 435, 342, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'FILLG', 423, 343, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'FILLP', 450, 344, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'FINAO', 385, 345, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GCMPB', 212, 346, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GCMPF', 213, 347, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GCMPR', 211, 348, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GCMPV', 433, 349, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GEN  ', 260, 350, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GEN0 ', 266, 351, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GEN1 ', 264, 352, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GEN1J', 275, 353, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GEN2 ', 259, 354, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GEN2I', 299, 355, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GEN2N', 268, 356, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GEN2P', 271, 357, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GEN3 ', 270, 358, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GENB ', 209, 359, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GENI ', 297, 360, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GENJ ', 208, 361, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GENJP', 210, 362, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GENPR', 278, 363, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GNABS', 396, 364, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'GO   ', 201, 365, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'I    ', 361, 366, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ID   ', 184, 367, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'IDAG ', 622, 368, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'IDN  ', 185, 369, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'IDNA ', 187, 370, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'IFRAG', 168, 371, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'IMCLA', 167, 372, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'INTRJ', 394, 373, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'IO   ', 195, 374, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'IOA  ', 198, 375, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'IOE  ', 196, 376, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'IOEA ', 199, 377, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'IOVN ', 318, 378, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ISCLA', 169, 379, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ISWBY', 377, 380, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J    ', 589, 381, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J1   ', 533, 382, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J1N  ', 611, 383, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J1O  ', 541, 384, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J1P  ', 536, 385, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J2   ', 534, 386, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J2N  ', 538, 387, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J2P  ', 535, 388, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J2PAR', 539, 389, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J2PE ', 606, 390, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J2PN ', 537, 391, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J2PPP', 540, 392, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J3   ', 594, 393, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J3N  ', 603, 394, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J3O  ', 604, 395, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J3OP ', 598, 396, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J3OPN', 614, 397, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J3P  ', 593, 398, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J3PN ', 599, 399, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'J4   ', 615, 400, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JANP ', 600, 401, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JAX  ', 525, 402, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JGEN ', 595, 403, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JNREL', 616, 404, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JOPOA', 576, 405, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JOPOU', 610, 406, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JOREL', 607, 407, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JORP ', 597, 408, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JP   ', 591, 409, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JPA  ', 577, 410, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JPAX ', 523, 411, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JPPAX', 521, 412, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JPPO1', 572, 413, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JPPO2', 573, 414, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JPPOX', 524, 415, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JPRAN', 608, 416, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JPREP', 592, 417, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JPRPA', 575, 418, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JPRPX', 522, 419, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JPRPY', 580, 420, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JR   ', 590, 421, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JRA  ', 574, 422, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JRAN ', 601, 423, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JRAX ', 526, 424, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JRF  ', 613, 425, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JRIN ', 609, 426, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JRO  ', 596, 427, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JROD ', 602, 428, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JRPRA', 579, 429, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JRPRP', 617, 430, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'JW   ', 605, 431, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'KB   ', 629, 432, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'KJ   ', 626, 433, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'KP   ', 628, 434, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'KS   ', 625, 435, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'KV   ', 627, 436, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'LOCE ', 429, 437, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'LOCG ', 451, 438, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'LOCGO', 438, 439, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'LOCO ', 445, 440, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'MANNR', 420, 441, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'MCONJ', 504, 442, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'MDEST', 197, 443, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'MEANS', 417, 444, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'MENID', 368, 445, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'MENJ ', 339, 446, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'MENP ', 475, 447, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'MENS ', 326, 448, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'MENV ', 413, 449, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'MOROV', 172, 450, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NACCB', 405, 451, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NAMLN', 310, 452, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NAMLP', 485, 453, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NAMLY', 331, 454, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NBB  ', 490, 455, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NBJ  ', 345, 456, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NBJW ', 346, 457, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NBVD ', 466, 458, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NBVG ', 465, 459, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NBVM ', 462, 460, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NBVP ', 463, 461, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NBVW ', 464, 462, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NCA  ', 192, 463, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NCI  ', 189, 464, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NCONJ', 506, 465, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NCS  ', 190, 466, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NCT  ', 191, 467, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NEBB ', 486, 468, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NEBP ', 471, 469, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NEBV ', 407, 470, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NECBB', 488, 471, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NECBJ', 337, 472, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NECBP', 473, 473, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NECBS', 323, 474, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NECBV', 409, 475, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NEG  ', 401, 476, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NEGB ', 403, 477, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NEGCV', 408, 478, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NGCBJ', 336, 479, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NGCBP', 472, 480, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NGCBS', 322, 481, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NO   ', 170, 482, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NOTTO', 395, 483, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NPEND', 312, 484, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'NPNDO', 313, 485, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OATH ', 207, 486, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OATHN', 446, 487, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OC   ', 232, 488, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OCALA', 234, 489, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OCALL', 233, 490, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OCALN', 235, 491, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OCALV', 236, 492, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OCB  ', 397, 493, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OCG  ', 237, 494, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OCJ  ', 256, 495, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OCJP ', 255, 496, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OCJPG', 257, 497, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'ONOM ', 320, 498, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OP   ', 202, 499, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OP2  ', 203, 500, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OPI  ', 204, 501, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OPN  ', 118, 502, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'OTHRW', 370, 503, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PAJ  ', 584, 504, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PAJC ', 248, 505, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PAJP ', 587, 506, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PAREN', 391, 507, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PARNP', 393, 508, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PARTC', 245, 509, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PAS  ', 221, 510, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PCJP ', 585, 511, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PCJPC', 251, 512, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PCJPV', 253, 513, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PCONJ', 508, 514, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PCSP ', 218, 515, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PCSPP', 227, 516, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PCSPV', 224, 517, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PERFN', 188, 518, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PERIF', 583, 519, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PG   ', 220, 520, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PGP  ', 229, 521, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNIJ ', 586, 522, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNIJC', 254, 523, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNIS ', 225, 524, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNJ  ', 582, 525, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNJC ', 246, 526, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNJCP', 244, 527, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNJP ', 588, 528, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNJV ', 243, 529, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNJVP', 249, 530, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNS  ', 215, 531, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNSA ', 216, 532, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNSC ', 226, 533, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNSM ', 230, 534, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNSP ', 228, 535, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNSPA', 219, 536, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNSV ', 222, 537, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PNSVD', 231, 538, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'POPR0', 262, 539, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'POPR1', 263, 540, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'POPR2', 258, 541, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'POPRE', 274, 542, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'POPRN', 269, 543, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'POPRO', 261, 544, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PRICE', 439, 545, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PRINJ', 378, 546, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PROTA', 360, 547, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PROTS', 366, 548, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'PRTVG', 182, 549, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'QCONJ', 507, 550, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'QNEG ', 402, 551, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'RETOB', 178, 552, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'RPEND', 311, 553, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'RPNDB', 498, 554, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'RPNDN', 314, 555, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'SBACC', 321, 556, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'SCONJ', 505, 557, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'SUBJ ', 511, 558, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'SUBJA', 512, 559, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'SUBJD', 514, 560, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'SUBJE', 517, 561, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'SUBJG', 513, 562, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'SUBJN', 520, 563, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'SUBJO', 516, 564, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'SUBJP', 518, 565, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'SUBJT', 519, 566, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'SUBJV', 515, 567, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'T    ', 362, 568, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'TCLF2', 316, 569, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'TCLFP', 317, 570, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'TCLFT', 315, 571, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'TEBB ', 496, 572, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'THANB', 502, 573, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'THANF', 469, 574, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'THANJ', 356, 575, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'THANP', 357, 576, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'THC  ', 240, 577, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'THCBF', 242, 578, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'THCN ', 241, 579, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'THF  ', 499, 580, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'THFJ ', 355, 581, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'TITLE', 171, 582, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'TMPA ', 421, 583, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'TMPBA', 400, 584, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'TMPBD', 398, 585, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'TMPD ', 452, 586, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'TMPDA', 424, 587, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'TMPDO', 440, 588, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'TMPG ', 427, 589, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'TMPGO', 428, 590, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'VOC  ', 619, 591, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'VOCN ', 620, 592, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WC   ', 238, 593, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WCP  ', 239, 594, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSBJ ', 344, 595, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSJ  ', 618, 596, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSJA ', 581, 597, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSPTC', 455, 598, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSPTP', 458, 599, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSTB ', 491, 600, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSTJ ', 347, 601, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSTP ', 478, 602, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSTS ', 329, 603, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSTV ', 467, 604, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSTVE', 468, 605, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSVE ', 453, 606, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSVEA', 460, 607, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSVEN', 461, 608, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSVN ', 454, 609, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSVO ', 456, 610, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSVP ', 457, 611, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'REPORT    ', N'WSVPN', 459, 612, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'TCLASS    ', N'B    ', 99, 613, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'TCLASS    ', N'I    ', 101, 614, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'TCLASS    ', N'J    ', 108, 615, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'TCLASS    ', N'N    ', 88, 616, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'TISJUST   ', N'E    ', 23, 617, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'TISJUST   ', N'S    ', 24, 618, N'G');
+
+INSERT INTO [tocfcolgramtag] ([COLNAM], [VAL1], [GRAMTAG], [PRK1TOCGT], [GRAMTAG1]) VALUES (N'TISJUST   ', N'T    ', 22, 619, N'G');

@@ -1,0 +1,42 @@
+-- INSERT script for refid (batch 2)
+-- Records: 39
+
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);
+INSERT INTO [refid] ([refid], [exhaustv]) VALUES (NULL, NULL);

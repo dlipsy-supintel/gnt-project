@@ -1,0 +1,3 @@
+INSERT INTO [gnttag_xref] ([GNTTAG], [GNTNUM], [PRK1GTXR]) VALUES (N'1', 146773, 1);
+
+INSERT INTO [gnttag_xref] ([GNTTAG], [GNTNUM], [PRK1GTXR]) VALUES (N'1', 146780, 2);

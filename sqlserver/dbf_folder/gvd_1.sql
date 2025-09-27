@@ -1,0 +1,40 @@
+-- INSERT script for gvd (batch 1)
+-- Records: 37
+
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gvd] ([gvd], [grel], [verbtype], [disclem], [cnt], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);

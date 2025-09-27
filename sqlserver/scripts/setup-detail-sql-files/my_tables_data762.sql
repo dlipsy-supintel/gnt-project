@@ -1,0 +1,215 @@
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'WF', N'N', N'F', 3, 0, N'WFNF', N'WFF', 1);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1O', N'O', N'M', 4935, 0, N'1OOM', N'1OM', 2);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1O', N'O', N'F', 464, 0, N'1OOF', N'1OF', 3);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1O', N'O', N'N', 221, 0, N'1OON', N'1ON', 4);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1O', N'o', N'M', 1777, 0, N'1OoM', N'1OM', 5);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1O', N'o', N'F', 667, 0, N'1OoF', N'1OF', 6);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1O', N'o', N'N', 1386, 0, N'1OoN', N'1ON', 7);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1O', N'A', N'M', 6322, 0, N'1OAM', N'1OM', 8);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1O', N'A', N'F', 4390, 0, N'1OAF', N'1OF', 9);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1O', N'A', N'N', 3980, 0, N'1OAN', N'1ON', 10);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1J', N'p', N'M', 1267, 0, N'1JpM', N'1JM', 11);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1J', N'p', N'F', 233, 0, N'1JpF', N'1JF', 12);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1J', N'p', N'N', 273, 0, N'1JpN', N'1JN', 13);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1J', N'N', N'F', 2618, 0, N'1JNF', N'1JF', 14);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1J', N'o', N'M', 224, 0, N'1JoM', N'1JM', 15);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1J', N'o', N'F', 10, 0, N'1JoF', N'1JF', 16);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1J', N'o', N'N', 99, 0, N'1JoN', N'1JN', 17);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1J', N'J', N'M', 1068, 0, N'1JJM', N'1JM', 18);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1J', N'J', N'F', 583, 0, N'1JJF', N'1JF', 19);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1J', N'J', N'N', 866, 0, N'1JJN', N'1JN', 20);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1H', N'A', N'M', 4051, 0, N'1HAM', N'1HM', 21);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1H', N'A', N'F', 1131, 0, N'1HAF', N'1HF', 22);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1A', N'N', N'F', 3111, 0, N'1ANF', N'1AF', 23);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1A', N'o', N'M', 79, 0, N'1AoM', N'1AM', 24);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1A', N'o', N'F', 45, 0, N'1AoF', N'1AF', 25);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1A', N'o', N'N', 27, 0, N'1AoN', N'1AN', 26);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1A', N'J', N'M', 1094, 0, N'1AJM', N'1AM', 27);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1A', N'J', N'F', 364, 0, N'1AJF', N'1AF', 28);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1A', N'J', N'N', 541, 0, N'1AJN', N'1AN', 29);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1T', N'N', N'M', 1075, 0, N'1TNM', N'1TM', 30);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1X', N'N', N'F', 449, 0, N'1XNF', N'1XF', 31);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1S', N'N', N'F', 364, 0, N'1SNF', N'1SF', 32);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1N', N'N', N'M', 116, 0, N'1NNM', N'1NM', 33);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1D', N'J', N'M', 6, 0, N'1DJM', N'1DM', 34);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1D', N'J', N'F', 3, 0, N'1DJF', N'1DF', 35);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1D', N'J', N'N', 10, 0, N'1DJN', N'1DN', 36);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1C', N'J', N'M', 2, 0, N'1CJM', N'1CM', 37);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1C', N'J', N'F', 10, 0, N'1CJF', N'1CF', 38);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'1C', N'J', N'N', 6, 0, N'1CJN', N'1CN', 39);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'2M', N'N', N'M', 8950, 0, N'2MNM', N'2MM', 40);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'2M', N'N', N'F', 363, 0, N'2MNF', N'2MF', 41);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'2N', N'N', N'N', 1890, 0, N'2NNN', N'2NN', 42);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'2J', N'J', N'M', 542, 0, N'2JJM', N'2JM', 43);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'2J', N'J', N'F', 245, 0, N'2JJF', N'2JF', 44);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'2J', N'J', N'N', 232, 0, N'2JJN', N'2JN', 45);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'2V', N'N', N'N', 1, 0, N'2VNN', N'2VN', 46);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O3', N'p', N'M', 4180, 0, N'O3pM', N'O3M', 47);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O3', N'p', N'F', 356, 0, N'O3pF', N'O3F', 48);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O3', N'p', N'N', 235, 0, N'O3pN', N'O3N', 49);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O3', N'J', N'M', 598, 0, N'O3JM', N'O3M', 50);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O3', N'J', N'F', 230, 0, N'O3JF', N'O3F', 51);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O3', N'J', N'N', 455, 0, N'O3JN', N'O3N', 52);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'OM', N'N', N'M', 1436, 0, N'OMNM', N'OMM', 53);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'OM', N'N', N'F', 1257, 0, N'OMNF', N'OMF', 54);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'ON', N'N', N'N', 2011, 0, N'ONNN', N'ONN', 55);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O ', N'o', N'M', 562, 0, N'O oM', N'O M', 56);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O ', N'o', N'F', 62, 0, N'O oF', N'O F', 57);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O ', N'o', N'N', 469, 0, N'O oN', N'O N', 58);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O ', N'J', N'M', 115, 0, N'O JM', N'O M', 59);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O ', N'J', N'F', 68, 0, N'O JF', N'O F', 60);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O ', N'J', N'N', 104, 0, N'O JN', N'O N', 61);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O1', N'p', N'M', 141, 0, N'O1pM', N'O1M', 62);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O1', N'p', N'F', 10, 0, N'O1pF', N'O1F', 63);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O1', N'p', N'N', 25, 0, N'O1pN', N'O1N', 64);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O1', N'J', N'M', 348, 0, N'O1JM', N'O1M', 65);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O1', N'J', N'F', 97, 0, N'O1JF', N'O1F', 66);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O1', N'J', N'N', 225, 0, N'O1JN', N'O1N', 67);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'OU', N'N', N'M', 64, 0, N'OUNM', N'OUM', 68);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'OU', N'N', N'F', 22, 0, N'OUNF', N'OUF', 69);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'OB', N'J', N'M', 38, 0, N'OBJM', N'OBM', 70);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'OB', N'J', N'N', 18, 0, N'OBJN', N'OBN', 71);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O4', N'J', N'M', 2, 0, N'O4JM', N'O4M', 72);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'O4', N'J', N'F', 1, 0, N'O4JF', N'O4F', 73);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'WI', N'N', N'M', 14, 0, N'WINM', N'WIM', 74);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'WI', N'N', N'F', 1283, 0, N'WINF', N'WIF', 75);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'WK', N'N', N'M', 420, 0, N'WKNM', N'WKM', 76);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'WU', N'J', N'M', 129, 0, N'WUJM', N'WUM', 77);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'WU', N'J', N'F', 26, 0, N'WUJF', N'WUF', 78);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'WU', N'J', N'N', 62, 0, N'WUJN', N'WUN', 79);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'WR', N'N', N'F', 53, 0, N'WRNF', N'WRF', 80);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'WJ', N'N', N'N', 5, 0, N'WJNN', N'WJN', 81);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'WP', N'N', N'M', 4, 0, N'WPNM', N'WPM', 82);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'UO', N'N', N'N', 647, 0, N'UONN', N'UON', 83);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'UM', N'N', N'M', 2, 0, N'UMNM', N'UMM', 84);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'UM', N'J', N'M', 151, 0, N'UMJM', N'UMM', 85);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'UM', N'J', N'F', 59, 0, N'UMJF', N'UMF', 86);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'UM', N'J', N'N', 33, 0, N'UMJN', N'UMN', 87);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'UE', N'N', N'N', 72, 0, N'UENN', N'UEN', 88);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'UA', N'N', N'N', 3, 0, N'UANN', N'UAN', 89);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'UW', N'N', N'F', 1, 0, N'UWNF', N'UWF', 90);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'NU', N'N', N'M', 918, 0, N'NUNM', N'NUM', 91);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'NA', N'N', N'M', 226, 0, N'NANM', N'NAM', 92);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'NJ', N'N', N'M', 54, 0, N'NJNM', N'NJM', 93);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'NW', N'N', N'M', 10, 0, N'NWNM', N'NWM', 94);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'NI', N'N', N'M', 3, 0, N'NINM', N'NIM', 95);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'P ', N'O', N' ', 4981, 0, N'P O ', N'P  ', 96);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'P1', N'O', N' ', 424, 0, N'P1O ', N'P1 ', 97);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'P2', N'O', N' ', 174, 0, N'P2O ', N'P2 ', 98);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'IN', N'J', N'M', 248, 0, N'INJM', N'INM', 99);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'IN', N'J', N'F', 129, 0, N'INJF', N'INF', 100);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'IN', N'J', N'N', 102, 0, N'INJN', N'INN', 101);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'II', N'N', N'M', 560, 0, N'IINM', N'IIM', 102);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'II', N'N', N'F', 192, 0, N'IINF', N'IIF', 103);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'II', N'N', N'N', 8, 0, N'IINN', N'IIN', 104);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'IA', N'N', N'M', 20, 0, N'IANM', N'IAM', 105);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'IA', N'N', N'F', 26, 0, N'IANF', N'IAF', 106);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'IA', N'N', N'N', 43, 0, N'IANN', N'IAN', 107);
+
+INSERT INTO [subdecl3g_classgend] ([SUBDECL3G], [CLASS], [GEND], [CNT], [PCT], [SUBDECLCG], [SUBDECL3GN], [ROWORD3]) VALUES (N'H ', N'N', N'N', 1, 0, N'H NN', N'H N', 108);

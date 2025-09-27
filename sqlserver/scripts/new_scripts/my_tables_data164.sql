@@ -1,0 +1,1 @@
+INSERT INTO [policyidea] ([DESCR], [COMMENT], [PRK1POLID]) VALUES (N'merge class=M under class=B as in Thrax                                         ', N'See the section titled "add internal hfunc=P/V for class=NJB"', 1);

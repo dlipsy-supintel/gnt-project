@@ -1,0 +1,1 @@
+INSERT INTO [scrfilter2] ([ACFPAIR], [GREL], [REPORT], [SEMFUNC], [LEMMA], [DFUNC], [CLASS], [LXCLASS], [LXCAT]) VALUES (N'  ', N'     ', N'     ', N'     ', N'                          ', N' ', N' ', N' ', N' ');

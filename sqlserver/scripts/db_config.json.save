@@ -1,0 +1,7 @@
+{
+    "user": "SA",
+    "password": "",
+    "host": "153.92.214.155",
+    "port": 5432,
+    "database": "gnt"
+}

@@ -1,0 +1,45 @@
+-- INSERT script for gntscope (batch 1)
+-- Records: 42
+
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [gntscope] ([gntscope], [descr], [comment], [roword], [cnt], [pct], [gntscosql1], [gntscosql2], [nobuild]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);

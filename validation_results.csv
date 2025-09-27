@@ -1,0 +1,769 @@
+Table 'abbrev' missing columns: ABBREV
+Table 'abbrev' missing columns: ABBRDESCR
+Table 'acchain' missing columns: ACCHAIN
+Table 'accrul' missing columns: ACCRUL
+Table 'accrul2' missing columns: ACCRUL2
+Table 'accrul2' missing columns: ACCRUL2ORD
+Table 'accsect' missing columns: ACCSECT
+Table 'acdfunc' missing columns: ACDFUNC
+Table 'acfpair' missing columns: ACFPAIR
+Table 'acfpair' missing columns: ACDFUNC   FPAIR
+Table 'acfpair' missing columns: ACDFUNC   REPHFUNC
+Table 'adjcomp' missing columns: ADJCOMP
+Table 'adjtyp' missing columns: ADJTYP
+Table 'advtype' missing columns: ADVTYPE
+Table 'anclin' missing columns: ANCLIN
+Table 'anclins' missing columns: ANCLIN    ANCPAIR
+Table 'anclins' missing columns: ANCLIN    FKEY1COL
+Table 'anclins' missing columns: PRK1ANCLIN
+Table 'ancpivot' missing columns: FILNAM
+Table 'aphmtyp' missing columns: APHMTYP
+Table 'aphmtyppos' missing columns: APHMTYPPOS
+Table 'aphmtyppos' missing columns: ASMPOS    APHMTYP
+Table 'aphtyp' missing columns: APHTYP
+Table 'aphtyp' missing columns: APHMPOSSTRAPHMTYPSTR
+Table 'artic' missing columns: ARTIC
+Table 'artic' missing columns: ADESCR
+Table 'articular' missing columns: ARTICULAR
+Table 'articular' missing columns: ART       ARTP
+Table 'attrscale' missing columns: ATTRSCALE
+Table 'attrscale' missing columns: ATSDESCR
+Table 'attrsjust' missing columns: ATTRSJUST
+Table 'augment' missing columns: AUG1      AUG2
+Table 'augment' missing columns: AUG1
+Table 'augment' missing columns: UK1AUG
+Table 'augtrunk' missing columns: PPMLEMMA  TRUNK     AUG       MART
+Table 'augtrunk' missing columns: UK1AUGT
+Table 'augtrunk' missing columns: MLEMMA    MART      PPART     AUG
+Table 'bitrans_reports' missing columns: REPORT    BTREPORT
+Table 'bitrans_reports' missing columns: PRK1BTR
+Table 'bkchap' missing columns: BKCHAP
+Table 'bkchapvers' missing columns: BKCHAPVERS
+Table 'book' missing columns: BOOK
+Table 'book' missing columns: BK
+Table 'book' missing columns: BKNAME
+Table 'book' missing columns: BKABBREV1
+Table 'book' missing columns: BKABBREV2
+Table 'btermindet' missing columns: BTERMINDET
+Table 'btermindet' missing columns: SUBDECL   BTYPE     NUMB      CASE      BACKEXCEP TERMEXCEP
+Table 'btype' missing columns: BTYPE
+Table 'btype2' missing columns: BTYPE2
+Table 'btype2' missing columns: BTYPE     BACKDOMAINBACKEXCEP
+Table 'btypesubdecl3g' missing columns: BTYPE     SUBDECL3G
+Table 'btypesubdecl3g' missing columns: UK1BTYPDCL
+Table 'callset' missing columns: CALLSET
+Table 'carap' missing columns: GNTNUM
+Table 'case' missing columns: CASE
+Table 'case' missing columns: CASENAME
+Table 'casedernum' missing columns: CASEDERNUM
+Table 'casedernum' missing columns: CASEDESCR
+Table 'casexcep' missing columns: CASEXCEP
+Table 'ccfcc' missing columns: CC
+Table 'ccnext' missing columns: CC
+Table 'cconstp' missing columns: CCONSTP
+Table 'cconstp' missing columns: CONST     CONSTP
+Table 'chiefpp' missing columns: LEMMA     PLEMMA
+Table 'chiefpp' missing columns: PRK1CHPP
+Table 'cjug' missing columns: CJUG
+Table 'cjug' missing columns: CJUGDESCR
+Table 'cjug_termin' missing columns: CJUG      PARS7     TERMEXCEP
+Table 'cjug_termin' missing columns: CJUG      PARS7
+Table 'cjug_termin' missing columns: UK1CJUGT
+Table 'class' missing columns: CLASS
+Table 'class' missing columns: CLASSNAME
+Table 'class' missing columns: LXCLASS   MOODS
+Table 'class' missing columns: CLASSTRUC
+Table 'class' missing columns: CLASPHRNAM
+Table 'classes' missing columns: CLASSES
+Table 'claurep' missing columns: CLAUREP
+Table 'claurep' missing columns: CLAUSTYP  REPORT
+Table 'claustyp' missing columns: CLAUSTYP
+Table 'clitic' missing columns: CLITIC
+Table 'cls' missing columns: CLS
+Table 'cnsthier' missing columns: CNSTROW   CNSTROW2
+Table 'cnsthier' missing columns: CNSTROW   CNSTRORD
+Table 'cnsthier' missing columns: PRK1CNSTRH
+Table 'cnstidea' missing columns: DESCR
+Table 'cnstidea' missing columns: PRK1CNSTI
+Table 'cnstlem' missing columns: CNSTNUM   CNSTPART  LEMMA
+Table 'cnstlem' missing columns: PRK1CNSTL
+Table 'cnstmast' missing columns: CNSTNUM
+Table 'cnstoutlin' missing columns: ORDFACTOR
+Table 'cnstpart' missing columns: CNSTPART
+Table 'cnstpart5' missing columns: CNSTGRP   GNTNUM    CNSTNUM
+Table 'cnstpart5' missing columns: PRK1CNST5
+Table 'cnstpmast' missing columns: CNSTNUM   CNSTPART
+Table 'cnstpmast' missing columns: CNSTNUM   ROWORDIN
+Table 'cnstpmast' missing columns: UK1CNSTP
+Table 'cnstpmast' missing columns: CNSTNUM   CNSTORD
+Table 'cnstpreport' missing columns: CNSTNUM   CNSTPART  REPORT
+Table 'cnstpreport' missing columns: PRK1CNSTR
+Table 'cnstpreport2' missing columns: CNSTNUM   CNSTPART  REPORT
+Table 'cnstpreport2' missing columns: PRK1CNSTR2
+Table 'cnstrows' missing columns: CNSTROW
+Table 'cnstrow_cnstnum' missing columns: CNSTROW   CNSTNUM
+Table 'cnstrow_cnstnum' missing columns: PRK1CNSTRO
+Table 'cnstrules' missing columns: CNSTRULE
+Table 'cnstrules' missing columns: CNSTNUM
+Table 'cnsttriggr' missing columns: CNSTTRIGGR
+Table 'cnt' missing columns: INTOFIL
+Table 'codes' missing columns: COLNAM    CODE
+Table 'codes' missing columns: COLNAM    DESCR100
+Table 'codes' missing columns: PRK1CODES
+Table 'codes' missing columns: COLNAM    VALORD
+Table 'codpol' missing columns: CODPOLNUM
+Table 'codpol' missing columns: CORD
+Table 'codpol' missing columns: POLDESCR
+Table 'codpol' missing columns: HCODPOLNUMCORDNUM
+Table 'codpolsqlnum' missing columns: CODPOLNUM SQLNUM
+Table 'codpolsqlnum' missing columns: PRK1CPOLSQ
+Table 'colnam' missing columns: COLNAM
+Table 'colnam' missing columns: LONGNAME
+Table 'coltyp2' missing columns: COLTYP2
+Table 'comparsup' missing columns: COMPARSUP
+Table 'conjtyp' missing columns: CONJTYP
+Table 'conjtyp' missing columns: CONJFUNCS
+Table 'conjunct' missing columns: GNTNUM
+Table 'const' missing columns: CONST
+Table 'constpgntnum' missing columns: CONST     CONSTGRP  GNTNUM
+Table 'constpgntnum' missing columns: PRK1CONST
+Table 'consttyp' missing columns: CONSTTYP
+Table 'consttypp' missing columns: CONSTTYPP
+Table 'consttypp' missing columns: CONSTTYP  CONSTP
+Table 'consttypp' missing columns: PARTDESCR
+Table 'corelev' missing columns: CORELEV
+Table 'correl_3verb_classif' missing columns: MSVSTEMIW PRESAORDIFMSCJUG
+Table 'correl_3verb_classif' missing columns: PRK1C3VC
+Table 'corresp' missing columns: GNTNUM    SUBGNTNUM
+Table 'corresp' missing columns: PRK1CORSP
+Table 'corresp' missing columns: SUBGNTNUM
+Table 'curmode' missing columns: CURMODE
+Table 'ddattrib' missing columns: ACCCLASS
+Table 'decl' missing columns: DECL
+Table 'decl' missing columns: DDESCR
+Table 'dfunc' missing columns: DFUNC
+Table 'dfunc' missing columns: DFUNCNAM
+Table 'dfunc' missing columns: DSTRUCNAME
+Table 'dfunc' missing columns: DSTRUCODE
+Table 'dhcfunc' missing columns: DHCFUNC
+Table 'dhcfunc' missing columns: SYNTAGNAM
+Table 'diacrit6' missing columns: DIACRIT6
+Table 'diacrit6' missing columns: FGACC     GCACCPOS  UPPER     GCELISION GCACCPOS2 GCCRASIS
+Table 'diacrit_xref' missing columns: FGACC     GCACCPOS  CAP       GCACCPOS2 GCELISION ISUBPOS   ISUBPOS2  DIAERPOS  BREATHER
+Table 'diacrit_xref' missing columns: ACCENT    ACC1POS   UPPER     ACC2POS   ELISION   IOTASPOS1 IOTASPOS2 DIERPOS   BREATHER
+Table 'diacrit_xref' missing columns: DIACRIT6  DIERPOS   IOTASPOS1 IOTASPOS2 BREATHER
+Table 'diacrit_xref' missing columns: DIACRIT6  DIAERPOS  ISUBPOS   ISUBPOS2  BREATHER
+Table 'diacrit_xref' missing columns: UK1DIAC
+Table 'disc' missing columns: DISCNUM
+Table 'disc' missing columns: DISCEXPRESGNTNUM
+Table 'discstruhd' missing columns: DISCSTRUHD
+Table 'disctyp2' missing columns: DISCTYP2
+Table 'drel' missing columns: DREL
+Table 'drgoals' missing columns: GOAL
+Table 'drgoals' missing columns: GOALNUM
+Table 'dualfkey' missing columns: FILNAM    FK        UKCOLS
+Table 'dualfkey' missing columns: UK1DUALFK
+Table 'dualfkey' missing columns: FKEY1COL  UK1DUALUK
+Table 'dualfkey' missing columns: FILNAM    PFILNAM   UKCOLS
+Table 'dualfkeym' missing columns: FILNAM    FK        UKCOLS    COLNAM
+Table 'dualfkeym' missing columns: PRK12FK
+Table 'dualfkeym' missing columns: UK1DUALFK COLNAM
+Table 'dualuk' missing columns: FILNAM    COLNAM    UKCOLS
+Table 'dualuk' missing columns: UK1UK     UK1UKCOLN
+Table 'dualuk' missing columns: UK1DUALUK
+Table 'dusc' missing columns: DUSC
+Table 'dusc' missing columns: LXCAT     DFUNC
+Table 'ean' missing columns: GNTNUM
+Table 'ebookidea' missing columns: DESCR
+Table 'ebookidea' missing columns: PRK1EBOOK
+Table 'eljust' missing columns: ELJUST
+Table 'enclinktyp' missing columns: ENCLINKTYP
+Table 'epage' missing columns: DESCRIP1  PER
+Table 'epage' missing columns: PRK1EPAGE
+Table 'erel' missing columns: EREL
+Table 'example' missing columns: EXAMPLE
+Table 'example' missing columns: PRK1EXMPL
+Table 'exapproved' missing columns: SQLNUM    GNTNUM
+Table 'exapproved' missing columns: PRK1EXAP
+Table 'exapproved' missing columns: GNTNUM    SQLNUM
+Table 'exrul' missing columns: EXRUL
+Table 'exrul' missing columns: EXRULNAM
+Table 'fcolnam' missing columns: FILNAM    COLNAM
+Table 'fcolnam' missing columns: FCOLNUM
+Table 'fcolnam' missing columns: COLNAM    FILNAM
+Table 'fcolnam' missing columns: CCF
+Table 'fcorganiz' missing columns: FCNUM
+Table 'fcorganizoutlin' missing columns: PRK1FCO
+Table 'fcorganizoutlin' missing columns: ORDFACTOR
+Table 'fgacc' missing columns: FGACC
+Table 'fgclass' missing columns: FGCLASS
+Table 'fgclass' missing columns: LXCAT     PRONOMINALM4CLASS
+Table 'fgclass' missing columns: FGCLASSNAM
+Table 'filnam' missing columns: FILNAM
+Table 'filordtyp' missing columns: FILORDTYP
+Table 'findindx' missing columns: FINDINDX
+Table 'findindx' missing columns: PRK1FNDX
+Table 'fkey1col' missing columns: FKEY1COL
+Table 'fkey1col' missing columns: FCOLNUM
+Table 'fkey1col' missing columns: UK1FKR
+Table 'fkey1col' missing columns: FILNAM    FK
+Table 'fkey1col' missing columns: FILNAM    PFILNAM   FORK
+Table 'fkey1col' missing columns: FILNAM    PFILNAM
+Table 'fkr' missing columns: FILNAM    FK        PFILNAM   PUK
+Table 'fkr' missing columns: UK1FKR
+Table 'fkr' missing columns: FILNAM    FK        FORK2
+Table 'fkr' missing columns: FILNAM    FK        PFILNAM   FKRTYP
+Table 'foxprogreekkey' missing columns: ASCIINUM
+Table 'foxprogreekkey' missing columns: ASCIICHAR
+Table 'foxprogreekkey' missing columns: GREEKKEY
+Table 'foxprogreekkey' missing columns: GREEKNUM
+Table 'fpair' missing columns: FPAIR
+Table 'fpair' missing columns: DFUNC     REPHFUNC
+Table 'fpair' missing columns: RDESCR
+Table 'frclaustyp' missing columns: FRCLAUSTYP
+Table 'gc2' missing columns: SEQ
+Table 'gc2' missing columns: SEQ1
+Table 'gc2' missing columns: WDPUNCNUMO
+Table 'gclet' missing columns: GCLET
+Table 'gclet' missing columns: LETTERNAM
+Table 'gcrul' missing columns: SQLNUM
+Table 'gcrul' missing columns: GCRUL80
+Table 'gend' missing columns: GEND
+Table 'gend' missing columns: GNAME
+Table 'gendexcep' missing columns: GENDEXCEP
+Table 'gnt' missing columns: GNTNUM
+Table 'gnt' missing columns: RN
+Table 'gnt' missing columns: GNTNUM2
+Table 'gnt' missing columns: GNTNUM3
+Table 'gnt' missing columns: IS
+Table 'gnt' missing columns: SEQ
+Table 'gnt' missing columns: UNIT      UNITRN
+Table 'gnt' missing columns: IS        ISRN
+Table 'gnt' missing columns: SENP      HDPTR     SIBRN
+Table 'gnt' missing columns: ISCOMPON  ISRN
+Table 'gntstru' missing columns: COLNAM
+Table 'gntstru' missing columns: COLORD
+Table 'gramclas' missing columns: GRAMCLAS
+Table 'gramclas' missing columns: GCLASSNAME
+Table 'gramcord_chang' missing columns: GNTNUM    GCCHANG
+Table 'gramcord_chang' missing columns: PRK1GCCH
+Table 'gramsourc_critiq' missing columns: ISSUE
+Table 'gramsourc_critiq' missing columns: PRK1ISSU
+Table 'gramsourc_def' missing columns: GTERM
+Table 'gramsourc_def' missing columns: PRK1GSDEF
+Table 'gramsourc_over' missing columns: SOURCE    OVER      UNDER
+Table 'gramsourc_over' missing columns: PRK1GCOV
+Table 'gramtag' missing columns: GRAMTAG
+Table 'gramtaggntnum' missing columns: GRAMTAG   GNTNUM
+Table 'gramtaggntnum' missing columns: GRAMTAG   GNTNUM2
+Table 'gramtaggntnum' missing columns: PRK1GCNUM
+Table 'gramtag_attrib' missing columns: COLNAM
+Table 'grel' missing columns: GREL
+Table 'grel1' missing columns: GREL1
+Table 'halfin' missing columns: HALFIN
+Table 'hcfuncset' missing columns: HCFUNCSET
+Table 'hcfuncset' missing columns: DHCFUNC   NHCFUNC
+Table 'hcusc' missing columns: HCUSC
+Table 'hcusc' missing columns: LXCAT     DHCFUNC   NHCFUNC
+Table 'hgrel' missing columns: HGREL
+Table 'hgrel' missing columns: GREL      ACFPAIR
+Table 'hierpair' missing columns: GNTNUM    SUBGNTNUM
+Table 'hierpair' missing columns: GNTNUM    STRUCRN
+Table 'hierpair' missing columns: GNTNUM
+Table 'hierpair' missing columns: SUBGNTNUM
+Table 'hierpair' missing columns: GNTNUM2   SUBGNTNUM2
+Table 'hierpair' missing columns: SUBGNTNUM
+Table 'hierpair' missing columns: PRK1HIERP
+Table 'hierpair' missing columns: SUBGNTNUM RELRANK
+Table 'hlemrepsem' missing columns: LEMMA     REPORT    SEMFUNC
+Table 'hlemrepsem' missing columns: UK1HLRS
+Table 'husc' missing columns: HUSC
+Table 'husc' missing columns: HLXCAT    REPHFUNC
+Table 'iacctyp' missing columns: IACCTYP
+Table 'iacctypduo' missing columns: IACCTYPDUO
+Table 'iacctypduo' missing columns: IACCTYP   IACCTYP2
+Table 'illustrations' missing columns: ILLUSTRAT
+Table 'illustrations' missing columns: PRK1ILLUS
+Table 'imarker' missing columns: IMARKER
+Table 'imarkerxr' missing columns: IMARKERXR
+Table 'imarkerxr' missing columns: MGNTNUM
+Table 'infl' missing columns: MWORD
+Table 'infl' missing columns: MWORDU
+Table 'inheritcol' missing columns: FILNAM    FK        PCOLNAM
+Table 'inheritcol' missing columns: PRK1INHER
+Table 'inheritcol' missing columns: FKEY1COL  FCOLNUM
+Table 'inheritcol' missing columns: FILNAM    PFILNAM   FORK      PCOLNAM
+Table 'interface' missing columns: INTERFACE
+Table 'interface' missing columns: PRK1IFACE
+Table 'internetdefinitions' missing columns: DESCR
+Table 'internetdefinitions' missing columns: PRK1IDEF
+Table 'intimlev' missing columns: INTIMLEV
+Table 'ipacctypdu' missing columns: IPACCTYPDU
+Table 'ipacctypdu' missing columns: IPACCTYP  IPACCTYP2
+Table 'is' missing columns: IS
+Table 'is' missing columns: HGNTNUM
+Table 'iscompon' missing columns: ISCOMPON
+Table 'iscompon' missing columns: HCGNTNUM
+Table 'isubpos' missing columns: ISUBPOS
+Table 'isubpos' missing columns: NPOS
+Table 'justreas' missing columns: JUSTREAS
+Table 'justreas_xref' missing columns: GNTNUM    JUSTREAS
+Table 'justreas_xref' missing columns: PRK1JUST
+Table 'justtyp' missing columns: JUSTTYP
+Table 'kaigrp' missing columns: KAIGRP
+Table 'kairep' missing columns: KAIREP
+Table 'kernels' missing columns: KGNTNUM
+Table 'larg_altjust' missing columns: MSLEMMA   PPART
+Table 'larg_altjust' missing columns: PRK1LALTJ
+Table 'latclass' missing columns: LATCLASS
+Table 'latclass' missing columns: LATINNAME
+Table 'leedy' missing columns: BKCHAPVERSLEEDY_ISSU
+Table 'leedy' missing columns: PRK1LEED
+Table 'lemgov_opcase' missing columns: LEMMA     LEXART    CASEDER
+Table 'lemgov_opcase' missing columns: LEMMA
+Table 'lemgov_opcase' missing columns: UK1LGOVOP
+Table 'lemma1' missing columns: LEMMA1
+Table 'lemmaid' missing columns: LEMMAID
+Table 'lemma_alias' missing columns: LEMMA2    LEMMA
+Table 'lemma_alias' missing columns: PRK1LEMAL
+Table 'lemma_alias' missing columns: EQUALT    LEMMA2    LEMMA
+Table 'lemrepsem' missing columns: LEMMA     REPORT    SEMFUNC
+Table 'lemrepsem' missing columns: UK1LRS
+Table 'lexart' missing columns: LEXART
+Table 'lexart' missing columns: MWORD
+Table 'lexart' missing columns: LADESCR
+Table 'lexeme' missing columns: LEMMA     LEXART
+Table 'lexeme' missing columns: LEMMA
+Table 'lexeme' missing columns: UK1LEX
+Table 'lexemev' missing columns: LEMMA     LEXART
+Table 'lexemev' missing columns: LEMMA
+Table 'lexemev' missing columns: UK1LEX
+Table 'lexemev' missing columns: SSLEMMA   LEMMA
+Table 'lexemev' missing columns: UK1LEXV
+Table 'logosnaerr' missing columns: GNTNUM
+Table 'logosnaerr' missing columns: BKCHAPVERSWORD
+Table 'logosot' missing columns: BKCHAPVERSDESCRIP
+Table 'logosot' missing columns: PRK1LOGOST
+Table 'lotyp' missing columns: LOTYP
+Table 'lxacfpair' missing columns: LXACFPAIR
+Table 'lxacfpair' missing columns: LXCAT     ACFPAIR
+Table 'lxacfpair' missing columns: LXCAT     ACDFUNC   REPHFUNC
+Table 'lxcat' missing columns: LXCAT
+Table 'lxcat' missing columns: LXCATNAME
+Table 'lxcat' missing columns: CATSTRUNAM
+Table 'lxcat' missing columns: CATSTRUC
+Table 'lxclass' missing columns: LXCLASS
+Table 'lxclass' missing columns: LXCLASSNAM
+Table 'lxclass' missing columns: LXCLASPRNM
+Table 'lxclass' missing columns: LXCLASTRUC
+Table 'lxstructyp' missing columns: LXSTRUCTYP
+Table 'lxstructyp' missing columns: LXCAT     ACFPAIR   DHCFUNC   NHCFUNC
+Table 'lxstructyp' missing columns: HCUSC     ACFPAIR
+Table 'lxsuffix' missing columns: LXSUFFIX
+Table 'm4class' missing columns: M4CLASS
+Table 'maintuk1' missing columns: UK1COLNAM
+Table 'marker' missing columns: MARKER
+Table 'mart' missing columns: MART
+Table 'mctypmood' missing columns: MCTYPMOOD
+Table 'mctypmood' missing columns: MCLAUFTYP MOOD
+Table 'memos' missing columns: MEMONUM
+Table 'mencnst' missing columns: MENCNST
+Table 'mengrp' missing columns: MENGRP
+Table 'mensigned' missing columns: MENSIGNED
+Table 'mjpote' missing columns: GNTNUM
+Table 'mjstructyp' missing columns: MJSTRUCTYP
+Table 'mjstructyp_lxclass' missing columns: ACDFUNC   LXCLASS
+Table 'mjstructyp_lxclass' missing columns: PRK1MJSP
+Table 'mlexeme' missing columns: MLEMMA    MART
+Table 'mlexeme' missing columns: UK1MLEX
+Table 'modrulmod' missing columns: MODRULMOD
+Table 'modrulmod' missing columns: MODPRG
+Table 'mood' missing columns: MOOD
+Table 'mood' missing columns: MDESC
+Table 'moodjust' missing columns: MOODJUST
+Table 'mscjug' missing columns: MSCJUG
+Table 'mscjug' missing columns: MSCJUG6
+Table 'mscjugpprt' missing columns: MSCJUGPPRT
+Table 'mscjugpprt' missing columns: MSCJUG    CJUG
+Table 'mscjug_termin' missing columns: MSCJUG    PARS7     TERMEXCEP
+Table 'mscjug_termin' missing columns: MSCJUG    PARSORD   TERMEXCEP
+Table 'mscjug_termin' missing columns: MSCJUG    PARS7
+Table 'mscjug_termin' missing columns: UK1MSCJUGT
+Table 'mslxdecl_mlxdecl' missing columns: MSLXDECL  MLXDECL
+Table 'mslxdecl_mlxdecl' missing columns: UK1MSLXMLX
+Table 'mslxdecl_mlxdecl' missing columns: MSLXDECL
+Table 'mslxdecl_mlxdecl' missing columns: MLXDECL
+Table 'msmpl' missing columns: MSLEMMA   MART
+Table 'msmpl' missing columns: MSLEMMA
+Table 'msmpl' missing columns: UK1MSMPL
+Table 'msmpl' missing columns: SSLEMMA   MART      LXCLASS   MSTRUNK   MSLXDECL  MSCJUG
+Table 'mstword' missing columns: MSTWORD
+Table 'msvstemiw' missing columns: MSVSTEMIW
+Table 'msvstemtyp' missing columns: MSVSTEMTYP
+Table 'msvtyp' missing columns: MSVTYP
+Table 'msvtyp' missing columns: AORISTTYP SIGMATIC3 MIW
+Table 'multisubcoldef' missing columns: DESCR
+Table 'multisubcoldef' missing columns: PRK1MSCD
+Table 'negmorul' missing columns: NEGMORUL
+Table 'negrel' missing columns: GNTNUM    NEGHD     NEGRELTYP
+Table 'negrel' missing columns: PRK1NEGREL
+Table 'negrel' missing columns: GNTNUM
+Table 'negreltyp' missing columns: NEGRELTYP
+Table 'nomclass' missing columns: NOMCLASS
+Table 'nomclass' missing columns: NOMCLASNAM
+Table 'notes' missing columns: BKCHAPVERSNDESCR
+Table 'notes' missing columns: PRK1NOTES
+Table 'nstreas' missing columns: NSTREAS
+Table 'nuacc_clitirreg' missing columns: GNTNUM
+Table 'nuacirreg' missing columns: NUACIRREG
+Table 'oopath' missing columns: OOPATHNUM
+Table 'oopath' missing columns: OOPATH
+Table 'openoffice_files' missing columns: OOFILNUM
+Table 'openoffice_files' missing columns: OOFILNAM
+Table 'osc' missing columns: OSC
+Table 'osc' missing columns: OSCNAME
+Table 'osrc' missing columns: OSRC
+Table 'otherels' missing columns: GNTNUM    SUBGNTNUM
+Table 'otherels' missing columns: PRK1TRANSV
+Table 'oto_oc' missing columns: BKCHAPVERSOTOFUNC
+Table 'oto_oc' missing columns: PRK1OTO
+Table 'outlab' missing columns: OUTLAB
+Table 'outlev' missing columns: OUTLEVUK
+Table 'outlev' missing columns: OUTLEVORD
+Table 'pars7' missing columns: PARS7
+Table 'pars7' missing columns: PARSORD
+Table 'pars7' missing columns: PARSCLASS PARSREAD
+Table 'pars7' missing columns: PARS7CLASMPARS7TV   PARS7GNPC PARS7PN   PARS7GC
+Table 'pars7' missing columns: TENS      VOIC      MOOD      PERS      NUMB      GEND      CASE
+Table 'pars71' missing columns: PARS71
+Table 'parsedinfl' missing columns: MWORD     PARS7     LEMMA     LEXART
+Table 'parsedinfl' missing columns: PTCMLEMMA MLEMMA
+Table 'parsedinfl' missing columns: MWORD     PARS7
+Table 'parsedinfl' missing columns: MWORD     PARS7     LXCLASS
+Table 'parsedinfl' missing columns: MWORD
+Table 'parsedinfl' missing columns: MWORD     MLEMMA    MART
+Table 'parsedinfl' missing columns: MWORD     SSLEMMA
+Table 'parsedinfl' missing columns: MWORD     PARS7     SSLEMMA   SSART
+Table 'parsedinfl' missing columns: MWORD     MART      PARS7
+Table 'parsedinfl' missing columns: MLEMMA    MART      PARS7
+Table 'parsedinfl' missing columns: SSLEMMA   SSART
+Table 'parsedinfl' missing columns: LEMMA     LEXART
+Table 'parsedinfl' missing columns: MSLEMMA   MART      MSLXDECL
+Table 'parsedinfl' missing columns: MLEMMA    MART
+Table 'parsedinfl' missing columns: PPMSLEMMA SSLEMMA
+Table 'parsedinfl' missing columns: PPMLEMMA  MSLEMMA
+Table 'parsedinfl' missing columns: PTCMSLEMMABTYPE
+Table 'parsedinfl' missing columns: MWORD     PARS7     MLEMMA    MART
+Table 'parsedinfl' missing columns: LEMMA     LEXART    PARS7
+Table 'parsedinfl' missing columns: UK1PI
+Table 'parsedinfl' missing columns: MWORD     PARS7     LEMMA
+Table 'parsedinfl' missing columns: MWORD     PARS7     MSLEMMA   MART      LXPREFIX
+Table 'parsedinfl' missing columns: MWORD     PARS7     SSLEMMA   LEXART    LXPREFIX
+Table 'parstyp' missing columns: PARSTYP
+Table 'parttyp' missing columns: PARTTYP
+Table 'pconjunct' missing columns: GNTNUM
+Table 'period' missing columns: PERIOD
+Table 'phrasename' missing columns: PHRASENAME
+Table 'phrasename' missing columns: PHRASECODE
+Table 'pkaigrp' missing columns: SENP     HDPTR     KAIREP
+Table 'pkaigrp' missing columns: UK1PKG
+Table 'pnsjust' missing columns: PNSJUST
+Table 'policy' missing columns: DESCR
+Table 'policy' missing columns: PRK1POL
+Table 'policyidea' missing columns: DESCR
+Table 'policyidea' missing columns: PRK1POLID
+Table 'positive' missing columns: POSITIVE
+Table 'postcomp' missing columns: POSTCOMP
+Table 'ppmlexeme' missing columns: MSLEMMA   PPMLEMMA
+Table 'ppmlexeme' missing columns: UK1PPSUB
+Table 'ppmlexeme' missing columns: MLEMMA    MART      PPART
+Table 'ppmlexeme' missing columns: PPMLEMMA
+Table 'ppsmpl' missing columns: PPMSLEMMA MSLEMMA
+Table 'ppsmpl' missing columns: MSLEMMA   PPART
+Table 'ppsmpl' missing columns: PPMSLEMMA
+Table 'ppsmpl' missing columns: UK1PPSMPL
+Table 'ppstemtyp' missing columns: PPSTEMTYP
+Table 'ppt' missing columns: PPT
+Table 'ppvstem' missing columns: PPVSTEM
+Table 'prg' missing columns: PRG
+Table 'predpos_lem_adjtyp' missing columns: LEMMA     LEXART    ADJTYP
+Table 'predpos_lem_adjtyp' missing columns: UK1PPLA
+Table 'predtyp' missing columns: PREDTYP
+Table 'predtyp' missing columns: FTHRUORD
+Table 'predtyp' missing columns: PREDDESCR
+Table 'predtyp2' missing columns: PREDTYP2
+Table 'predtyp2' missing columns: LINKV     TRUEPASS  PREDTYP
+Table 'presaordif' missing columns: PRESAORDIF
+Table 'presaordif' missing columns: PSTEM3    PSTEM1
+Table 'presaordifs' missing columns: MSLEMMA   MSLEMMA3
+Table 'presaordifs' missing columns: PPMSLEMMA PPMSLEMMA3
+Table 'presaordifs' missing columns: PRK1PADS
+Table 'proc' missing columns: PROCNAME
+Table 'proc' missing columns: PRK1PROC
+Table 'projects' missing columns: PROJNUM
+Table 'projects' missing columns: PROJECT
+Table 'ptcdomain' missing columns: PTCDOMAIN
+Table 'ptcmlexeme' missing columns: MLEMMA    MART      PTCDOMAIN
+Table 'ptcmlexeme' missing columns: PTCLEMMA  MLEMMA
+Table 'ptcmlexeme' missing columns: UK1PTC
+Table 'ptcmlexeme' missing columns: PTCMLEMMA
+Table 'rcase' missing columns: RCASE
+Table 'ptcsmpl' missing columns: PTCMSLEMMABTYPE
+Table 'ptcsmpl' missing columns: PTCMSLEMMA
+Table 'ptcsmpl' missing columns: PTCMSLEMMACJUG
+Table 'ptcsmpl' missing columns: UK1PTCSMPL
+Table 'punctstr' missing columns: PUNCTSTR
+Table 'qmark' missing columns: QMARK
+Table 'qmarkimarker' missing columns: MGNTNUM
+Table 'qmarkxr' missing columns: QMARKXR
+Table 'qmarkxr' missing columns: MGNTNUM   QMARK
+Table 'qstructyp' missing columns: QSTRUCTYP
+Table 'rcase' missing columns: RCASEDESCR
+Table 'rdt' missing columns: REPORT    RDTID
+Table 'rdt' missing columns: PRK1RDT
+Table 'redefines' missing columns: COLNAM1   COLNAM
+Table 'redefines' missing columns: COLNAM1   BYTEPOS
+Table 'redefines' missing columns: PRK1DEDEF
+Table 'refid' missing columns: REFID
+Table 'refnam' missing columns: LEMID
+Table 'refnam' missing columns: LEMMA     DPHRASE
+Table 'refnam' missing columns: REFID
+Table 'refnam' missing columns: LEMMA     REFID
+Table 'refnam' missing columns: LEMMA     DPTR      DREL
+Table 'refnam' missing columns: GREEKORD  REFID
+Table 'refrel' missing columns: REFREL
+Table 'repdates' missing columns: GNTNUM
+Table 'rephfunc' missing columns: REPHFUNC
+Table 'rephfunc' missing columns: REPHFUNCNM
+Table 'report' missing columns: REPORT
+Table 'reportcc' missing columns: REPORT    HCLASS    CLASS
+Table 'reportcc' missing columns: UK1REPCC
+Table 'reportcnstnum' missing columns: REPORT    CNSTNUM
+Table 'reportcnstnum' missing columns: PRK1RCNST
+Table 'repsemfunc' missing columns: REPORT    SEMFUNC
+Table 'repsemfunc' missing columns: UK1REPSEM
+Table 'rep_decision_tree' missing columns: RDTID
+Table 'root' missing columns: ROOT
+Table 'rrepderx' missing columns: REPORT    COLNAM    SDREPORT
+Table 'rrepderx' missing columns: PRK1REPDX
+Table 'rtree' missing columns: RTREENUM
+Table 'rtree' missing columns: RORD
+Table 'rtree' missing columns: RTREDESCR
+Table 'rtreeoutlin' missing columns: RTREENUM
+Table 'rtreeoutlin' missing columns: RORD
+Table 'rtreeoutlin' missing columns: RTREEDESCR
+Table 'rul' missing columns: RULNUM
+Table 'rul' missing columns: MODRULDESC
+Table 'rul' missing columns: MODRULMOD MODRUL
+Table 'rules' missing columns: RULENUM
+Table 'rulnumsql' missing columns: RULNUMSQL
+Table 'sclaustyp' missing columns: SCLAUSTYP
+Table 'scr' missing columns: SCRNUM
+Table 'scr' missing columns: PROCNAM
+Table 'scr' missing columns: FROMFILNAMTRIG      BASFILNAM
+Table 'scr' missing columns: FROMFILNAMTRIG      PROCNAM
+Table 'sctpattern' missing columns: SCTPATTERN
+Table 'sect' missing columns: SECT
+Table 'sect' missing columns: UNIT      SECTINIS
+Table 'semfunc' missing columns: SEMFUNC
+Table 'semfunc' missing columns: SEMDESCR
+Table 'senp' missing columns: SENP
+Table 'senp' missing columns: BKVERS
+Table 'senp' missing columns: SEN
+Table 'setting_option_ideas' missing columns: DESCR
+Table 'setting_option_ideas' missing columns: PRK1SOI
+Table 'sgapjust' missing columns: SGAPJUST
+Table 'sgapjust' missing columns: SGAPTYP
+Table 'sglfkey' missing columns: FILNAM    FK
+Table 'sglfkey' missing columns: FILNAM    PFILNAM
+Table 'sglfkey' missing columns: PRK1SGLFK
+Table 'sglfkey' missing columns: FKEY1COL
+Table 'source' missing columns: SOURCE
+Table 'source' missing columns: SOURCE_DEF
+Table 'sqlnumex' missing columns: SQLNUMEX
+Table 'srcclass' missing columns: SRCCLASS
+Table 'srel' missing columns: SREL
+Table 'srel' missing columns: SRELDESCR
+Table 'srootnum' missing columns: SROOTNUM
+Table 'srootnum' missing columns: ROOT      SSLEMMA   SSART
+Table 'ssmpl' missing columns: SSLEMMA   SSART
+Table 'ssmpl' missing columns: UK1SSMPL
+Table 'ssmpl' missing columns: SSLEMMA
+Table 'stdl' missing columns: STDL
+Table 'stdm' missing columns: STDM
+Table 'strucbloc' missing columns: GNTNUM2   SUBGNTNUM2
+Table 'strucbloc' missing columns: GNTNUM    SUBGNTNUM
+Table 'strucbloc' missing columns: PRK1SBLOC
+Table 'strucstats' missing columns: GNTNUM
+Table 'strucstats' missing columns: HIER
+Table 'structyp' missing columns: STRUCTYP
+Table 'structyp' missing columns: CLASS     LXSTRUCTYP
+Table 'structyp' missing columns: STRUCTYPNM
+Table 'studies' missing columns: STUDYNUM
+Table 'studies' missing columns: STUDY
+Table 'studies2' missing columns: STUDY2
+Table 'studies2' missing columns: PRK1STUD2
+Table 'subdecl' missing columns: SUBDECL
+Table 'subdecl3g' missing columns: SUBDECL3G
+Table 'subdecl3g' missing columns: SUBDECLS
+Table 'subdecl3gn' missing columns: SUBDECL3GN
+Table 'subdecl3gn' missing columns: SUBDECL3G GEND
+Table 'subdecl3gp' missing columns: SUBDECL3GP
+Table 'subdecl3g_classgend' missing columns: SUBDECLCG
+Table 'subdecl3g_classgend' missing columns: SUBDECL3G CLASS     GEND
+Table 'subdecl3g_termin' missing columns: SUBDECL3GT
+Table 'subdecl3g_termin' missing columns: SUBDECL3G GEND      NUMB      CASE      TERMEXCEP
+Table 'subdecl_termin' missing columns: SUBDECL   NUMB      CASE      TERMEXCEP
+Table 'subdecl_termin' missing columns: SUBDECL   NUMB      CASE
+Table 'subdecl_termin' missing columns: UK1SUBDT
+Table 'subfilnum' missing columns: SUBFILNUM
+Table 'subfilnum' missing columns: FILNAM    UKWHERE
+Table 'subfilnum' missing columns: SDESCR
+Table 'subordmood' missing columns: SBLEMMA
+Table 'subordmoodexcep' missing columns: GNTNUM
+Table 'svcord' missing columns: SVCORD
+Table 'syntxarticles' missing columns: TITLE
+Table 'syntxarticles' missing columns: PRK1STXA
+Table 'syntxovervw' missing columns: OVERNUM
+Table 'syntxovervw' missing columns: TOPIC
+Table 'syntxsql' missing columns: SQLNUM
+Table 'syntxsql' missing columns: INTO
+Table 'tclass' missing columns: TCLASS
+Table 'tclass' missing columns: TCLASSNAME
+Table 'tens' missing columns: TENS
+Table 'tens' missing columns: INDICDESCR
+Table 'tens' missing columns: INDICDESC2
+Table 'tens' missing columns: ASPECT    PRIMHIST
+Table 'tens' missing columns: ASPECT    AUG
+Table 'tenses' missing columns: TENSES
+Table 'tensmood' missing columns: TENSMOOD
+Table 'tensmood' missing columns: TENS      MOOD
+Table 'tensmoods' missing columns: TENSMOODS
+Table 'term' missing columns: TERM
+Table 'term' missing columns: TID
+Table 'termexcep' missing columns: TERMEXCEP
+Table 'termin' missing columns: TERMIN
+Table 'termoutlin' missing columns: ORDFACTOR
+Table 'term_comparison' missing columns: TERMS
+Table 'term_comparison' missing columns: PRK1TRMC
+Table 'thraxclass' missing columns: THRAXCLASS
+Table 'thraxclass' missing columns: THCLASSNAM
+Table 'tidhier' missing columns: TID       TID2
+Table 'tidhier' missing columns: PRK1TID
+Table 'tidhier' missing columns: TID       TERMORD
+Table 'tmpfilnam' missing columns: TMPFILNAM
+Table 'tocdim1' missing columns: TOCDIM1
+Table 'tocfcolgramtag' missing columns: COLNAM    VAL1
+Table 'tocfcolgramtag' missing columns: PRK1TOCGT
+Table 'tocfcolgramtag' missing columns: GRAMTAG   COLNAM
+Table 'tocfcolsql' missing columns: COLNAM
+Table 'tocfind' missing columns: TOCFIND
+Table 'tocidea' missing columns: DESCR
+Table 'tocidea' missing columns: PRK1TOCI
+Table 'tocmenu' missing columns: TOCMENUNUM
+Table 'tocoutlin' missing columns: ORDER2
+Table 'tocoutlin' missing columns: ORDER1
+Table 'tocoutlin' missing columns: OUTDESCR
+Table 'tocpair' missing columns: ORDER2A   ORDER2
+Table 'tocpair' missing columns: PRK1TOCPR
+Table 'tocpath' missing columns: ORDER2A   ORDER2
+Table 'tocpath' missing columns: PRK1TOCPTH
+Table 'tocprgs' missing columns: DESCR
+Table 'tocprgs' missing columns: PRK1TOCP
+Table 'tocstat' missing columns: CURMODE
+Table 'trunk' missing columns: TRUNK
+Table 'tvppart' missing columns: TV
+Table 'tvppart' missing columns: TENS      VOIC
+Table 'typ' missing columns: TYP
+Table 'uk' missing columns: FILNAM    UKNUM
+Table 'uk' missing columns: UK1UK
+Table 'uk' missing columns: FILNAM    UKCOLS    UKWHERE
+Table 'ukcolnam' missing columns: FILNAM    UKNUM     COMPORD
+Table 'ukcolnam' missing columns: FILNAM    UKNUM     COLNAM
+Table 'ukcolnam' missing columns: FILNAM
+Table 'ukcolnam' missing columns: FILNAM    COLNAM
+Table 'ukcolnam' missing columns: UK1UKCOLN
+Table 'ukcolnam' missing columns: FILNAM
+Table 'unit' missing columns: UNIT
+Table 'unit' missing columns: HUGNTNUM
+Table 'uscattr5_synopsis' missing columns: REPHFUNC  DHCFUNC
+Table 'uscattr5_synopsis' missing columns: PRK1SYNOPS
+Table 'uscpair' missing columns: USCPAIR
+Table 'uscpair' missing columns: LXCAT     HLXCAT    FPAIR
+Table 'usctyp' missing columns: USCTYP
+Table 'utf8' missing columns: UTF8
+Table 'utf8' missing columns: LETTERNAM
+Table 'utf8' missing columns: UNICODE
+Table 'utf8' missing columns: CD1       CD2       CD3
+Table 'utf8' missing columns: CR1       CR2       CR3
+Table 'utf8' missing columns: HX1       HX2       HX3       HX4       HX5       HX6
+Table 'utf8' missing columns: GCLET     UPPER     ACCENT    DIERESIS  FINAL     BREATHER  IOTASUB
+Table 'utf8m' missing columns: UTF8M
+Table 'utf8m' missing columns: UTF8MHEX
+Table 'utf8m' missing columns: UNICODE
+Table 'utf8m' missing columns: GCLET     UPPER     ACCENT    DIERESIS  FINAL
+Table 'utf8m' missing columns: CD1       CD2
+Table 'utf8omega2' missing columns: GCLET
+Table 'utf8p' missing columns: UTF8P
+Table 'utf8p' missing columns: UTF8PHEX
+Table 'utf8p' missing columns: UNICODE
+Table 'utf8p' missing columns: GCLET     UPPER     ACCENT    BREATHER  IOTASUB   DIERESIS
+Table 'verbtype' missing columns: VERBTYPE
+Table 'view' missing columns: VIEWID
+Table 'view' missing columns: VIEW
+Table 'voic' missing columns: VOIC
+Table 'voic' missing columns: VDESCR
+Table 'vpfcompon_xref' missing columns: GNTNUM    VPFPOS
+Table 'vpfcompon_xref' missing columns: PRK1VPCOMP
+Table 'vpfcord' missing columns: VPFCORD
+Table 'vpfcs' missing columns: VPFCS
+Table 'vvtype' missing columns: VVTYPE
+Table 'wellknownwords' missing columns: GNTNUM
+Table 'wstat' missing columns: WSTAT
+Table 'wstat' missing columns: WSTATNUM
+Table 'wstat5' missing columns: WSTATNUM  GNTNUM
+Table 'wstat5' missing columns: PRK1WS5
+Table 'wstrack' missing columns: GNTNUM
+Table 'wstrack' missing columns: RN
+Table 'wwrel' missing columns: COLNAM    FILNAM
+Table 'wwrel' missing columns: FCOLNUM
+Table 'xhfunc' missing columns: XHFUNC
+Table 'xhfunc' missing columns: XHFUNCNAM
+Table 'enclinktyp' missing columns: ACCRUL2   ENCLINKTP0
+Table 'topfcnum' missing columns: TOPFCNUM
+Table 'topfcnum' missing columns: FCFALLTHRU
+Table 'termoutlin' missing columns: PRK1TERMOL
+Table 'subordmood' missing columns: UK1LEX
+Table 'cnstoutlin' missing columns: PRK1CNSTOL
+Table 'gnt' missing columns: TRANSFORM BKCHAPVERSWORD      BCVERSWDRN
+Table 'cnstnumm' missing columns: CNSTNUMM
+Table 'negreln' missing columns: GNTNUM    NEGHD
+Table 'negreln' missing columns: PRK1NEGRLN
+Table 'negreln' missing columns: GNTNUM
+Table 'gcneg' missing columns: GNTNUM    CNSTNUMM
+Table 'gcneg' missing columns: PRK1GCNEG
+Table 'subdecl3g' missing columns: DECLLIST
+Table 'ddattrib' missing columns: LCACCTYP  ISOSYL     ISOMORPHICPRMITV2    SYNCOPAT    ULT2      CASE2     CACCTYP  ACCROTE   EDCOMP
+Table 'vvrlabltyp' missing columns: VVRLABLTYP
+Table 'fcorganizoutlin' missing columns: FCNUM     FILNAM    COLNAM
+Table 'fcorganizoutlin' missing columns: FILNAM
+Table 'fcorganizoutlin' missing columns: COLNAM
+Table 'acccsect' missing columns: ACCCSECT
+Table 'acccat' missing columns: ACCCAT
+Table 'accclass' missing columns: ACCCLASS
+Table 'accclass' missing columns: D1ORD
+Table 'accclasdet' missing columns: ACCCLASS   DCOLNAM1
+Table 'accclasdet' missing columns: PRK1ACDET
+Table 'accrul' missing columns: ACCNORD
+Table 'accsylshft' missing columns: ACCSYLSHFT
+Table 'gntnumcomment' missing columns: GNTNUM
+Table 'gntscope' missing columns: GNTSCOPE
+Table 'numbexcep' missing columns: NUMBEXCEP
+Table 'label' missing columns: LABEL
+Table 'cnstn0' missing columns: CNSTN0
+Table 'cnstn' missing columns: CNSTN
+Table 'cnstnp' missing columns: CNSTNP
+Table 'cnstn5' missing columns: GNTNUM
+Table 'hlemlemgenappsem' missing columns: REPORT    HLEMMA    LEMMA     SEMFUNC
+Table 'hlemlemgenappsem' missing columns: UK1HLLRS
+Table 'cnstn5' missing columns: PKR1CNSTNP

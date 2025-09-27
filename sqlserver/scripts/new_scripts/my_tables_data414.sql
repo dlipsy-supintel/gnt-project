@@ -1,0 +1,3359 @@
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 1, 1, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 2, 2, 82);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 3, 3, 82);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 6, 4, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 7, 5, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 12, 6, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 13, 7, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 13, 8, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 14, 9, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 15, 10, 38);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 16, 11, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 17, 12, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 18, 13, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 23, 14, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 35, 15, 58);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 39, 16, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 42, 17, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 43, 18, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 50, 19, 57);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 53, 20, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 55, 21, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 59, 22, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 60, 23, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 65, 24, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 68, 25, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 69, 26, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 70, 27, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 70, 28, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 71, 29, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 72, 30, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 74, 31, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 76, 32, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 81, 33, 44);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 90, 34, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 100, 35, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 102, 36, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 103, 37, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 104, 38, 61);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 109, 39, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 110, 40, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 111, 41, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 118, 42, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 119, 43, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 120, 44, 44);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 120, 45, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 123, 46, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 123, 47, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 124, 48, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 125, 49, 50);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 137, 50, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 138, 51, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 139, 52, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 140, 53, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 141, 54, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 142, 55, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 143, 56, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 144, 57, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 145, 58, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 146, 59, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 147, 60, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 148, 61, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 149, 62, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 150, 63, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 151, 64, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 152, 65, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 153, 66, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 154, 67, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 155, 68, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 156, 69, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 157, 70, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 158, 71, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 159, 72, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 159, 73, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 160, 74, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 160, 75, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 161, 76, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 161, 77, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 162, 78, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 163, 79, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 164, 80, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 165, 81, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 166, 82, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 168, 83, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 204, 84, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 205, 85, 53);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 206, 86, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 210, 87, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 213, 88, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 214, 89, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 215, 90, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 216, 91, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 220, 92, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 221, 93, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 222, 94, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 225, 95, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 237, 96, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 238, 97, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 238, 98, 38);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 239, 99, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 239, 100, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 242, 101, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 251, 102, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 258, 103, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 259, 104, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 260, 105, 64);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 260, 106, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 261, 107, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 262, 108, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 263, 109, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 264, 110, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 265, 111, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 265, 112, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 266, 113, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 267, 114, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 268, 115, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 269, 116, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 270, 117, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 271, 118, 53);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 272, 119, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 273, 120, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 274, 121, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 275, 122, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 276, 123, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 276, 124, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 277, 125, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 278, 126, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 278, 127, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 279, 128, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 280, 129, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 280, 130, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 281, 131, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 282, 132, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 283, 133, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 284, 134, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 285, 135, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 285, 136, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 286, 137, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 287, 138, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 288, 139, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 289, 140, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 290, 141, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 291, 142, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 292, 143, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 293, 144, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 294, 145, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 295, 146, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 296, 147, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 297, 148, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 298, 149, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 299, 150, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 299, 151, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 300, 152, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 301, 153, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 302, 154, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 303, 155, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 304, 156, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 305, 157, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 306, 158, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 307, 159, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 317, 160, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 318, 161, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 346, 162, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 360, 163, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 369, 164, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 373, 165, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 382, 166, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 386, 167, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 408, 168, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 408, 169, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 410, 170, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 413, 171, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 413, 172, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 415, 173, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 415, 174, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 423, 175, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 429, 176, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 432, 177, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 448, 178, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 454, 179, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 457, 180, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 457, 181, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 491, 182, 3);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 491, 183, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 495, 184, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 500, 185, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 508, 186, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 511, 187, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 511, 188, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 512, 189, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 512, 190, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 542, 191, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 542, 192, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 542, 193, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 542, 194, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 558, 195, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 561, 196, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 561, 197, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 562, 198, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 567, 199, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 574, 200, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 575, 201, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 576, 202, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 576, 203, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 576, 204, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 577, 205, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 578, 206, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 578, 207, 3);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 579, 208, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 580, 209, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 587, 210, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 587, 211, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 588, 212, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 609, 213, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 617, 214, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 628, 215, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 644, 216, 44);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 665, 217, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 670, 218, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 677, 219, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 680, 220, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 700, 221, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 712, 222, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 740, 223, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 751, 224, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 774, 225, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 779, 226, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 787, 227, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 788, 228, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 789, 229, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 790, 230, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 798, 231, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 807, 232, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 811, 233, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (1, 5801, 234, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 814, 235, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 815, 236, 48);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 816, 237, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 817, 238, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 818, 239, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 819, 240, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 820, 241, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 821, 242, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 822, 243, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 823, 244, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 824, 245, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 825, 246, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 826, 247, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 827, 248, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 828, 249, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 829, 250, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 830, 251, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 831, 252, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 832, 253, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 832, 254, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 833, 255, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 834, 256, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 835, 257, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 835, 258, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 836, 259, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 837, 260, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 838, 261, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 839, 262, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 840, 263, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 841, 264, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 842, 265, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 843, 266, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 844, 267, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 845, 268, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 846, 269, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 847, 270, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 848, 271, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 849, 272, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 850, 273, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 851, 274, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 852, 275, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 853, 276, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 854, 277, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 855, 278, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 855, 279, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 855, 280, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 855, 281, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 856, 282, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 857, 283, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 858, 284, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 859, 285, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 860, 286, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 861, 287, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 861, 288, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 862, 289, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 863, 290, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 863, 291, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 863, 292, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 864, 293, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 865, 294, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 866, 295, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 867, 296, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 868, 297, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 868, 298, 77);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 869, 299, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 870, 300, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 871, 301, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 872, 302, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 873, 303, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 873, 304, 3);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 874, 305, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 875, 306, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 876, 307, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 877, 308, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 878, 309, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 879, 310, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 880, 311, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 881, 312, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 882, 313, 82);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 883, 314, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 884, 315, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 885, 316, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 886, 317, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 886, 318, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 887, 319, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 888, 320, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 889, 321, 38);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 890, 322, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 891, 323, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 892, 324, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 893, 325, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 893, 326, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 894, 327, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 895, 328, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 896, 329, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 905, 330, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 905, 331, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 906, 332, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 907, 333, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 908, 334, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 909, 335, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 912, 336, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 913, 337, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 926, 338, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 926, 339, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 926, 340, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 951, 341, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 967, 342, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 970, 343, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 971, 344, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 982, 345, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 983, 346, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 991, 347, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 992, 348, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1013, 349, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1034, 350, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1055, 351, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1068, 352, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1077, 353, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1125, 354, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1185, 355, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1215, 356, 52);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1216, 357, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1291, 358, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1292, 359, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1312, 360, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1331, 361, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1335, 362, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1337, 363, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1338, 364, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1339, 365, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1340, 366, 1);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (2, 1344, 367, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1350, 368, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1351, 369, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1353, 370, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1374, 371, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1405, 372, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1414, 373, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1426, 374, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1429, 375, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1429, 376, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1469, 377, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1469, 378, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1482, 379, 39);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1496, 380, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1500, 381, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1500, 382, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1500, 383, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1505, 384, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1506, 385, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1506, 386, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1507, 387, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1509, 388, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1512, 389, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1513, 390, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1513, 391, 49);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1513, 392, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1527, 393, 52);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1548, 394, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1548, 395, 52);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1554, 396, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1555, 397, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1560, 398, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1569, 399, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1569, 400, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1587, 401, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1587, 402, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1588, 403, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1593, 404, 63);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1604, 405, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1606, 406, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1633, 407, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1634, 408, 39);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1635, 409, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1636, 410, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1637, 411, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1637, 412, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1638, 413, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1639, 414, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1640, 415, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1662, 416, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1663, 417, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1674, 418, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1675, 419, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1690, 420, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1695, 421, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1696, 422, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1706, 423, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1712, 424, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1722, 425, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1786, 426, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1787, 427, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1808, 428, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1829, 429, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1830, 430, 44);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1835, 431, 51);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1835, 432, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1880, 433, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1880, 434, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1881, 435, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1886, 436, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1889, 437, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1902, 438, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1912, 439, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1919, 440, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1920, 441, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1922, 442, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1931, 443, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1937, 444, 51);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1937, 445, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1957, 446, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1958, 447, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1959, 448, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1960, 449, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1961, 450, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1961, 451, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1962, 452, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1962, 453, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1963, 454, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 1964, 455, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2025, 456, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2041, 457, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2043, 458, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2049, 459, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2050, 460, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2069, 461, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2070, 462, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2081, 463, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2082, 464, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2083, 465, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2086, 466, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2086, 467, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2086, 468, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2096, 469, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2101, 470, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2106, 471, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2147, 472, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2152, 473, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2152, 474, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2154, 475, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2156, 476, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2157, 477, 44);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2167, 478, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (3, 2167, 479, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2225, 480, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2240, 481, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2247, 482, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2259, 483, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2268, 484, 50);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2287, 485, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2288, 486, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2289, 487, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2290, 488, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2318, 489, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2319, 490, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2322, 491, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2355, 492, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2355, 493, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2366, 494, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2379, 495, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2380, 496, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2386, 497, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2386, 498, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2396, 499, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2420, 500, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2420, 501, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2452, 502, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2453, 503, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2453, 504, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2456, 505, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2456, 506, 38);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2466, 507, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2466, 508, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2472, 509, 52);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2472, 510, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2483, 511, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2543, 512, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2563, 513, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2564, 514, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2565, 515, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2566, 516, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2570, 517, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2597, 518, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2605, 519, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2633, 520, 38);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2638, 521, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2641, 522, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2641, 523, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2645, 524, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2670, 525, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2672, 526, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2675, 527, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2678, 528, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2686, 529, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2686, 530, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2690, 531, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2694, 532, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2699, 533, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2700, 534, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2701, 535, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2746, 536, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2749, 537, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2752, 538, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2777, 539, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2778, 540, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2778, 541, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2778, 542, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2783, 543, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2794, 544, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2821, 545, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2822, 546, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2825, 547, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2826, 548, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2827, 549, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2828, 550, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2828, 551, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2831, 552, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2832, 553, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2833, 554, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2833, 555, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2833, 556, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2881, 557, 47);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2885, 558, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2886, 559, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2894, 560, 38);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (4, 2905, 561, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 2950, 562, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 2951, 563, 58);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 2952, 564, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 2952, 565, 47);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 2953, 566, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 2961, 567, 39);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 2963, 568, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 2969, 569, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 2969, 570, 52);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 2976, 571, 64);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 2986, 572, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3001, 573, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3001, 574, 62);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3009, 575, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3010, 576, 51);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3011, 577, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3018, 578, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3019, 579, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3021, 580, 70);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3030, 581, 48);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3030, 582, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3039, 583, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3041, 584, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3042, 585, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3043, 586, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3044, 587, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3067, 588, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3073, 589, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3074, 590, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3085, 591, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3086, 592, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3137, 593, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3144, 594, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3144, 595, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3144, 596, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3204, 597, 65);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3205, 598, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3206, 599, 62);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3274, 600, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3274, 601, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3286, 602, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3305, 603, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3327, 604, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3328, 605, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3333, 606, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3333, 607, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3382, 608, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3382, 609, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3393, 610, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3397, 611, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3398, 612, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3399, 613, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3399, 614, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3400, 615, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3400, 616, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3401, 617, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3402, 618, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3403, 619, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3404, 620, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3406, 621, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3408, 622, 39);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3412, 623, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3413, 624, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3433, 625, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3433, 626, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3434, 627, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3434, 628, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3452, 629, 64);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3458, 630, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3466, 631, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3467, 632, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3468, 633, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3474, 634, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3480, 635, 75);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3481, 636, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3503, 637, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3503, 638, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3505, 639, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3509, 640, 50);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3524, 641, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3524, 642, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3524, 643, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3541, 644, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3547, 645, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3558, 646, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3562, 647, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3562, 648, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3563, 649, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3564, 650, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3565, 651, 52);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3571, 652, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3572, 653, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3573, 654, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3574, 655, 45);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3606, 656, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3607, 657, 41);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3609, 658, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3616, 659, 38);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3618, 660, 48);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3643, 661, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3644, 662, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3648, 663, 41);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (5, 3677, 664, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3685, 665, 95);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3686, 666, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3687, 667, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3688, 668, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3689, 669, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3690, 670, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3691, 671, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3692, 672, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3693, 673, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3694, 674, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3695, 675, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3696, 676, 45);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3697, 677, 58);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3698, 678, 69);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3699, 679, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3700, 680, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3701, 681, 44);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3701, 682, 57);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3702, 683, 41);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3703, 684, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3704, 685, 60);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3705, 686, 71);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3705, 687, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3706, 688, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3707, 689, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3707, 690, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3708, 691, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3709, 692, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3709, 693, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3710, 694, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3711, 695, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3711, 696, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3712, 697, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3712, 698, 3);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3713, 699, 50);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3713, 700, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3714, 701, 3);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3714, 702, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3715, 703, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3716, 704, 44);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3717, 705, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3718, 706, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3719, 707, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3720, 708, 74);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3721, 709, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3721, 710, 1);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3722, 711, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3722, 712, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3723, 713, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3724, 714, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3724, 715, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3725, 716, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3725, 717, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3726, 718, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3726, 719, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3727, 720, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3727, 721, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3728, 722, 64);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3729, 723, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3729, 724, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3730, 725, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3730, 726, 60);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3731, 727, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3732, 728, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3733, 729, 58);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3737, 730, 38);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3741, 731, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3750, 732, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3750, 733, 2);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3751, 734, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3751, 735, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3752, 736, 44);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3753, 737, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3754, 738, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3755, 739, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3756, 740, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3757, 741, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3758, 742, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3758, 743, 2);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3759, 744, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3759, 745, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3760, 746, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3761, 747, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3762, 748, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3763, 749, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3763, 750, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3764, 751, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3765, 752, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3766, 753, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3766, 754, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3768, 755, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3772, 756, 41);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3779, 757, 39);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3780, 758, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3784, 759, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3786, 760, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3787, 761, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3788, 762, 44);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3803, 763, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3806, 764, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3806, 765, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3806, 766, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3807, 767, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3807, 768, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3808, 769, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3809, 770, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3810, 771, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3811, 772, 64);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3812, 773, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3813, 774, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3814, 775, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3815, 776, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3816, 777, 56);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3827, 778, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3828, 779, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3829, 780, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3830, 781, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3831, 782, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3832, 783, 3);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3832, 784, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3833, 785, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3834, 786, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3835, 787, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3836, 788, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3837, 789, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3838, 790, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3838, 791, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3839, 792, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3839, 793, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3840, 794, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3840, 795, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3841, 796, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3842, 797, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3843, 798, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3843, 799, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3844, 800, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3845, 801, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3845, 802, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3846, 803, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3846, 804, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3847, 805, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3848, 806, 3);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3848, 807, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3849, 808, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3850, 809, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3850, 810, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3851, 811, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3852, 812, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3853, 813, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3853, 814, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3854, 815, 39);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3855, 816, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3856, 817, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3857, 818, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3858, 819, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3859, 820, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3860, 821, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3861, 822, 45);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3862, 823, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3863, 824, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3864, 825, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3865, 826, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3866, 827, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3867, 828, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3867, 829, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3868, 830, 51);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3869, 831, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3870, 832, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3871, 833, 59);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3872, 834, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3873, 835, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3874, 836, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3875, 837, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3876, 838, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3877, 839, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3878, 840, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3879, 841, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3880, 842, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3881, 843, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3882, 844, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3883, 845, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3884, 846, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3885, 847, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3886, 848, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3887, 849, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3888, 850, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3889, 851, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3890, 852, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3891, 853, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3892, 854, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3893, 855, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3894, 856, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3895, 857, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3896, 858, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3897, 859, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3898, 860, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3899, 861, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3909, 862, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3913, 863, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3948, 864, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3950, 865, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3954, 866, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3955, 867, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 3958, 868, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (6, 5802, 869, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 3976, 870, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 3987, 871, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 3987, 872, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 3992, 873, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4009, 874, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4013, 875, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4014, 876, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4014, 877, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4015, 878, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4022, 879, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4031, 880, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4063, 881, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4070, 882, 56);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4078, 883, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4100, 884, 70);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4121, 885, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4124, 886, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4131, 887, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4137, 888, 39);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4144, 889, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4145, 890, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4177, 891, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4197, 892, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4205, 893, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4206, 894, 70);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4207, 895, 53);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4208, 896, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4209, 897, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4209, 898, 50);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4210, 899, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4211, 900, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4212, 901, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4213, 902, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4214, 903, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4215, 904, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4216, 905, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4217, 906, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4218, 907, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4219, 908, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4220, 909, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4220, 910, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4221, 911, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4221, 912, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4222, 913, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4223, 914, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4224, 915, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4224, 916, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4225, 917, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4226, 918, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4227, 919, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4228, 920, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4229, 921, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4230, 922, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4231, 923, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4232, 924, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4233, 925, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4234, 926, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4235, 927, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4236, 928, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4237, 929, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4238, 930, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4239, 931, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4239, 932, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4240, 933, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4241, 934, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4242, 935, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (7, 4243, 936, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4264, 937, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4265, 938, 45);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4266, 939, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4267, 940, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4268, 941, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4269, 942, 85);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4270, 943, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4271, 944, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4272, 945, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4273, 946, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4273, 947, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4274, 948, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4275, 949, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4276, 950, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4277, 951, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4278, 952, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4279, 953, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4280, 954, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4280, 955, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4281, 956, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4282, 957, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4283, 958, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4284, 959, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4285, 960, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4286, 961, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4287, 962, 53);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4288, 963, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4288, 964, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4289, 965, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4289, 966, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4290, 967, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4291, 968, 39);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4292, 969, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4292, 970, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4293, 971, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4294, 972, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4295, 973, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4296, 974, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4297, 975, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4298, 976, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4299, 977, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4300, 978, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4301, 979, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4302, 980, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4303, 981, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4304, 982, 59);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4305, 983, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4306, 984, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4307, 985, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4308, 986, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4309, 987, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4310, 988, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4311, 989, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4312, 990, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4313, 991, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4314, 992, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4315, 993, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4316, 994, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4317, 995, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4318, 996, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4319, 997, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4320, 998, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4321, 999, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4322, 1000, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4323, 1001, 59);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4324, 1002, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4325, 1003, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4326, 1004, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4327, 1005, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4328, 1006, 111);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4329, 1007, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4330, 1008, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4330, 1009, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4331, 1010, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4332, 1011, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4333, 1012, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4334, 1013, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4335, 1014, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4336, 1015, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4337, 1016, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4338, 1017, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4339, 1018, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4340, 1019, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4341, 1020, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4342, 1021, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4343, 1022, 3);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4344, 1023, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4345, 1024, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4346, 1025, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4347, 1026, 96);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4348, 1027, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4349, 1028, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4350, 1029, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4351, 1030, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4352, 1031, 54);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4353, 1032, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4354, 1033, 72);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4355, 1034, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4356, 1035, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4357, 1036, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4358, 1037, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4359, 1038, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4360, 1039, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4361, 1040, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4362, 1041, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4363, 1042, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4364, 1043, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4365, 1044, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4366, 1045, 45);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4367, 1046, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4368, 1047, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4369, 1048, 56);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4370, 1049, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4371, 1050, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4372, 1051, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4373, 1052, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4374, 1053, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4375, 1054, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4376, 1055, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4377, 1056, 56);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4378, 1057, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4379, 1058, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4380, 1059, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4381, 1060, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4382, 1061, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4383, 1062, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4384, 1063, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4384, 1064, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4385, 1065, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4386, 1066, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4386, 1067, 3);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4387, 1068, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4388, 1069, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4389, 1070, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4390, 1071, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4391, 1072, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4392, 1073, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4393, 1074, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4394, 1075, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4395, 1076, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4396, 1077, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4397, 1078, 2);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4397, 1079, 3);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4398, 1080, 2);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4398, 1081, 3);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4399, 1082, 3);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4399, 1083, 3);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4400, 1084, 3);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4400, 1085, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4401, 1086, 75);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4402, 1087, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4402, 1088, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4403, 1089, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4404, 1090, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4405, 1091, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4406, 1092, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4407, 1093, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4408, 1094, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4409, 1095, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4410, 1096, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4411, 1097, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4412, 1098, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4413, 1099, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4414, 1100, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4415, 1101, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4416, 1102, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4417, 1103, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4418, 1104, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4418, 1105, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4419, 1106, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4420, 1107, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4421, 1108, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4422, 1109, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4422, 1110, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4423, 1111, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4423, 1112, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4423, 1113, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4424, 1114, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4425, 1115, 56);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4426, 1116, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4427, 1117, 41);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4428, 1118, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4429, 1119, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4430, 1120, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4430, 1121, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4431, 1122, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4432, 1123, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4433, 1124, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4434, 1125, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4435, 1126, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4436, 1127, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4437, 1128, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4438, 1129, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (8, 4439, 1130, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4440, 1131, 78);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4452, 1132, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4453, 1133, 45);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4454, 1134, 99);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4461, 1135, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4462, 1136, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4470, 1137, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4471, 1138, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4472, 1139, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4473, 1140, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4484, 1141, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4485, 1142, 41);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4489, 1143, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4494, 1144, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4494, 1145, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4495, 1146, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4515, 1147, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (9, 4540, 1148, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4542, 1149, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4543, 1150, 67);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4544, 1151, 66);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4545, 1152, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4546, 1153, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4547, 1154, 103);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4548, 1155, 69);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4549, 1156, 124);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4550, 1157, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4551, 1158, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4552, 1159, 45);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4553, 1160, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4554, 1161, 59);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4555, 1162, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4556, 1163, 51);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4562, 1164, 75);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4563, 1165, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4564, 1166, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4565, 1167, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4565, 1168, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4566, 1169, 127);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4572, 1170, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (10, 4592, 1171, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4606, 1172, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4607, 1173, 88);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4608, 1174, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4609, 1175, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4610, 1176, 48);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4611, 1177, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4612, 1178, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4612, 1179, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4613, 1180, 51);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4614, 1181, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4615, 1182, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4616, 1183, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4617, 1184, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4618, 1185, 84);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4619, 1186, 64);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4620, 1187, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4621, 1188, 41);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4622, 1189, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4623, 1190, 44);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4624, 1191, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4625, 1192, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4626, 1193, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4627, 1194, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4628, 1195, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4629, 1196, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4630, 1197, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4631, 1198, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4632, 1199, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4633, 1200, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4634, 1201, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4635, 1202, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4636, 1203, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4637, 1204, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4638, 1205, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4639, 1206, 79);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4640, 1207, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4641, 1208, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4642, 1209, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4643, 1210, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4644, 1211, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4645, 1212, 39);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4646, 1213, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4647, 1214, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4648, 1215, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4649, 1216, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4650, 1217, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4651, 1218, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4652, 1219, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4653, 1220, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4654, 1221, 53);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4655, 1222, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4656, 1223, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4657, 1224, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4658, 1225, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4659, 1226, 41);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4660, 1227, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4661, 1228, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4662, 1229, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4663, 1230, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4664, 1231, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4665, 1232, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4666, 1233, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (11, 4667, 1234, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (12, 4668, 1235, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (12, 4669, 1236, 102);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (12, 4670, 1237, 61);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (12, 4671, 1238, 158);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (12, 4672, 1239, 67);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (12, 4673, 1240, 124);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (12, 4683, 1241, 58);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (12, 4684, 1242, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (12, 4704, 1243, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (12, 4706, 1244, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (12, 4708, 1245, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (12, 4713, 1246, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4714, 1247, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4715, 1248, 81);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4716, 1249, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4717, 1250, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4718, 1251, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4721, 1252, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4722, 1253, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4724, 1254, 50);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4725, 1255, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4726, 1256, 68);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4736, 1257, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4737, 1258, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4738, 1259, 63);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4739, 1260, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4740, 1261, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4741, 1262, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4742, 1263, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (13, 4748, 1264, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (14, 4768, 1265, 54);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (14, 4769, 1266, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (15, 4791, 1267, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (15, 4792, 1268, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (15, 4811, 1269, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (15, 4822, 1270, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (15, 4823, 1271, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (15, 4827, 1272, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (15, 4835, 1273, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (15, 4849, 1274, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (15, 4859, 1275, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (16, 4862, 1276, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (16, 4864, 1277, 105);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (16, 4910, 1278, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (16, 4911, 1279, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (17, 4912, 1280, 67);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (17, 4913, 1281, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (17, 4914, 1282, 47);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (17, 4916, 1283, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (17, 4917, 1284, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (17, 4918, 1285, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (17, 4923, 1286, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (17, 4936, 1287, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (18, 4942, 1288, 94);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (18, 4943, 1289, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4952, 1290, 72);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4953, 1291, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4953, 1292, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4957, 1293, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4957, 1294, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4958, 1295, 54);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4958, 1296, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4959, 1297, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4959, 1298, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4960, 1299, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4961, 1300, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4962, 1301, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4963, 1302, 53);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4976, 1303, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4981, 1304, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 4996, 1305, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5004, 1306, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5008, 1307, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5008, 1308, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5009, 1309, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5015, 1310, 45);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5016, 1311, 47);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5025, 1312, 80);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5026, 1313, 96);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5040, 1314, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5041, 1315, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5045, 1316, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5046, 1317, 95);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5047, 1318, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5048, 1319, 39);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5048, 1320, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5049, 1321, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5066, 1322, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5078, 1323, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5079, 1324, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5080, 1325, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5085, 1326, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5095, 1327, 51);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5099, 1328, 47);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5100, 1329, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (19, 5108, 1330, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (20, 5143, 1331, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (20, 5153, 1332, 56);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (20, 5153, 1333, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (20, 5166, 1334, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (20, 5167, 1335, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (20, 5175, 1336, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (20, 5175, 1337, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (20, 5185, 1338, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (20, 5185, 1339, 41);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (20, 5191, 1340, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (20, 5202, 1341, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (21, 5207, 1342, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (21, 5208, 1343, 54);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (21, 5209, 1344, 62);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (21, 5210, 1345, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (21, 5211, 1346, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (21, 5244, 1347, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (21, 5250, 1348, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (21, 5251, 1349, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (21, 5261, 1350, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (22, 5265, 1351, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (22, 5266, 1352, 47);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (22, 5286, 1353, 63);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (22, 5286, 1354, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (22, 5287, 1355, 51);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5297, 1356, 60);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5298, 1357, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5299, 1358, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5300, 1359, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5301, 1360, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5302, 1361, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5303, 1362, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5304, 1363, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5305, 1364, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5306, 1365, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5307, 1366, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5308, 1367, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5309, 1368, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5310, 1369, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5311, 1370, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5312, 1371, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5313, 1372, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5314, 1373, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5315, 1374, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5316, 1375, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5317, 1376, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5318, 1377, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5319, 1378, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5320, 1379, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5321, 1380, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5322, 1381, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5323, 1382, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5324, 1383, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5325, 1384, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5326, 1385, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5327, 1386, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5327, 1387, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5328, 1388, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5329, 1389, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5330, 1390, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5331, 1391, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5332, 1392, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5333, 1393, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5334, 1394, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5335, 1395, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5336, 1396, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5337, 1397, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5338, 1398, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5339, 1399, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5340, 1400, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5341, 1401, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5342, 1402, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5343, 1403, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5344, 1404, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5345, 1405, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5346, 1406, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5347, 1407, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5348, 1408, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5348, 1409, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5349, 1410, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5350, 1411, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5351, 1412, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5352, 1413, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5353, 1414, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5353, 1415, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5354, 1416, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5355, 1417, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5356, 1418, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5357, 1419, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5358, 1420, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5359, 1421, 50);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5360, 1422, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5361, 1423, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5362, 1424, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5363, 1425, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5364, 1426, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5365, 1427, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5366, 1428, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5367, 1429, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5368, 1430, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5369, 1431, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5370, 1432, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5371, 1433, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5372, 1434, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5373, 1435, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5374, 1436, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5375, 1437, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5376, 1438, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5377, 1439, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5378, 1440, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5379, 1441, 31);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5380, 1442, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5381, 1443, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5382, 1444, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5383, 1445, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5384, 1446, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5385, 1447, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5385, 1448, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5386, 1449, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5387, 1450, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5388, 1451, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5389, 1452, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5390, 1453, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5391, 1454, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5392, 1455, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5393, 1456, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5394, 1457, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5395, 1458, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5396, 1459, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5397, 1460, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5398, 1461, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5399, 1462, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5400, 1463, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (23, 5401, 1464, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5428, 1465, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5429, 1466, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5430, 1467, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5431, 1468, 69);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5432, 1469, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5433, 1470, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5434, 1471, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5435, 1472, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5436, 1473, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5437, 1474, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5438, 1475, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5439, 1476, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5440, 1477, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5441, 1478, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5442, 1479, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (26, 5443, 1480, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5444, 1481, 41);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5445, 1482, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5446, 1483, 53);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5447, 1484, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5448, 1485, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5449, 1486, 2);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5450, 1487, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5451, 1488, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5452, 1489, 46);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5453, 1490, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5454, 1491, 74);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5455, 1492, 52);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5456, 1493, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5457, 1494, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5458, 1495, 70);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5459, 1496, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5460, 1497, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5461, 1498, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5462, 1499, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5463, 1500, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5464, 1501, 47);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5465, 1502, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5466, 1503, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5467, 1504, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5468, 1505, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5469, 1506, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5470, 1507, 57);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5471, 1508, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5472, 1509, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5473, 1510, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5474, 1511, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5475, 1512, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5476, 1513, 56);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5477, 1514, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5478, 1515, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5479, 1516, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5480, 1517, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5481, 1518, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5482, 1519, 44);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5483, 1520, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5484, 1521, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5485, 1522, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5486, 1523, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5487, 1524, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5488, 1525, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5489, 1526, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5490, 1527, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5491, 1528, 59);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5492, 1529, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5493, 1530, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5494, 1531, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5495, 1532, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5496, 1533, 52);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5497, 1534, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5498, 1535, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5499, 1536, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5500, 1537, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5501, 1538, 59);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5502, 1539, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5503, 1540, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5504, 1541, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5505, 1542, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5506, 1543, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5507, 1544, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5508, 1545, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5509, 1546, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5510, 1547, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5511, 1548, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5512, 1549, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5513, 1550, 81);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5514, 1551, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5515, 1552, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5515, 1553, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5516, 1554, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5517, 1555, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5518, 1556, 37);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5519, 1557, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5520, 1558, 79);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5521, 1559, 50);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5522, 1560, 52);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5523, 1561, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5524, 1562, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5525, 1563, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5526, 1564, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5527, 1565, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5528, 1566, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5529, 1567, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5530, 1568, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5531, 1569, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5532, 1570, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5533, 1571, 47);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5534, 1572, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5535, 1573, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5535, 1574, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5536, 1575, 63);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5537, 1576, 72);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5537, 1577, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5538, 1578, 50);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5539, 1579, 78);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5540, 1580, 60);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5541, 1581, 60);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5542, 1582, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5542, 1583, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5543, 1584, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5544, 1585, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5545, 1586, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5557, 1587, 52);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5558, 1588, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5559, 1589, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5560, 1590, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5562, 1591, 105);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5567, 1592, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5571, 1593, 44);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5572, 1594, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5573, 1595, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5574, 1596, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5575, 1597, 83);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5589, 1598, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5608, 1599, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5619, 1600, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5620, 1601, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5621, 1602, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5622, 1603, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5623, 1604, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5623, 1605, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5624, 1606, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5625, 1607, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5626, 1608, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5627, 1609, 5);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5628, 1610, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5629, 1611, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5630, 1612, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5631, 1613, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5632, 1614, 53);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5633, 1615, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5634, 1616, 59);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5635, 1617, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5636, 1618, 20);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5637, 1619, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5638, 1620, 29);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5639, 1621, 34);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5644, 1622, 63);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5664, 1623, 24);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5672, 1624, 52);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5673, 1625, 4);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5675, 1626, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5676, 1627, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5677, 1628, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5678, 1629, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5679, 1630, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5680, 1631, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5681, 1632, 30);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5682, 1633, 50);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5684, 1634, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5693, 1635, 23);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5703, 1636, 33);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5704, 1637, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5714, 1638, 57);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5715, 1639, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5716, 1640, 47);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5717, 1641, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5718, 1642, 36);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5719, 1643, 15);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5720, 1644, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5721, 1645, 8);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5722, 1646, 21);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5723, 1647, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5724, 1648, 26);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5725, 1649, 40);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5726, 1650, 16);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5727, 1651, 53);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5728, 1652, 59);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5729, 1653, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5730, 1654, 43);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5731, 1655, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5732, 1656, 19);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5733, 1657, 42);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5734, 1658, 7);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5735, 1659, 50);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5736, 1660, 9);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5737, 1661, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5738, 1662, 6);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5739, 1663, 35);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5740, 1664, 44);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5741, 1665, 27);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5742, 1666, 32);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5743, 1667, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5744, 1668, 13);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5745, 1669, 25);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5746, 1670, 28);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5747, 1671, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5748, 1672, 10);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5749, 1673, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5752, 1674, 22);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5770, 1675, 11);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5775, 1676, 18);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5788, 1677, 17);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5792, 1678, 12);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5793, 1679, 14);
+
+INSERT INTO [drsen] ([BK], [PERIOD], [DRSEN], [CNT]) VALUES (27, 5800, 1680, 8);

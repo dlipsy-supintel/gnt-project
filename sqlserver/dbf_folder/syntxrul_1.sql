@@ -1,0 +1,47 @@
+-- INSERT script for syntxrul (batch 1)
+-- Records: 44
+
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [syntxrul] ([rulnum], [obs], [desc], [topic], [engrule], [techrule], [comment], [sqlnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);

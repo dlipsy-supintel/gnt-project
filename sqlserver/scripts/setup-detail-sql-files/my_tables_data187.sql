@@ -1,0 +1,269 @@
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'A    ', N'          ', 1, N'AQ   ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'ABLO ', N'          ', 2, N'PRICE');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'ABLO ', N'          ', 3, N'TMPGO');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'AGNTD', N'          ', 4, N'CAUSL');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'AGNTD', N'          ', 5, N'FILLD');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'AGNTD', N'          ', 6, N'MANNR');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'AGNTD', N'          ', 7, N'TMPD ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'AGNTD', N'          ', 8, N'TMPDA');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'AGNTD', N'          ', 9, N'TMPDO');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'AGNTD', N'CASEXCEP  ', 10, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'APP  ', N'          ', 11, N'GEN  ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'APP  ', N'          ', 12, N'GEN2 ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'APP  ', N'          ', 13, N'GEN2N');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'APP  ', N'          ', 14, N'GEN3 ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'APPNO', N'          ', 15, N'TCLFT');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'APPTA', N'JUSTREAS  ', 16, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'AQ   ', N'          ', 17, N'SUBJD');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'AQ   ', N'          ', 18, N'TCLFT');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'ART  ', N'          ', 19, N'AQ   ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'BACC ', N'          ', 20, N'CACC ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'BACC ', N'          ', 21, N'CACCA');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'BACC ', N'          ', 22, N'FILLA');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'BACC ', N'          ', 23, N'FILLG');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'BACC ', N'          ', 24, N'OATHN');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'BACC ', N'          ', 25, N'TMPA ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'BACCA', N'          ', 26, N'CACC ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'BACCA', N'          ', 27, N'CACCA');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'BACCA', N'          ', 28, N'FILLA');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'BACCA', N'          ', 29, N'OATHN');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'BACCA', N'          ', 30, N'TMPA ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'BACCO', N'CASEDER   ', 31, N'CACCO');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'CIR  ', N'          ', 32, N'CIRD ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'CIR  ', N'          ', 33, N'CIRPT');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'CIRD ', N'          ', 34, N'CIREP');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'CIRD ', N'          ', 35, N'CIRPT');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'CIRE ', N'          ', 36, N'BPABS');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'CIRE ', N'          ', 37, N'CIRD ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'CIRE ', N'          ', 38, N'CIREP');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'CIRE ', N'          ', 39, N'FINAO');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DATJJ', N'CASEDER   ', 40, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DD   ', N'IPERS     ', 41, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DD   ', N'JUSTREAS  ', 42, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO   ', N'          ', 43, N'DATOB');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO   ', N'          ', 44, N'DD   ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO   ', N'          ', 45, N'DO1  ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO   ', N'          ', 46, N'DO2  ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO   ', N'          ', 47, N'DOAID');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO   ', N'          ', 48, N'DOMC ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO   ', N'          ', 49, N'DOP  ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO   ', N'          ', 50, N'DOSID');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO   ', N'          ', 51, N'DOSUN');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO   ', N'          ', 52, N'GO   ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO   ', N'          ', 53, N'ID   ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO   ', N'          ', 54, N'IO   ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO   ', N'          ', 55, N'RETOB');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO1  ', N'          ', 56, N'DO2  ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO1  ', N'          ', 57, N'IO   ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DO2  ', N'          ', 58, N'IO   ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DOAID', N'          ', 59, N'DO1  ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DOAID', N'          ', 60, N'DOSID');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DOAID', N'          ', 61, N'ID   ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DOSID', N'          ', 62, N'DO1  ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DOSID', N'          ', 63, N'ID   ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DOSUN', N'JUSTREAS  ', 64, N'ID   ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DPRN1', N'SEMFUNC   ', 65, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'DPRN2', N'SEMFUNC   ', 66, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'EPXO ', N'          ', 67, N'TCLF2');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'EPXO ', N'          ', 68, N'TCLFT');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'EPXON', N'          ', 69, N'TCLF2');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'EPXON', N'          ', 70, N'TCLFT');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'GCMPR', N'JUSTREAS  ', 71, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'GEN  ', N'          ', 72, N'EPEXR');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'GEN  ', N'          ', 73, N'GERUN');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'GEN  ', N'          ', 74, N'TCLFT');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'GEN  ', N'JUSTREAS  ', 75, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'GEN2 ', N'          ', 76, N'GEN3 ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'GEN2 ', N'JUSTREAS  ', 77, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'GENJ ', N'CASEDER   ', 78, N'GCMPR');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'GNABS', N'          ', 79, N'CIROB');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'GNABS', N'          ', 80, N'CIROG');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'GNABS', N'          ', 81, N'FILLP');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'IDN  ', N'          ', 82, N'DOIDN');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'IDN  ', N'GREL      ', 83, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'IDNA ', N'          ', 84, N'DOIDN');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'IO   ', N'CASEDER   ', 85, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'IOE  ', N'CASEDER   ', 86, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'J3   ', N'GENDEXCEP ', 87, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'J3   ', N'NUMBEXCEP ', 88, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'J3P  ', N'GENDEXCEP ', 89, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'KJ   ', N'          ', 90, N'BTHIJ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'KV   ', N'          ', 91, N'BTHIV');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'LOCE ', N'          ', 92, N'MANNR');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'LOCE ', N'          ', 93, N'MEANS');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'LOCE ', N'          ', 94, N'TMPDA');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'LOCO ', N'JUSTREAS  ', 95, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'MEANS', N'JUSTREAS  ', 96, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'NBJ  ', N'          ', 97, N'NBJW ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'NBVM ', N'          ', 98, N'NBVW ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'NBVP ', N'          ', 99, N'NBVF ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'NBVP ', N'          ', 100, N'NBVW ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'NEG  ', N'          ', 101, N'NEGF ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'NEG  ', N'          ', 102, N'QNEG ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'NOBJI', N'JUSTREAS  ', 103, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'NOTTO', N'          ', 104, N'ID   ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'NOTTO', N'          ', 105, N'SUBJ ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'NOTTO', N'SEMFUNC   ', 106, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'OCB  ', N'OCTHANPTR ', 107, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'OCJP ', N'CASEDER   ', 108, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'OCJP ', N'CASEXCEP  ', 109, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'OP   ', N'CASEDER   ', 110, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'PNIJ ', N'          ', 111, N'SUBJD');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'QNEG ', N'JUSTREAS  ', 112, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'RETOB', N'CASEDER   ', 113, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'SCONJ', N'JUSTREAS  ', 114, N'QCONJ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'SUBJ ', N'          ', 115, N'SUBJ1');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'SUBJ ', N'          ', 116, N'SUBJC');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'SUBJ ', N'          ', 117, N'SUBJD');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'SUBJ ', N'          ', 118, N'SUBJE');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'SUBJ ', N'          ', 119, N'SUBJI');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'SUBJ ', N'          ', 120, N'SUBJT');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'SUBJ ', N'          ', 121, N'SUBJV');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'SUBJA', N'REPORT    ', 122, N'SUBJO');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'SUBJD', N'JUSTREAS  ', 123, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'SUBJI', N'          ', 124, N'SUBJV');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'SUBJO', N'REPORT    ', 125, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'TCLF2', N'          ', 126, N'PNS  ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'TCLF2', N'          ', 127, N'SUBJ ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'TCLFP', N'          ', 128, N'PNS  ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'TCLFP', N'          ', 129, N'SUBJ ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'TCLFT', N'          ', 130, N'PNS  ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'TCLFT', N'          ', 131, N'SUBJ ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'TMPDO', N'JUSTREAS  ', 132, N'     ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'VOC  ', N'          ', 133, N'VOC2 ');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'VOCN ', N'          ', 134, N'VOCN2');
+
+INSERT INTO [rrepderx] ([REPORT], [COLNAM], [PRK1REPDX], [SDREPORT]) VALUES (N'VOCN ', N'          ', 135, N'VOCVN');

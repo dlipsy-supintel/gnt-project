@@ -1,0 +1,45 @@
+-- INSERT script for grelation (batch 1)
+-- Records: 42
+
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [grelation] ([reltyp], [syst], [colnam], [filnam], [comment], [descrip], [sqlnumlist], [roword], [wd1colnam], [fcolnum]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);

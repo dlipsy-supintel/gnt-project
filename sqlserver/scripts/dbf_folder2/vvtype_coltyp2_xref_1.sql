@@ -1,0 +1,42 @@
+-- INSERT script for vvtype_coltyp2_xref (batch 1)
+-- Records: 39
+
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [vvtype_coltyp2_xref] ([vvtype], [coltyp2], [coltyp], [cnt], [min_colnam], [max_colnam], [descr]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);

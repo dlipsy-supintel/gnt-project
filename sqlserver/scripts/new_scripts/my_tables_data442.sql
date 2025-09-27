@@ -1,0 +1,13 @@
+INSERT INTO [exunaphits] ([SQLNUM], [RECNUM], [EXCOD]) VALUES (294, 21710, N'N');
+
+INSERT INTO [exunaphits] ([SQLNUM], [RECNUM], [EXCOD]) VALUES (294, 22642, N'N');
+
+INSERT INTO [exunaphits] ([SQLNUM], [RECNUM], [EXCOD]) VALUES (502, 96178, N'@');
+
+INSERT INTO [exunaphits] ([SQLNUM], [RECNUM], [EXCOD]) VALUES (502, 109468, N'@');
+
+INSERT INTO [exunaphits] ([SQLNUM], [RECNUM], [EXCOD]) VALUES (358, 21710, N'T');
+
+INSERT INTO [exunaphits] ([SQLNUM], [RECNUM], [EXCOD]) VALUES (358, 96178, N'T');
+
+INSERT INTO [exunaphits] ([SQLNUM], [RECNUM], [EXCOD]) VALUES (358, 109468, N'T');

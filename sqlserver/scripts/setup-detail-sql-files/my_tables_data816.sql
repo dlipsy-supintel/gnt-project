@@ -1,0 +1,1 @@
+INSERT INTO [utf8omega2] ([CD1], [CD2], [CD3], [PREACC], [UTF8], [CR1], [CR2], [CR3], [GCLET], [UPPER], [ACCENT], [BREATHER], [TONIC], [IOTASUB], [DIERESIS], [DESCR]) VALUES (206, 169, 0, N'῏', N'Ω ', N'�', N'�', N' ', N'W', N'U', N'C', N'S', N'4', N' ', N' ', N'Omega circumflex smooth                                                         ');

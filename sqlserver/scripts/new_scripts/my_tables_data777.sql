@@ -1,0 +1,1 @@
+INSERT INTO [syntxprgs] ([PRGNUM], [DESCR], [MUSTRUN], [LASTRUN], [RERUNDAYS], [RUNPRG]) VALUES (1, N'gapped clause subject types (justification)                                     ', 1, N'2025-02-10', 7, N'EVERSE2     ');

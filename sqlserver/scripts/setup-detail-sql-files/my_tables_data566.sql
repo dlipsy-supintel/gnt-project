@@ -1,0 +1,155 @@
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'Vii', N'V', N'i', N'i', N'ii', 3321, 5, 1);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VSV', N'V', N'S', N'V', N'SV', 461, 1, 2);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VVV', N'V', N'V', N'V', N'VV', 24, 0, 3);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VOV', N'V', N'O', N'V', N'OV', 1525, 2, 4);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VOP', N'V', N'O', N'P', N'OP', 332, 0, 5);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VOs', N'V', N'O', N's', N'Os', 5, 0, 6);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VPV', N'V', N'P', N'V', N'PV', 50, 0, 7);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VTb', N'V', N'T', N'b', N'Tb', 22, 0, 8);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VRV', N'V', N'R', N'V', N'RV', 266, 0, 9);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VZs', N'V', N'Z', N's', N'Zs', 387, 1, 10);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VJs', N'V', N'J', N's', N'Js', 985, 1, 11);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VBV', N'V', N'B', N'V', N'BV', 2123, 3, 12);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VBP', N'V', N'B', N'P', N'BP', 1, 0, 13);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VBs', N'V', N'B', N's', N'Bs', 6, 0, 14);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VBj', N'V', N'B', N'j', N'Bj', 29, 0, 15);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'VBb', N'V', N'B', N'b', N'Bb', 6, 0, 16);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'Pii', N'P', N'i', N'i', N'ii', 8, 0, 17);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'PSV', N'P', N'S', N'V', N'SV', 55, 0, 18);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'POV', N'P', N'O', N'V', N'OV', 92, 0, 19);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'POP', N'P', N'O', N'P', N'OP', 32, 0, 20);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'PZs', N'P', N'Z', N's', N'Zs', 20, 0, 21);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'PJs', N'P', N'J', N's', N'Js', 452, 1, 22);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'PBV', N'P', N'B', N'V', N'BV', 3627, 5, 23);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'PBP', N'P', N'B', N'P', N'BP', 8, 0, 24);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'PBj', N'P', N'B', N'j', N'Bj', 25, 0, 25);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'PBb', N'P', N'B', N'b', N'Bb', 2, 0, 26);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'PCV', N'P', N'C', N'V', N'CV', 16, 0, 27);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'Sii', N'S', N'i', N'i', N'ii', 18, 0, 28);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'SSV', N'S', N'S', N'V', N'SV', 2465, 3, 29);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'SVV', N'S', N'V', N'V', N'VV', 204, 0, 30);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'SOV', N'S', N'O', N'V', N'OV', 4414, 6, 31);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'SOP', N'S', N'O', N'P', N'OP', 8863, 12, 32);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'SPV', N'S', N'P', N'V', N'PV', 506, 1, 33);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'STb', N'S', N'T', N'b', N'Tb', 121, 0, 34);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'SZs', N'S', N'Z', N's', N'Zs', 5353, 7, 35);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'SBV', N'S', N'B', N'V', N'BV', 431, 1, 36);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'SBj', N'S', N'B', N'j', N'Bj', 13, 0, 37);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'Jii', N'J', N'i', N'i', N'ii', 4, 0, 38);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JSV', N'J', N'S', N'V', N'SV', 1251, 2, 39);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JVV', N'J', N'V', N'V', N'VV', 31, 0, 40);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JOV', N'J', N'O', N'V', N'OV', 946, 1, 41);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JOP', N'J', N'O', N'P', N'OP', 1164, 2, 42);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JPV', N'J', N'P', N'V', N'PV', 157, 0, 43);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JTP', N'J', N'T', N'P', N'TP', 4, 0, 44);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JTb', N'J', N'T', N'b', N'Tb', 23, 0, 45);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JRV', N'J', N'R', N'V', N'RV', 502, 1, 46);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JZs', N'J', N'Z', N's', N'Zs', 285, 0, 47);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JJs', N'J', N'J', N's', N'Js', 21755, 30, 48);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JBV', N'J', N'B', N'V', N'BV', 272, 0, 49);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JBP', N'J', N'B', N'P', N'BP', 14, 0, 50);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JBs', N'J', N'B', N's', N'Bs', 7, 0, 51);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JBj', N'J', N'B', N'j', N'Bj', 8, 0, 52);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'JBb', N'J', N'B', N'b', N'Bb', 12, 0, 53);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'Bii', N'B', N'i', N'i', N'ii', 7, 0, 54);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'BSV', N'B', N'S', N'V', N'SV', 19, 0, 55);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'BOV', N'B', N'O', N'V', N'OV', 38, 0, 56);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'BOP', N'B', N'O', N'P', N'OP', 42, 0, 57);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'BPV', N'B', N'P', N'V', N'PV', 11, 0, 58);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'BZs', N'B', N'Z', N's', N'Zs', 1, 0, 59);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'BJs', N'B', N'J', N's', N'Js', 50, 0, 60);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'BBV', N'B', N'B', N'V', N'BV', 1822, 2, 61);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'BBP', N'B', N'B', N'P', N'BP', 91, 0, 62);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'BBs', N'B', N'B', N's', N'Bs', 83, 0, 63);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'BBj', N'B', N'B', N'j', N'Bj', 94, 0, 64);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'BBb', N'B', N'B', N'b', N'Bb', 25, 0, 65);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'BBc', N'B', N'B', N'c', N'Bc', 5, 0, 66);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'BCV', N'B', N'C', N'V', N'CV', 164, 0, 67);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'CBV', N'C', N'B', N'V', N'BV', 301, 0, 68);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'CBP', N'C', N'B', N'P', N'BP', 34, 0, 69);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'CBs', N'C', N'B', N's', N'Bs', 145, 0, 70);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'CBj', N'C', N'B', N'j', N'Bj', 49, 0, 71);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'CBb', N'C', N'B', N'b', N'Bb', 5, 0, 72);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'CBc', N'C', N'B', N'c', N'Bc', 4, 0, 73);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'CCV', N'C', N'C', N'V', N'CV', 5789, 8, 74);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'CCP', N'C', N'C', N'P', N'CP', 218, 0, 75);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'CCs', N'C', N'C', N's', N'Cs', 863, 1, 76);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'CCj', N'C', N'C', N'j', N'Cj', 207, 0, 77);
+
+INSERT INTO [lxacfpair] ([LXACFPAIR], [LXCAT], [ACDFUNC], [REPHFUNC], [ACFPAIR], [CNT], [PCT], [ROWORD]) VALUES (N'CCb', N'C', N'C', N'b', N'Cb', 32, 0, 78);

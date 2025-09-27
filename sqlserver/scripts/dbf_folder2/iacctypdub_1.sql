@@ -1,0 +1,45 @@
+-- INSERT script for iacctypdub (batch 1)
+-- Records: 42
+
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [iacctypdub] ([iacctypdub], [descr], [iacctyp], [acclinktp5], [linkbreak], [roword], [cnt]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL);

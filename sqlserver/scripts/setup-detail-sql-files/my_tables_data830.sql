@@ -1,0 +1,39 @@
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'CC', N'C', N'C', 230);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'LL', N'L', N'L', 30);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'NC', N'N', N'C', 45);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'OC', N'O', N'C', 146);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'OD', N'O', N'D', 7);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'OM', N'O', N'M', 40);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'ON', N'O', N'N', 141);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'PC', N'P', N'C', 148);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'PN', N'P', N'N', 53);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'QC', N'Q', N'C', 36);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'QN', N'Q', N'N', 22);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'RC', N'R', N'C', 11);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'RM', N'R', N'M', 6);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'RN', N'R', N'N', 16);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'SC', N'S', N'C', 6);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'SN', N'S', N'N', 39);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'TC', N'T', N'C', 3);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'TN', N'T', N'N', 2);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'UC', N'U', N'C', 95);
+
+INSERT INTO [vvcoltyp] ([VVCOLTYP], [VVTYPE], [COLTYP], [CNT]) VALUES (N'UN', N'U', N'N', 100);

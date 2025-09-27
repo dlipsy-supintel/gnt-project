@@ -1,0 +1,37 @@
+-- INSERT script for cnstnumm (batch 1)
+-- Records: 34
+
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [cnstnumm] ([cnsttyp], [cnstsect], [cnstnumm], [cnstmsql], [cnstmsqlo], [cnstmtyp], [descr], [comment], [cnt], [revneg], [roword]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL);

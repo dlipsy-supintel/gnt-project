@@ -1,0 +1,93 @@
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'P', N'PKP', N'PPKP', 1, 123);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'P', N'UKP', N'PUKP', 2, 49);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'P', N'ORS', N'PORS', 3, 2);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'p', N'PKP', N'pPKP', 4, 6);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'Q', N'PKP', N'QPKP', 5, 33);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'Q', N'ORS', N'QORS', 6, 1);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'q', N'PKP', N'qPKP', 7, 1);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'A', N'PK ', N'APK ', 8, 3);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'A', N'UK ', N'AUK ', 9, 1);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'S', N'POS', N'SPOS', 10, 3);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'S', N'NUM', N'SNUM', 11, 16);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'S', N'W  ', N'SW  ', 12, 2);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'S', N'UN ', N'SUN ', 13, 9);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'S', N'BIN', N'SBIN', 14, 8);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N's', N'NUM', N'sNUM', 15, 2);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N's', N'W  ', N'sW  ', 16, 6);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N's', N'UN ', N'sUN ', 17, 21);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'D', N'VL ', N'DVL ', 18, 321);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'C', N'C  ', N'CC  ', 19, 48);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'U', N'PK ', N'UPK ', 20, 35);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'U', N'UK ', N'UUK ', 21, 79);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'U', N'ORD', N'UORD', 22, 6);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'u', N'PK ', N'uPK ', 23, 7);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'u', N'UK ', N'uUK ', 24, 3);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'O', N'POS', N'OPOS', 25, 18);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'O', N'NUM', N'ONUM', 26, 39);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'O', N'N  ', N'ON  ', 27, 43);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'O', N'W  ', N'OW  ', 28, 29);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'O', N'UN ', N'OUN ', 29, 48);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'O', N'M  ', N'OM  ', 30, 23);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'O', N'D  ', N'OD  ', 31, 9);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'O', N'ST ', N'OST ', 32, 32);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'o', N'POS', N'oPOS', 33, 9);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'o', N'NUM', N'oNUM', 34, 41);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'o', N'W  ', N'oW  ', 35, 16);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'o', N'UN ', N'oUN ', 36, 36);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'z', N'POS', N'zPOS', 37, 6);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'z', N'W  ', N'zW  ', 38, 7);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'z', N'UN ', N'zUN ', 39, 11);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'R', N'SEQ', N'RSEQ', 40, 74);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'R', N'NUM', N'RNUM', 41, 12);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'R', N'N  ', N'RN  ', 42, 99);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'R', N'W  ', N'RW  ', 43, 6);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'R', N'UN ', N'RUN ', 44, 5);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'R', N'BIN', N'RBIN', 45, 4);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'R', N'M  ', N'RM  ', 46, 147);
+
+INSERT INTO [vvcoltype] ([VVTYPE], [COLTYPE], [VVCOLTYPE], [ROWORD], [CNT]) VALUES (N'R', N'ST ', N'RST ', 47, 221);

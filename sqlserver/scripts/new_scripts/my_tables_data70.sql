@@ -1,0 +1,159 @@
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1J', N'M', N'2M', 2431, 3, 1);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1J', N'F', N'1J', 3129, 4, 2);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1J', N'N', N'2N', 1119, 1, 3);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1A', N'M', N'2M', 1133, 1, 4);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1A', N'F', N'1A', 3438, 5, 5);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1A', N'N', N'2N', 539, 1, 6);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1O', N'M', N'2M', 12077, 16, 7);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1O', N'F', N'1J', 5497, 7, 8);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1O', N'N', N'2O', 4750, 6, 9);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1H', N'M', N'2H', 4051, 5, 10);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1H', N'F', N'1J', 1131, 1, 11);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1T', N'M', N'1T', 1032, 1, 12);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1X', N'F', N'1X', 449, 1, 13);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1S', N'F', N'1S', 364, 0, 14);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1N', N'M', N'1N', 116, 0, 15);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1C', N'M', N'2U', 2, 0, 16);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1C', N'F', N'1C', 10, 0, 17);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1C', N'N', N'2V', 6, 0, 18);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1D', N'M', N'2U', 6, 0, 19);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1D', N'F', N'1D', 3, 0, 20);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'1D', N'N', N'2V', 10, 0, 21);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'2M', N'M', N'2M', 8657, 11, 22);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'2M', N'F', N'2M', 346, 0, 23);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'2N', N'N', N'2N', 1861, 2, 24);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'2V', N'N', N'2V', 1, 0, 25);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'2J', N'M', N'2M', 510, 1, 26);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'2J', N'F', N'2M', 238, 0, 27);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'2J', N'N', N'2N', 221, 0, 28);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'OM', N'M', N'OM', 1408, 2, 29);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'OM', N'F', N'OM', 1214, 2, 30);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'ON', N'N', N'ON', 2003, 3, 31);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'OU', N'M', N'OU', 63, 0, 32);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'OU', N'F', N'OU', 16, 0, 33);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'O ', N'M', N'OM', 448, 1, 34);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'O ', N'F', N'OM', 99, 0, 35);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'O ', N'N', N'ON', 462, 1, 36);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'O3', N'M', N'OM', 4246, 6, 37);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'O3', N'F', N'1x', 581, 1, 38);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'O3', N'N', N'ON', 640, 1, 39);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'O1', N'M', N'OM', 429, 1, 40);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'O1', N'F', N'1s', 106, 0, 41);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'O1', N'N', N'ON', 230, 0, 42);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'O4', N'M', N'OM', 1, 0, 43);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'O4', N'F', N'1x', 1, 0, 44);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'OB', N'M', N'OU', 38, 0, 45);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'OB', N'N', N'OB', 18, 0, 46);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'WI', N'M', N'WI', 14, 0, 47);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'WI', N'F', N'WI', 1276, 2, 48);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'WK', N'M', N'WK', 414, 1, 49);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'WU', N'M', N'WM', 126, 0, 50);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'WU', N'F', N'1s', 26, 0, 51);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'WU', N'N', N'WN', 56, 0, 52);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'WR', N'F', N'WR', 53, 0, 53);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'WJ', N'N', N'WJ', 5, 0, 54);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'WP', N'M', N'WP', 2, 0, 55);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'UO', N'N', N'UO', 646, 1, 56);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'UM', N'M', N'UM', 138, 0, 57);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'UM', N'F', N'UM', 55, 0, 58);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'UM', N'N', N'UN', 27, 0, 59);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'UE', N'N', N'UE', 72, 0, 60);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'UA', N'N', N'UA', 3, 0, 61);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'UW', N'F', N'UW', 1, 0, 62);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'NA', N'M', N'NA', 226, 0, 63);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'NU', N'M', N'NU', 918, 1, 64);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'NJ', N'M', N'NJ', 54, 0, 65);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'NW', N'M', N'NW', 10, 0, 66);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'NI', N'M', N'NI', 3, 0, 67);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'P ', N' ', N'P ', 4979, 7, 68);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'P1', N' ', N'P1', 423, 1, 69);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'P2', N' ', N'P2', 174, 0, 70);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'IA', N'M', N'IA', 11, 0, 71);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'IA', N'F', N'IA', 18, 0, 72);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'IA', N'N', N'IA', 43, 0, 73);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'II', N'M', N'II', 401, 1, 74);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'II', N'F', N'II', 165, 0, 75);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'II', N'N', N'II', 6, 0, 76);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'IN', N'M', N'IN', 242, 0, 77);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'IN', N'F', N'IN', 109, 0, 78);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'IN', N'N', N'IN', 84, 0, 79);
+
+INSERT INTO [eldeclgend] ([ELDECL], [GEND], [SUBDECL], [CNT], [PCT], [MLXDECLGND]) VALUES (N'H ', N'N', N'H ', 1, 0, 80);

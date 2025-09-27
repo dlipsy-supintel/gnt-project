@@ -1,0 +1,47 @@
+-- INSERT script for extension (batch 1)
+-- Records: 44
+
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
+INSERT INTO [extension] ([filnam], [ukfk], [pfilnam], [uknum], [ukwhere], [vvtype]) VALUES (NULL, NULL, NULL, NULL, NULL, NULL);
